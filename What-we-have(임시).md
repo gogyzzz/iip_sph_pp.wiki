@@ -3,6 +3,7 @@
 # INDEX<a name="index"></a>
 + ### [matrix](#matrix)
 + ### [blas_lv1](#blas_lv1)
++ ### [wav](#wav)
 
 ## [matrix](#index)<a name = "matrix"></a> 
 + alloc_MAT | alloc_CMAT
@@ -17,3 +18,11 @@
 ## [blas_lv1](#index)<a name = "blas_lv1"></a>
 + axpy
 + copy
+
+## [wav](#index)<a name = "wav"></a>
++ read_WAV
++ write_WAV
++ WAV2MAT
++ WAV\_BUF2MAT
++ free_WAV
++ print_WAV
