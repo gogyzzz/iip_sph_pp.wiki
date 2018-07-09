@@ -13,5 +13,5 @@ double cblas_dsdot (const MKL_INT n, const float *sx, const MKL_INT incx, const 
 ```
 function prototype
 ```
-[Reference](link)  
+[Reference](미지원_blas_함수)  
   reason(if possible)
