@@ -13,7 +13,7 @@ https://software.intel.com/en-us/mkl
 
 ## 설치
 ![alt text](https://github.com/kooBH/OpenAudioLibraryStudy/blob/master/manuals/mkl_1.PNG)  
-사용하는 PC의 OS를 선택하고 **Intel Math Kernel Library** 를 다운로드한다
+사용하는 PC의 OS를[WINDOWS] 선택하고 **Intel Math Kernel Library** 를 다운로드한다
 
 ![alt text](https://github.com/kooBH/OpenAudioLibraryStudy/blob/master/manuals/mkl_3.PNG)  
 지원하는 Visual Studio  
