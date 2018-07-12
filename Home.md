@@ -17,3 +17,6 @@
 1. Optimization
 1. Basic signal processing 
 1. Speech preprocessing
+
+## 시작하기
+- [설치가이드](Install_Guide)
