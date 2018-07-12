@@ -29,6 +29,7 @@ Contents
 * You must install Visual Studio first before install CUDA Toolkit.
 * If CMake cannot find CUDA_COMPILER and your build tool isn't set with VS2013, try again with VS2013.
 * If VS occurs error that it cannot find cublas.lib, please check again your solution target platform.
+* You must generate 3 projects if you want to test for each 3 different CMake configurations.
 
 # 2. Linux
 ## Requirements  
