@@ -20,3 +20,6 @@
 
 ## 시작하기
 - [설치가이드](Install_Guide)
+
+## Reference
+- [미지원 함수 목록](미지원_blas_함수)
