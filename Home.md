@@ -4,8 +4,8 @@
 
 ## 타겟 환경
 
-- ubuntu linux 16.04(x64, CUDA 9.0)
-- windows 10 (x64, CUDA 8.0)
+- ubuntu linux 16.04(x64, CUDA 8.0)
+- windows 10 (x64, CUDA 9.0)
 - mac high sierra 10.13.5(no CUDA supported)
 - 임베디드 보드(라즈베리 파이나 zynx 보드 등)
 
