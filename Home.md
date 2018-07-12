@@ -20,6 +20,7 @@
 
 ## 시작하기
 - [설치가이드](Install_Guide)
+- [Windows MKL 설치](Intel_MKL_설치_및_사용_[WINDOWS])
 
 ## Reference
 - [미지원 함수 목록](미지원_blas_함수)
