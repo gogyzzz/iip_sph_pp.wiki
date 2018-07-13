@@ -130,3 +130,13 @@ elapsed time :  264729 micro sec
 (ColMajor)  alpha *[5000 X 4000] * [5000] + beta *[4000] 연산 2번 수행시  
 OpenBLAS가 대략 23% 빠르다  
   
+
+## BLAS_LV3  
+
+300 X 400 * 400 X 500 행렬곱
+
+Method | time(micro second)
+---|---
+c | 160,000
+openBLAS | 3,000 ~ 6,000
+openMP | 60,000
