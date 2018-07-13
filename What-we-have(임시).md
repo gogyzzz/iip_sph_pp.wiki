@@ -3,6 +3,7 @@
 # INDEX<a name="index"></a>
 + ### [matrix](#matrix)
 + ### [blas_lv1](#blas_lv1)
++ ### [blas_lv2](#blas_lv2)
 + ### [wav](#wav)
 
 ## [matrix](#index)<a name = "matrix"></a> 
@@ -18,6 +19,9 @@
 ## [blas_lv1](#index)<a name = "blas_lv1"></a>
 + axpy
 + copy
+
+## [blas_lv2](#index)<a name = "blas_lv2"></a>
++ gemv
 
 ## [wav](#index)<a name = "wav"></a>
 + read_WAV
