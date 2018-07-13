@@ -7,6 +7,8 @@ Contents
 - [2. Linux](#2-linux)
   * [Requirements](#requirements-1)
   * [Step](#step-1)
+- [3. Note](#3-note)
+  * [Git](#git)
 ----
 # 1. Windows
 ## Requirements  
@@ -40,3 +42,11 @@ Contents
 1. Download / Clone this project.
 2. Run CMake.
 3. Make.
+
+# 3. Note
+## Git
+If you want to edit this prj, type below command to git bash.
+```
+git update-index --assume-unchanged CMakeLists.txt
+```
+This command causes Git Bash to stop tracing the file.
