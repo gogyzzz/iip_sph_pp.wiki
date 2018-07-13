@@ -1,4 +1,7 @@
 
+**참고** 사용하는 OpenBLAS는 OpenMP를 코어수에 맞게 적용한 상태. 
+OpenMP와의 성능차이가 OpenBLAS와 직접 짠 함수의 성능차이  
+
 ### BLAS_LV2
 
 <details><summary>blas_lv2_big</summary>
