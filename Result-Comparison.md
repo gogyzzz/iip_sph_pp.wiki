@@ -207,11 +207,12 @@ JUST 50 batch gemm (500,500) : elapsed time : 536204 micro seconds
 OMP  50 batch gemm (500,500) : elapsed time : 327760 micro seconds
 ```
 </details>
-
+&nbsp;  
+  
 병렬 연산을 체크(parallel) 한 mkl 과 비교  
 mkl은 openMP를 잘 활용하지 못하는 것 같다. TBB 옵션을 켜도 결과는 같다
 
-</details><summary>mkl-parallel_and_omp</summary>
+<details><summary>mkl-parallel_and_omp</summary>
 
 ```
 JUST 50 batch gemm (500,500) : elapsed time : 639567 micro seconds
