@@ -82,6 +82,31 @@ void cswap_inc(CMAT* src_x, UINT x_inc, CMAT* src_y, UINT y_inc);
 ```
 [복소수형 matrix](용어사전_cmat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
 
+## amax()
+```C
+UINT amax(MAT *src);
+```
+[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다.
+
+## amax_inc()
+```C
+UINT amax_inc(MAT *src, UINT inc);
+```
+[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+
+## camax()
+```C
+UINT camax(CMAT *src);
+```
+[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다. 
+
+## camax_inc()
+```C
+UINT camax_inc(CMAT *src, UINT inc);
+```
+[복소수형 matrix](용어사전_cmat) 1개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+
+
 
 
 
