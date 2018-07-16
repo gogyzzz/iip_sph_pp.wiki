@@ -2,7 +2,7 @@
 
 ***
 
-# BLAS Level 1 Routines and Functions
+# 1. BLAS Level 1 Routines and Functions
 ## asum ()
 ```C
 DTYPE asum(MAT *mat, UINT inc);
