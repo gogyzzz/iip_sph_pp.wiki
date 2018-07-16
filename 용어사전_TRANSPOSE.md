@@ -1,4 +1,5 @@
-BLAS 사용시 MATRIX를 TRANSPOSE 하여 사용할 수 있다. 이 때, 힘수의 인자로 TRANSPOSE를 넣어주는 데, 이는 매크로로 지정되어 있다.
+BLAS 사용시 MATRIX를 TRANSPOSE 여부를 인자로 넣어줘야 합니다.  
+이를 위한 매크로는 아래와 같습니다.
 
 + NoTran : Transpose 하지 않음
 + Tran   : Transpose
