@@ -175,3 +175,65 @@ JUST 50 batch gemm (500,500) : elapsed time :  173842 micro sec
 OMP  50 batch gemm (500,500) : elapsed time :  249389 micro sec
 ```
 </details>
+
+## BATCH GEMM : MKL with OpenMP
+
+
+병렬 연산을 하지 않는 mkl과의 비교.
+당연히 OMP가 빠르다
+
+<details><summary>mkl-sequential_and_omp</summary>
+
+```
+JUST 50 batch gemm (500,500) : elapsed time : 1096401 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 361926 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 556663 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 321089 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 566566 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 310426 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 551133 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 318899 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 545953 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 310128 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 549988 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 311603 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 544119 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 324978 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 535748 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 315855 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 543300 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 316789 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 536204 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 327760 micro seconds
+```
+</details>
+
+병렬 연산을 체크(parallel) 한 mkl 과 비교  
+mkl은 openMP를 잘 활용하지 못하는 것 같다. TBB 옵션을 켜도 결과는 같다
+
+</details><summary>mkl-parallel_and_omp</summary>
+
+```
+JUST 50 batch gemm (500,500) : elapsed time : 639567 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 530488 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 489927 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 357863 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 494863 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 321330 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 428567 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 316952 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 405219 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 328239 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 435396 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 310789 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 385401 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 318993 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 430063 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 317191 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 407515 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 307326 micro seconds
+JUST 50 batch gemm (500,500) : elapsed time : 428411 micro seconds
+OMP  50 batch gemm (500,500) : elapsed time : 312638 micro seconds
+```
+
+</details>
