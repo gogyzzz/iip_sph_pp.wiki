@@ -17,11 +17,15 @@ DTYPE asum(CMAT *mat, UINT inc);
 Ex) {A + Bi, C + Di} > return : `|A| + |B| + |C| + |D|`
 
 
-
-# Else
+***
+.  
+.  
+.  
+==작성 규칙==
+# Field Name
 ## func_name
 ```
 function prototype
 ```
-[Reference](미지원_blas_함수)  
-  description
+[용어](미지원_blas_함수)  
+  설명.
