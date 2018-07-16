@@ -131,7 +131,9 @@ elapsed time :  264729 micro sec
 &nbsp;  
 
 (ColMajor)  alpha *[5000 X 4000] * [5000] + beta *[4000] 연산 2번 수행시  
-OpenBLAS가 대략 23% 빠르다  
+OpenBLAS가 대략 23% 빠르다 
+
+**참고** 이때는 OpenMP 코어 수 조절이 안된 상태 
   
 
 ## BLAS_LV3  
