@@ -1,8 +1,8 @@
 # Increment (parameter)
-```
-UINT increment
-UINT x_inc
-UINT inc
+```C
+UINT increment;
+UINT x_inc;
+UINT inc;
 ...
 ```
 
