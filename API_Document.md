@@ -1,6 +1,6 @@
 ### 이 페이지는 본 프로젝트의 함수들에 대한 호출 방법과 리턴 값 등의 사용법에 대한 설명이 포함되어 있습니다.
 
-## INDEX<a name = "index"></a>
+# INDEX<a name = "index"></a>
 1. [BLAS Level 1 Routines and Functions](#blas1)
 2. [BLAS Level 2 Routines and Functions](#blas2)
 3. [BLAS Level 3 Routines and Functions](#blas3)
@@ -211,12 +211,19 @@ DTYPE cnrm2_inc(CMAT* src, UINT inc);
 
 ## gemv()
 ```C
-void gemv();
+void gemv(TRANSPOSE,DTYPE,MAT*,MAT*,DTYPE,MAT*);
 ```
 [용어](API_Document)  
   설명.
 
 <details><summary>파생형</summary>
+
+## cgemv()
+```C
+void cgemv(TRANSPOSE,CTYPE,CMAT*,CMAT*,CTYPE,CMAT*);
+```
+[용어](API_Document)  
+  설명.
 
 </details>
 
@@ -230,6 +237,8 @@ void gemm();
   설명.
 
 <details><summary>파생형</summary>
+
+
 
 </details>
 
