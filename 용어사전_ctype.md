@@ -1,5 +1,5 @@
 # struct CTYPE
-```
+```C
 typedef struct CTYPE
 {
 	DTYPE re;
