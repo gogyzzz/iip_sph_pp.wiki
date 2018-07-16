@@ -20,7 +20,43 @@ Ex) {A + Bi, C + Di} > return : `|A| + |B| + |C| + |D|`
 ```C
 void axpy(DTYPE alpha, MAT *x, MAT *y);
 ```
-  [실수형 matrix](용어사전_mat) 2개와 상수 alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
+  [실수형 matrix](용어사전_mat) 2개와 [상수(DTYPE)](용어사전_dtype) alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
+
+## caxpy()
+```C
+void caxpy(CTYPE alpha, CMAT *x, CMAT *y);
+```
+  [복소수형 matrix](용어사전_cmat) 2개와 [상수(CTYPE)](용어사전_ctype) alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
+
+## copy()
+```C
+void copy(MAT* src, MAT* des);
+```
+[실수형 matrix](용어사전_mat) 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
+
+## ccopy()
+```C
+void ccopy(CMAT* src, CMAT* des);
+```
+  [복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
+
+## dot()
+```C
+DTYPE dot(MAT* src_x, UINT x_increment, MAT *src_y, UINT y_increment);
+```
+[실수형 matrix](용어사전_mat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. [DTYPE](용어사전_dtype)을 반환합니다.
+
+## cdot()
+```C
+CTYPE cdot(CMAT* src_x, UINT x_increment, MAT *src_y, UINT y_increment);
+```
+[복소수형 matrix](용어사전_cmat) 1개와 [실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE](용어사전_ctype)을 반환합니다.
+
+## udot()
+```C
+CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
+```
+[복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE](용어사전_ctype)을 반환합니다.
 
 
 ***
