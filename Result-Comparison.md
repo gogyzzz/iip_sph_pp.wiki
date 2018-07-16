@@ -145,3 +145,33 @@ Method | time(micro second)
 c | 160,000
 openBLAS | 3,000 ~ 6,000
 openMP | 60,000
+
+## BATCH GEMM : OpenBLAS with OpenMP
+
+OpenBLAS에 openMP가 적용되어 있기 때문에 OpenBLAS에 openMP를 쓰면 더 느려진다 
+
+<details><summary>openBLAS_with_openMP.log</summary>
+
+```
+JUST 50 batch gemm (500,500) : elapsed time :  173004 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  256408 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172787 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  259216 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  175595 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  257423 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172726 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  261234 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172637 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  266746 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172815 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  253170 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172986 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  250336 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  176781 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  259882 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  172888 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  193890 micro sec
+JUST 50 batch gemm (500,500) : elapsed time :  173842 micro sec
+OMP  50 batch gemm (500,500) : elapsed time :  249389 micro sec
+```
+</details>
