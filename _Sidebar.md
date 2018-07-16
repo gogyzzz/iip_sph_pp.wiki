@@ -17,6 +17,7 @@
   * [CMAT](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_cmat)  
   * [DTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_dtype)  
   * [CTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype)  
+  * [TRANSPOSE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_TRANSPOSE)
 
   </details>
 
