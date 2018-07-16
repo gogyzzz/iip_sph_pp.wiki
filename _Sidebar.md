@@ -19,3 +19,10 @@
   * [CTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype)  
 
   </details>
+
+## ETC..
+* [memo](https://github.com/gogyzzz/iip_sph_pp/wiki/memo)
+* [Result Comparison](https://github.com/gogyzzz/iip_sph_pp/wiki/Result-Comparison)
+* [What we have(임시)](https://github.com/gogyzzz/iip_sph_pp/wiki/What-we-have(%EC%9E%84%EC%8B%9C))
+* [가능한 에러](https://github.com/gogyzzz/iip_sph_pp/wiki/가능한-에러)
+* [함수원형규칙](https://github.com/gogyzzz/iip_sph_pp/wiki/함수원형규칙)
