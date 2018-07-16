@@ -1,4 +1,4 @@
-이 페이지는 본 프로젝트의 함수들에 대한 호출 방법과 리턴 값 등의 사용법에 대한 설명이 포함되어 있습니다.
+### 이 페이지는 본 프로젝트의 함수들에 대한 호출 방법과 리턴 값 등의 사용법에 대한 설명이 포함되어 있습니다.
 
 ***
 
@@ -105,6 +105,61 @@ UINT camax(CMAT *src);
 UINT camax_inc(CMAT *src, UINT inc);
 ```
 [복소수형 matrix](용어사전_cmat) 1개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+
+## amin()
+```C
+UINT amin(MAT *src);
+```
+[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다.
+
+## amin_inc()
+```C
+UINT amin_inc(MAT *src, UINT inc);
+```
+[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+
+## camin()
+```C
+UINT camin(CMAT *src);
+```
+[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다. 
+
+## camin_inc()
+```C
+UINT camin_inc(CMAT *src, UINT inc);
+```
+[복소수형 matrix](용어사전_cmat) 1개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+
+## cabs1()
+```C
+DTYPE cabs1(CTYPE val);
+```
+[CTYPE](용어사전_ctype) 1개를 인자로 받습니다. 해당 복소수의 절대값을 구하여 반환합니다. 이 함수의 연산은 다음과 같습니다 :  
+`|A + Bi| => |A| + |B|`
+
+## nrm2()
+```C
+DTYPE nrm2(MAT* src);
+```
+[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다. [increment](용어사전_inc)는 1로 가정합니다. 
+
+## nrm2_inc()
+```C
+DTYPE nrm2_inc(MAT* src, UINT inc);
+```
+[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다.
+
+## cnrm2()
+```C
+DTYPE cnrm2(CMAT* src);
+```
+[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다. [increment](용어사전_inc)는 1로 가정합니다. 
+
+## cnrm2_inc()
+```C
+DTYPE cnrm2_inc(CMAT* src, UINT inc);
+```
+[복소수형 matrix](용어사전_cmat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다.
 
 
 
