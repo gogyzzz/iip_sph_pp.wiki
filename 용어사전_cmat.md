@@ -1,5 +1,5 @@
 # struct CMAT
-```
+```C
 typedef struct CMAT
 {
 	CTYPE* data;
