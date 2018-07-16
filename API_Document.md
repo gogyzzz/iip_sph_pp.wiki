@@ -58,6 +58,34 @@ CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
 ```
 [복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE](용어사전_ctype)을 반환합니다.
 
+## swap()
+```C
+void swap(MAT* src_x, MAT* src_y);
+```
+[실수형 matrix](용어사전_mat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+
+## swap_inc()
+```C
+void swap_inc(MAT* src_x, UINT x_inc, MAT* src_y, UINT y_inc);
+```
+[실수형 matrix](용어사전_mat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+
+## cswap()
+```C
+void cswap(CMAT* src_x, CMAT* src_y);
+```
+[복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+
+## cswap_inc()
+```C
+void cswap_inc(CMAT* src_x, UINT x_inc, CMAT* src_y, UINT y_inc);
+```
+[복소수형 matrix](용어사전_cmat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+
+
+
+
+
 
 ***
 .  
@@ -69,5 +97,5 @@ CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
 ```C
 function prototype
 ```
-[용어](미지원_blas_함수)  
+[용어](API_Document)  
   설명.
