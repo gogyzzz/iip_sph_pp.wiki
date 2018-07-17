@@ -209,21 +209,27 @@ DTYPE cnrm2_inc(CMAT* src, UINT inc);
 
 # 2. [BLAS Level 2 Routines and Functions](#index)<a name = "blas2"></a>
 
-## gemv()
+## gemv() : GEneralized Matrix-Vector multiplication
 ```C
-void gemv(TRANSPOSE,DTYPE,MAT*,MAT*,DTYPE,MAT*);
+void gemv(TRANSPOSE transA,DTYPE alpha,MAT* A,MAT* X,DTYPE beta,MAT* Y);
 ```
-[용어](API_Document)  
-  설명.
+아래과 같은 연산을 수행합니다.
+```
+Y = alpha*A*X + beta*Y
+```
+인자로는 A에 대한 [TRANSPOSE](용어사전_trans)인 transA, [DTYPE][용어사전_dtype] alpha, 2차원 [실수형 matrix][용어사전_mat] A, 1차원 [실수형 matrix][용어사전_mat](벡터) X, [DTYPE][용어사전_dtype] beta, 1차원 [실수형 matrix][용어사전_mat](벡터) Y를 받습니다.
 
 <details><summary>파생형</summary>
 
-## cgemv()
+## cgemv() : Complex - GEneralized Matrix-Vector multiplication
 ```C
 void cgemv(TRANSPOSE,CTYPE,CMAT*,CMAT*,CTYPE,CMAT*);
 ```
-[용어](API_Document)  
-  설명.
+아래과 같은 연산을 수행합니다.
+```
+Y = alpha*A*X + beta*Y
+```
+인자로는 A에 대한 [TRANSPOSE](용어사전_trans)인 transA, [CTYPE][용어사전_ctype] alpha, 2차원 [복소수 matrix][용어사전_cmat] A, 1차원 [복소수형 matrix][용어사전_cmat](벡터) X, [CTYPE][용어사전_ctype] beta, 1차원 [복소수형 matrix][용어사전_cmat](벡터) Y를 받습니다.
 
 </details>
 
@@ -257,7 +263,7 @@ void gemm();
 ```C
 function prototype
 ```
-[용어](API_Document)  
+[용어][용어사전_링크]
   설명.
 
 <details><summary>파생형(있다면)</summary>
