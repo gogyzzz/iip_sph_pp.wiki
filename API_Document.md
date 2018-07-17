@@ -274,41 +274,41 @@ file_path에서 .wav파일을 읽어와 [구조체 WAV][_wav]* 를 반환합니�
 ```C
 void write_WAV(WAV* wav,char* file_path);
 ```
-[구조체 WAV][_wav] wav 에 담긴 정보로 file_path에 .wav 파일을 저장합니다.
+[구조체 WAV][_wav]* wav 에 담긴 정보로 file_path에 .wav 파일을 저장합니다.
   
 
 ## WAV2MAT()
 ```C
 MAT * WAV2MAT(WAV* wav);
 ```
-[구조체 WAV][_wav] wav에 담긴 데이터를 [실수형 matrix][_mat]로 반환합니다.  
+[구조체 WAV][_wav]* wav에 담긴 데이터를 [실수형 matrix][_mat]*로 반환합니다.  
 반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
 
 ## WAV_BUF2MAT()
 ```C
 MAT * WAV_BUF2MAT(WAV_BUF* buf);
 ```
-[구조체 WAV_BUF][_wav_buf] buf에 담긴 데이터를 [실수형 matrix][_mat]로 반환합니다.  
+[구조체 WAV_BUF][_wav_buf]* buf에 담긴 데이터를 [실수형 matrix][_mat]*로 반환합니다.  
 반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
 
 ## MAT2WAV()
 ```C
 WAV * MAT2WAV(MAT* mat,UINT sample_rate);
 ```
-2차원 [실수형 matrix][_mat] mat을 [구조체 WAV][_wav]* 로 반환합니다.  
+2차원 [실수형 matrix][_mat]* mat을 [구조체 WAV][_wav]* 로 반환합니다.  
 채널수는 d1의 값이며, 버퍼크기는 d0의 값입니다. 샘플레이트를 인자로 받습니다.  
 
 ## free_WAV()
 ```C
 void free_WAV(WAV* wav);
 ```
-[구조체 WAV][_wav]를 해제합니다.
+[구조체 WAV][_wav]*를 해제합니다.
 
 ## print_WAV()
 ```C
 void print_WAV(WAV* wav);
 ```
-[구조체 WAV][_wav]의 헤더정보를 출력합니다.
+[구조체 WAV][_wav]*의 헤더정보를 출력합니다.
 
 ***
 .  
