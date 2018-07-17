@@ -26,5 +26,5 @@
 ## ETC..
 * [memo](https://github.com/gogyzzz/iip_sph_pp/wiki/memo)
 * [Result Comparison](https://github.com/gogyzzz/iip_sph_pp/wiki/Result-Comparison)
-* [가능한 에러](https://github.com/gogyzzz/iip_sph_pp/wiki/가능한-에러)
+* [가능한 에러](https://github.com/gogyzzz/iip_sph_pp/wiki/오차)
 * [함수원형규칙](https://github.com/gogyzzz/iip_sph_pp/wiki/함수원형규칙)
