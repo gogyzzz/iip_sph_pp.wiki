@@ -213,21 +213,20 @@ DTYPE cnrm2_inc(CMAT* src, UINT inc);
 ```C
 void gemv(TRANSPOSE transA,DTYPE alpha,MAT* A,MAT* X,DTYPE beta,MAT* Y);
 ```
-아래과 같은 연산을 수행합니다.
+아래와 같은 연산을 수행합니다.
 ```
 Y = alpha*A*X + beta*Y
 ```
 인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, [DTYPE][_dtype] alpha, 2차원 [실수형 matrix][_mat]* A, 1차원 [실수형 matrix][_mat]* X, [DTYPE][_dtype] beta, 1차원 [실수형 matrix][_mat]* Y를 받습니다.
 
 <details><summary>파생형</summary>
-
 ## cgemv() : Complex - GEneralized Matrix-Vector multiplication
 ```C
 void cgemv(TRANSPOSE transA,CTYPE alpha,CMAT* A,CMAT* X,CTYPE beta,CMAT* Y);
+```   
+아래와 같은 연산을 수행합니다. 
 ```
-아래과 같은 연산을 수행합니다.
-```
-Y = alpha*A*X + beta*Y
+Y = alpha*A*X + beta*Y  
 ```
 인자로는 A에 대한 [TRANSPOSE][_trans]인 transA, [CTYPE][_ctype] alpha, 2차원 [복소수 matrix][_cmat]* A, 1차원 [복소수형 matrix][_cmat]* X, [CTYPE][_ctype] beta, 1차원 [복소수형 matrix][_cmat]* Y를 받습니다.
 
@@ -252,14 +251,13 @@ C의 차원은 A * B 의 결과에 맞는 차원이어야 합니다.
 ```C
 void cgemm(TRANSPOSE transA,TRANSPOSE transB, CTYPE alpha, CMAT*A,CMAT*B, CTYPE beta, CMAT*C)
 ```
-```
+
 아래와 같은 연산을 수행합니다.
 ```
 C = alpha*A*B + beta*B
 ```
 인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, B에 대한 [TRANSPOSE](_trans)인 transB, [CTYPE][_ctype] alpha, 2차원 [복소수형 matrix][_cmat]* A, 2차원 [복소수형 matrix][_cmat]* B, [CTYPE][_ctype] beta, 2차원 [복소수형 matrix][_cmat]* Y를 받습니다.  
 C의 차원은 A * B 의 결과에 맞는 차원이어야 합니다.
-
 </details>
 
 # 4. [Matrix Operation](#index)<a name = "matrix"></a>
