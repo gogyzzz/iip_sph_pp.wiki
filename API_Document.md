@@ -22,7 +22,7 @@ DTYPE asum(MAT *mat, UINT inc);
 ```C
 DTYPE asum(CMAT *mat, UINT inc);
 ```
-  [복소수형 matrix](용어사전_cmat) 1개와 계산할 element들의 index 증가값을 인자로 받습니다. 넘겨받은 mat의 [inc](용어사전_inc)에 따른 모든 인자들의 절대값을 더한 값을 반환합니다. 
+  [복소수형 matrix][용어사전_cmat] 1개와 계산할 element들의 index 증가값을 인자로 받습니다. 넘겨받은 mat의 [inc](용어사전_inc)에 따른 모든 인자들의 절대값을 더한 값을 반환합니다. 
 Ex) {A + Bi, C + Di} > return : `|A| + |B| + |C| + |D|`
 ***
 </details>
@@ -31,7 +31,7 @@ Ex) {A + Bi, C + Di} > return : `|A| + |B| + |C| + |D|`
 ```C
 void axpy(DTYPE alpha, MAT *x, MAT *y);
 ```
-  [실수형 matrix][용어사전_mat] 2개와 [상수(DTYPE)](용어사전_dtype) alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
+  [실수형 matrix][용어사전_mat] 2개와 [상수(DTYPE)][용어사전_dtype] alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
 
 <details><summary>파생형</summary>
 
@@ -39,7 +39,7 @@ void axpy(DTYPE alpha, MAT *x, MAT *y);
 ```C
 void caxpy(CTYPE alpha, CMAT *x, CMAT *y);
 ```
-  [복소수형 matrix](용어사전_cmat) 2개와 [상수(CTYPE)](용어사전_ctype) alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
+  [복소수형 matrix][용어사전_cmat] 2개와 [상수(CTYPE)][용어사전_ctype] alpha를 인자로 받습니다. 넘겨받은 x에 상수 alpha를 곱하고, 이를 y에 더하여 저장합니다. y값은 함수의 호출 이후 달라질 수 있으니 주의하십시오.
 
 ***
 </details>
@@ -48,7 +48,7 @@ void caxpy(CTYPE alpha, CMAT *x, CMAT *y);
 ```C
 void copy(MAT* src, MAT* des);
 ```
-[실수형 matrix](용어사전_mat) 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
+[실수형 matrix][용어사전_mat] 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
 
 <details><summary>파생형</summary>
 
@@ -56,7 +56,7 @@ void copy(MAT* src, MAT* des);
 ```C
 void ccopy(CMAT* src, CMAT* des);
 ```
-  [복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
+  [복소수형 matrix][용어사전_cmat] 2개를 인자로 받습니다. src의 데이터를 des의 데이터로 복사합니다. 함수의 호출 이후 des의 data가 달라질 수 있으니 주의하십시오.
 
 ***
 </details>
@@ -65,7 +65,7 @@ void ccopy(CMAT* src, CMAT* des);
 ```C
 DTYPE dot(MAT* src_x, UINT x_increment, MAT *src_y, UINT y_increment);
 ```
-[실수형 matrix](용어사전_mat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. [DTYPE](용어사전_dtype)을 반환합니다.
+[실수형 matrix][용어사전_mat] 2개와 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. [DTYPE][용어사전_dtype]을 반환합니다.
 
 <details><summary>파생형</summary>
 
@@ -73,13 +73,13 @@ DTYPE dot(MAT* src_x, UINT x_increment, MAT *src_y, UINT y_increment);
 ```C
 CTYPE cdot(CMAT* src_x, UINT x_increment, MAT *src_y, UINT y_increment);
 ```
-[복소수형 matrix](용어사전_cmat) 1개와 [실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE](용어사전_ctype)을 반환합니다.
+[복소수형 matrix][용어사전_cmat] 1개와 [실수형 matrix][용어사전_mat] 1개를 인자로 받습니다. 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE][용어사전_ctype]을 반환합니다.
 
 ## udot()
 ```C
 CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
 ```
-[복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE](용어사전_ctype)을 반환합니다.
+[복소수형 matrix][용어사전_cmat] 2개를 인자로 받습니다. 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 두 행렬의 각 element들 끼리의 곱을 구하여 이를 모두 더한 값을 반환합니다. 허수부의 값에 관계없이 [CTYPE][용어사전_ctype]을 반환합니다.
 
 ***
 </details>
@@ -88,7 +88,7 @@ CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
 ```C
 void swap(MAT* src_x, MAT* src_y);
 ```
-[실수형 matrix](용어사전_mat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+[실수형 matrix][용어사전_mat] 2개를 인자로 받습니다. 각 행렬의 [increment][용어사전_inc]는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
 
 <details><summary>파생형</summary>
 
@@ -96,19 +96,19 @@ void swap(MAT* src_x, MAT* src_y);
 ```C
 void swap_inc(MAT* src_x, UINT x_inc, MAT* src_y, UINT y_inc);
 ```
-[실수형 matrix](용어사전_mat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+[실수형 matrix][용어사전_mat] 2개와 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
 
 ## cswap()
 ```C
 void cswap(CMAT* src_x, CMAT* src_y);
 ```
-[복소수형 matrix](용어사전_cmat) 2개를 인자로 받습니다. 각 행렬의 [increment](용어사전_inc)는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+[복소수형 matrix][용어사전_cmat] 2개를 인자로 받습니다. 각 행렬의 [increment][용어사전_inc]는 1로 가정합니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
 
 ## cswap_inc()
 ```C
 void cswap_inc(CMAT* src_x, UINT x_inc, CMAT* src_y, UINT y_inc);
 ```
-[복소수형 matrix](용어사전_cmat) 2개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
+[복소수형 matrix][용어사전_cmat] 2개와 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 각 행렬의 data를 서로 바꾸어줍니다. 별도로 반환하지 않고 src_x, src_y의 내용을 바로 변경하므로 함수의 호출 이후 src_x, src_y의 data가 달라질 수 있으므로 주의하십시오.
 
 ***
 </details>
@@ -117,7 +117,7 @@ void cswap_inc(CMAT* src_x, UINT x_inc, CMAT* src_y, UINT y_inc);
 ```C
 UINT amax(MAT *src);
 ```
-[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다.
+[실수형 matrix][용어사전_mat] 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment][용어사전_inc]는 1로 가정합니다.
 
 <details><summary>파생형</summary>
 
@@ -125,19 +125,19 @@ UINT amax(MAT *src);
 ```C
 UINT amax_inc(MAT *src, UINT inc);
 ```
-[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+[실수형 matrix][용어사전_mat] 1개와 [increment][용어사전_inc] 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
 
 ## camax()
 ```C
 UINT camax(CMAT *src);
 ```
-[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다. 
+[복소수형 matrix][용어사전_cmat] 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment][용어사전_inc]는 1로 가정합니다. 
 
 ## camax_inc()
 ```C
 UINT camax_inc(CMAT *src, UINT inc);
 ```
-[복소수형 matrix](용어사전_cmat) 1개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+[복소수형 matrix][용어사전_cmat] 1개와 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 큰 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
 
 ***
 </details>
@@ -146,7 +146,7 @@ UINT camax_inc(CMAT *src, UINT inc);
 ```C
 UINT amin(MAT *src);
 ```
-[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다.
+[실수형 matrix][용어사전_mat] 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment][용어사전_inc]는 1로 가정합니다.
 
 <details><summary>파생형</summary>
 
@@ -154,19 +154,19 @@ UINT amin(MAT *src);
 ```C
 UINT amin_inc(MAT *src, UINT inc);
 ```
-[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+[실수형 matrix][용어사전_mat] 1개와 [increment][용어사전_inc] 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
 
 ## camin()
 ```C
 UINT camin(CMAT *src);
 ```
-[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment](용어사전_inc)는 1로 가정합니다. 
+[복소수형 matrix][용어사전_cmat[ 1개를 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다. [increment][용어사전_inc]는 1로 가정합니다. 
 
 ## camin_inc()
 ```C
 UINT camin_inc(CMAT *src, UINT inc);
 ```
-[복소수형 matrix](용어사전_cmat) 1개와 각 행렬의 [increment](용어사전_inc)를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
+[복소수형 matrix][용어사전_cmat] 1개와 각 행렬의 [increment][용어사전_inc]를 1개씩 인자로 받습니다. 행렬의 각 element들 중 가장 작은 절댓값을 가지는 element를 찾아 해당 원소의 index를 반환합니다.
 
 ***
 </details>
@@ -175,14 +175,14 @@ UINT camin_inc(CMAT *src, UINT inc);
 ```C
 DTYPE cabs1(CTYPE val);
 ```
-[CTYPE](용어사전_ctype) 1개를 인자로 받습니다. 해당 복소수의 절대값을 구하여 반환합니다. 이 함수의 연산은 다음과 같습니다 :  
+[CTYPE][용어사전_ctype] 1개를 인자로 받습니다. 해당 복소수의 절대값을 구하여 반환합니다. 이 함수의 연산은 다음과 같습니다 :  
 `|A + Bi| => |A| + |B|`
 
 ## nrm2()
 ```C
 DTYPE nrm2(MAT* src);
 ```
-[실수형 matrix](용어사전_mat) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다. [increment](용어사전_inc)는 1로 가정합니다. 
+[실수형 matrix][용어사전_mat] 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE][용어사전_dtype]입니다. [increment][용어사전_inc]는 1로 가정합니다. 
 
 <details><summary>파생형</summary>
 
@@ -190,19 +190,19 @@ DTYPE nrm2(MAT* src);
 ```C
 DTYPE nrm2_inc(MAT* src, UINT inc);
 ```
-[실수형 matrix](용어사전_mat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다.
+[실수형 matrix][용어사전_mat] 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE][용어사전_dtype]입니다.
 
 ## cnrm2()
 ```C
 DTYPE cnrm2(CMAT* src);
 ```
-[복소수형 matrix](용어사전_cmat) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다. [increment](용어사전_inc)는 1로 가정합니다. 
+[복소수형 matrix][용어사전_cmat] 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE][용어사전_dtype]입니다. [increment][용어사전_inc]는 1로 가정합니다. 
 
 ## cnrm2_inc()
 ```C
 DTYPE cnrm2_inc(CMAT* src, UINT inc);
 ```
-[복소수형 matrix](용어사전_cmat) 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다.
+[복소수형 matrix][용어사전_cmat] 1개와 [increment](용어사전_inc) 1개를 인자로 받습니다. 입력받은 src를 벡터로 두고 Euclidean norm을 구하여 반환합니다. 반환값은 [DTYPE](용어사전_dtype)입니다.
 
 ***
 </details>
@@ -264,4 +264,9 @@ function prototype
 
 </details>
 
-[용어사전_mat]: https://github.com/gogyzzz/iip_sph_pp/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84_mat
+[용어사전_mat]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_mat
+[용어사전_inc]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_inc
+[용어사전_cmat]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_cmat
+[용어사전_dtype]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_dtype
+[용어사전_ctype]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype
+[용어사전_trans]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_trans
