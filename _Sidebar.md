@@ -18,6 +18,8 @@
   * [DTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_dtype)  
   * [CTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype)  
   * [TRANSPOSE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_TRANSPOSE)
+  * [WAV](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav)
+  * [WAV_BUF](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav_buf)
 
   </details>
 
