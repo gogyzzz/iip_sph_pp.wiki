@@ -4,8 +4,8 @@
 1. [BLAS Level 1 Routines and Functions](#blas1)
 2. [BLAS Level 2 Routines and Functions](#blas2)
 3. [BLAS Level 3 Routines and Functions](#blas3)
-
 4. [Matrix Operation](#matrix)
+5. [wav File Operation](#wav)
 
 ***
 
@@ -223,7 +223,7 @@ Y = alpha*A*X + beta*Y
 
 ## cgemv() : Complex - GEneralized Matrix-Vector multiplication
 ```C
-void cgemv(TRANSPOSE,CTYPE,CMAT*,CMAT*,CTYPE,CMAT*);
+void cgemv(TRANSPOSE transA,CTYPE alpha,CMAT* A,CMAT* X,CTYPE beta,CMAT* Y);
 ```
 아래과 같은 연산을 수행합니다.
 ```
@@ -235,7 +235,7 @@ Y = alpha*A*X + beta*Y
 
 # 3. [BLAS Level 3 Routines and Functions](#index)<a name = "blas3"></a>
 
-## gemm()
+## gemm() : GEneral Matrix Multiplication
 ```C
 void gemm();
 ```
@@ -244,13 +244,18 @@ void gemm();
 
 <details><summary>파생형</summary>
 
-
+## cgemm() : Complex - GEneral Matrix Multiplication
+```C
+void cgemm();
+```
+[용어](API_Document)  
+  설명.
 
 </details>
 
 # 4. [Matrix Operation](#index)<a name = "matrix"></a>
 
-
+# 5. [wav File Operation](#index)<a name = "wav"></a>
 
 
 ***
