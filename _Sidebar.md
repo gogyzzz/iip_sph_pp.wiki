@@ -7,7 +7,7 @@
 
 ## Reference
   * [Not Supported](https://github.com/gogyzzz/iip_sph_pp/wiki/미지원_blas_함수)
-  * [Potential Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/오차)
+  * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/알려진-문제)
   * [API Document](https://github.com/gogyzzz/iip_sph_pp/wiki/API_Document)
 
   <details><summary> 용어사전 </summary>
