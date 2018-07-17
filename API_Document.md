@@ -217,7 +217,7 @@ void gemv(TRANSPOSE transA,DTYPE alpha,MAT* A,MAT* X,DTYPE beta,MAT* Y);
 ```
 Y = alpha*A*X + beta*Y
 ```
-인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, [DTYPE][_dtype] alpha, 2차원 [실수형 matrix][_mat] A, 1차원 [실수형 matrix][_mat] X, [DTYPE][_dtype] beta, 1차원 [실수형 matrix][_mat] Y를 받습니다.
+인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, [DTYPE][_dtype] alpha, 2차원 [실수형 matrix][_mat]* A, 1차원 [실수형 matrix][_mat]* X, [DTYPE][_dtype] beta, 1차원 [실수형 matrix][_mat]* Y를 받습니다.
 
 <details><summary>파생형</summary>
 
@@ -229,7 +229,7 @@ void cgemv(TRANSPOSE transA,CTYPE alpha,CMAT* A,CMAT* X,CTYPE beta,CMAT* Y);
 ```
 Y = alpha*A*X + beta*Y
 ```
-인자로는 A에 대한 [TRANSPOSE][_trans]인 transA, [CTYPE][_ctype] alpha, 2차원 [복소수 matrix][_cmat] A, 1차원 [복소수형 matrix][_cmat] X, [CTYPE][_ctype] beta, 1차원 [복소수형 matrix][_cmat] Y를 받습니다.
+인자로는 A에 대한 [TRANSPOSE][_trans]인 transA, [CTYPE][_ctype] alpha, 2차원 [복소수 matrix][_cmat]* A, 1차원 [복소수형 matrix][_cmat]* X, [CTYPE][_ctype] beta, 1차원 [복소수형 matrix][_cmat]* Y를 받습니다.
 
 </details>
 
@@ -237,19 +237,28 @@ Y = alpha*A*X + beta*Y
 
 ## gemm() : GEneral Matrix Multiplication
 ```C
-void gemm();
+void gemm(TRANSPOSE transA,TRANSPOSE transB, DTYPE alpha, MAT*A,MAT*B, DTYPE beta, MAT*C);
 ```
-[용어](API_Document)  
-  설명.
+아래와 같은 연산을 수행합니다.
+```
+C = alpha*A*B + beta*B
+```
+인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, B에 대한 [TRANSPOSE](_trans)인 transB, [DTYPE][_dtype] alpha, 2차원 [실수형 matrix][_mat]* A, 2차원 [실수형 matrix][_mat]* B, [DTYPE][_dtype] beta, 2차원 [실수형 matrix][_mat]* Y를 받습니다.  
+C의 차원은 A * B 의 결과에 맞는 차원이어야 합니다.
 
 <details><summary>파생형</summary>
 
 ## cgemm() : Complex - GEneral Matrix Multiplication
 ```C
-void cgemm();
+void cgemm(TRANSPOSE transA,TRANSPOSE transB, CTYPE alpha, CMAT*A,CMAT*B, CTYPE beta, CMAT*C)
 ```
-[용어](API_Document)  
-  설명.
+```
+아래와 같은 연산을 수행합니다.
+```
+C = alpha*A*B + beta*B
+```
+인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, B에 대한 [TRANSPOSE](_trans)인 transB, [CTYPE][_ctype] alpha, 2차원 [복소수형 matrix][_cmat]* A, 2차원 [복소수형 matrix][_cmat]* B, [CTYPE][_ctype] beta, 2차원 [복소수형 matrix][_cmat]* Y를 받습니다.  
+C의 차원은 A * B 의 결과에 맞는 차원이어야 합니다.
 
 </details>
 
@@ -259,52 +268,49 @@ void cgemm();
 
 ## read_WAV()
 ```C
-WAV * read_WAV(char*);
+WAV * read_WAV(char* file_path);
 ```
-[용어][용어사전_링크]
-  설명.
+file_path에서 .wav파일을 읽어와 [구조체 WAV][_wav]* 를 반환합니다. 
 
 ## write_WAV()
 ```C
-void write_WAV(WAV*,char*);
+void write_WAV(WAV* wav,char* file_path);
 ```
-[용어][용어사전_링크]
-  설명.
+[구조체 WAV][_wav] wav 에 담긴 정보로 file_path에 .wav 파일을 저장합니다.
+  
 
 ## WAV2MAT()
 ```C
-MAT * WAV2MAT(WAV*);
+MAT * WAV2MAT(WAV* wav);
 ```
-[용어][용어사전_링크]
-  설명.
+[구조체 WAV][_wav] wav에 담긴 데이터를 [실수형 matrix][_mat]로 반환합니다.  
+반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
 
 ## WAV_BUF2MAT()
 ```C
-MAT * WAV_BUF2MAT(WAV_BUF*);
+MAT * WAV_BUF2MAT(WAV_BUF* buf);
 ```
-[용어][용어사전_링크]
-  설명.
+[구조체 WAV_BUF][_wav_buf] buf에 담긴 데이터를 [실수형 matrix][_mat]로 반환합니다.  
+반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
 
 ## MAT2WAV()
 ```C
-WAV * MAT2WAV(MAT*,UINT);
+WAV * MAT2WAV(MAT* mat,UINT sample_rate);
 ```
-[용어][용어사전_링크]
-  설명.
+2차원 [실수형 matrix][_mat] mat을 [구조체 WAV][_wav]* 로 반환합니다.  
+채널수는 d1의 값이며, 버퍼크기는 d0의 값입니다. 샘플레이트를 인자로 받습니다.  
 
 ## free_WAV()
 ```C
-void free_WAV(WAV*);
+void free_WAV(WAV* wav);
 ```
-[용어][용어사전_링크]
-  설명.
+[구조체 WAV][_wav]를 해제합니다.
 
 ## print_WAV()
 ```C
-void print_WAV(WAV*);
+void print_WAV(WAV* wav);
 ```
-[용어][용어사전_링크]
-  설명.
+[구조체 WAV][_wav]의 헤더정보를 출력합니다.
 
 ***
 .  
@@ -329,3 +335,5 @@ function prototype
 [_dtype]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_dtype
 [_ctype]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype
 [_trans]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_trans
+[_wav]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav
+[_wav_buf]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav_buf
