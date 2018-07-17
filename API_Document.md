@@ -257,6 +257,54 @@ void cgemm();
 
 # 5. [wav File Operation](#index)<a name = "wav"></a>
 
+## read_WAV()
+```C
+WAV * read_WAV(char*);
+```
+[용어][용어사전_링크]
+  설명.
+
+## write_WAV()
+```C
+void write_WAV(WAV*,char*);
+```
+[용어][용어사전_링크]
+  설명.
+
+## WAV2MAT()
+```C
+MAT * WAV2MAT(WAV*);
+```
+[용어][용어사전_링크]
+  설명.
+
+## WAV_BUF2MAT()
+```C
+MAT * WAV_BUF2MAT(WAV_BUF*);
+```
+[용어][용어사전_링크]
+  설명.
+
+## MAT2WAV()
+```C
+WAV * MAT2WAV(MAT*,UINT);
+```
+[용어][용어사전_링크]
+  설명.
+
+## free_WAV()
+```C
+void free_WAV(WAV*);
+```
+[용어][용어사전_링크]
+  설명.
+
+## print_WAV()
+```C
+void print_WAV(WAV*);
+```
+[용어][용어사전_링크]
+  설명.
 
 ***
 .  
