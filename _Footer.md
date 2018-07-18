@@ -1,4 +1,3 @@
-# IIPLAB
 <p align="center">
 <div style="background-color:white">
 <p align="center">
