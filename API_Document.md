@@ -260,6 +260,119 @@ C = alpha*A*B + beta*B
 C의 차원은 A * B 의 결과에 맞는 차원이어야 합니다.
 </details>
 
+## aABpBC()
+```C
+void aABpbC(DTYPE alpha, MAT*A, MAT*B, DTYPE beta, MAT*C);
+```
+아래를 수행합니다.
+```
+gemm(NoTran,NoTran,alpha,A,B,beta,C);
+```
+<details><summary>파생형</summary>
+
+## aABpBtC()
+```C
+void aABtpbC(DTYPE alpha, MAT*A, MAT*B, DTYPE beta, MAT*C);
+```
+아래를 수행합니다.
+```
+gemm(NoTran,Tran,alpha,A,B,beta,C);
+```
+
+## aAtBpBC()
+```C
+void aAtBpbC(DTYPE alpha, MAT*A, MAT*B, DTYPE beta, MAT*C);
+```
+아래를 수행합니다.
+```
+gemm(Tran,NoTran,alpha,A,B,beta,C);
+```
+
+## aAtBtpBC
+```C
+void aAtBtpbC(DTYPE alpha, MAT*A, MAT*B, DTYPE beta, MAT*C);
+```
+아래를 수행합니다.
+```
+gemm(Tran,Tran,alpha,A,B,beta,C);
+```
+## caABpBC()
+```C
+void caABpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(NoTran,NoTran,alpha,A,B,beta,C);
+```
+## caABtpBC()
+```C
+void caABtpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(NoTran,Tran,alpha,A,B,beta,C);
+```
+## caABhpBC()
+```C
+void caABhpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(NoTran,CTran,alpha,A,B,beta,C);
+```
+## caAtBpBC()
+```C
+void caAtBpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(Tran,NoTran,alpha,A,B,beta,C);
+```
+## caAtBtpBC()
+```C
+void caAtBtpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(Tran,Tran,alpha,A,B,beta,C);
+```
+## caAtBhpBC()
+```C
+void caAtBhpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(Tran,CTran,alpha,A,B,beta,C);
+```
+## caAhBpBC()
+```C
+void caAhBpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(CTran,NoTran,alpha,A,B,beta,C);
+```
+## caAhBtpBC()
+```C
+void caAhBtpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(CTran,Tran,alpha,A,B,beta,C);
+```
+## caAhBhpBC()
+```C
+void caAhBhpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
+```
+아래를 수행합니다.
+```
+cgemm(CTran,CTran,alpha,A,B,beta,C);
+```
+
+
+
+</details>
+
 # 4. [Matrix Operation](#index)<a name = "matrix"></a>
 
 # 5. [wav File Operation](#index)<a name = "wav"></a>
