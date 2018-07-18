@@ -20,7 +20,7 @@ DTYPE asum(MAT *mat, UINT inc);
 
 ## casum ()
 ```C
-DTYPE asum(CMAT *mat, UINT inc);
+DTYPE casum(CMAT *mat, UINT inc);
 ```
   [복소수형 matrix][_cmat] 1개와 계산할 element들의 index 증가값을 인자로 받습니다. 넘겨받은 mat의 [inc](_inc)에 따른 모든 인자들의 절대값을 더한 값을 반환합니다. 
 Ex) {A + Bi, C + Di} > return : `|A| + |B| + |C| + |D|`
