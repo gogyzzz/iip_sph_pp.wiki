@@ -18,6 +18,14 @@ double cblas_dzasum (const MKL_INT n, const void *x, const MKL_INT incx);
 [Reference (Intel® Math Kernel Library)](https://software.intel.com/en-us/mkl-developer-reference-c-cblas-asum#AE455054-52B2-460A-8887-12192E01D899)  
   CUDA에서 double type 변수에 대한 Atomic이 native하게 지원되지 않아 이를 처리하려면 복잡한 과정이 필요할 것으로 생각되어 Custom CUDA 함수는 제공되지 않으며, cublas를 호출하는 것으로 대체합니다.
 
+## cblas_csrot(), cblas_zdrot()
+
+해당 BLAS 함수들은 OpenBLAS에 없습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
+
+## cblas_idamin(), cblas_isamin()
+
+해당 BLAS 함수들은 OpenBLAS에 선언만 되어있고 구현되지 않았습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
+
 # Else
 ## func_name
 ```
