@@ -12,6 +12,12 @@ git pull origin master
 git checkout --<file>
 ```
 
+#### 특정 라인만 출력
+
+```bash
+sed -n '0,100p' <filename>
+```
+
 ### 복소수 매크로 
 
 ```C
