@@ -207,6 +207,66 @@ DTYPE cnrm2_inc(CMAT* src, UINT inc);
 ***
 </details>
 
+## scal()
+```C
+void scal(DTYPE alpha, MAT*mat);
+```
+[실수형 matrix][_mat]* mat의 모든 원소에 [실수][_dtype] alpha를 곱합니다. 
+
+<details><summary>파생형(있다면)</summary>
+
+## scal_inc()
+```C
+void scal_inc(UINT size,DTPYE alpha, DTYPE*X, UINT incx);
+```
+[실수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [실수][_dtype] alpha를 곱합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+scal(alpha,mat);
+scal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+## cscal()
+```C
+void cscal(DTYPE alpha, CMAT*mat);
+```
+[복소수형 matrix][_cmat]* mat의 모든 원소에 [실수][_dtype] alpha를 곱합니다. 
+
+## cscal_inc()
+```C
+void cscal_inc(UINT size,DTPYE alpha, CTYPE*X, UINT incx);
+```
+[복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [실수][_dtype] alpha를 곱합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+cscal(alpha,mat);
+cscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+## ccscal()
+```C
+void ccscal(CTYPE alpha, CMAT*mat);
+```
+[복소수형 matrix][_cmat]* mat의 모든 원소에 [복소수][_ctype] alpha를 곱합니다. 
+
+## ccscal_inc()
+```C
+void ccscal_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
+```
+[복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 곱합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+ccscal(alpha,mat);
+ccscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+</details>
+
+
+
 # 2. [BLAS Level 2 Routines and Functions](#index)<a name = "blas2"></a>
 
 ## gemv() : GEneralized Matrix-Vector multiplication
