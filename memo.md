@@ -16,9 +16,10 @@ git checkout --<file>
 
 ```C
 // Y*=X
-#define cmul(Y,X)\
+#define cmul(Y,X,T)\
+         T = Y.re\
 	 Y.re = Y.re*X.re - Y.im*X.im;\
-	 Y.im = Y.re*X.im + Y.im*X.re;\
+	 Y.im = T*X.im + Y.im*X.re;\
 
 // Y+=X
 #define cadd(Y,X)\
