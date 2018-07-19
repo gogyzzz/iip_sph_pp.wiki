@@ -381,6 +381,7 @@ C = A * B
 각 [실수형 matrix][_mat]의 차원이 곱연산이 가능하게 되어있어야합니다
 
 <details><summary>파생형(있다면)</summary>
+
 ## cmatmul()
 ```C
 vod cmatmul(CMAT *A, CMAT *B,CMAT *C);
