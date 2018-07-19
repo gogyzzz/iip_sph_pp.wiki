@@ -368,9 +368,28 @@ void caAhBhpbC(CTYPE alpha, CMAT*A, CMAT*B, CTYPE beta, CMAT*C);
 ```
 cgemm(CTran,CTran,alpha,A,B,beta,C);
 ```
+</details>
 
+## matmul()
+```C
+vod matmul(MAT *A, MAT *B,MAT *C);
+```
+[실수형 matrix][_mat]*A,*B,*C를 받아 다음과 같은 연산을 합니다
+```
+C = A * B
+```
+각 [실수형 matrix][_mat]의 차원이 곱연산이 가능하게 되어있어야합니다
 
-
+<details><summary>파생형(있다면)</summary>
+## cmatmul()
+```C
+vod cmatmul(CMAT *A, CMAT *B,CMAT *C);
+```
+[복소수형 matrix][_cmat]*A,*B,*C를 받아 다음과 같은 연산을 합니다
+```
+C = A * B
+```
+각 [복소수형 matrix][_cmat]의 차원이 곱연산이 가능하게 되어있어야합니다
 </details>
 
 # 4. [Matrix Operation](#index)<a name = "matrix"></a>
