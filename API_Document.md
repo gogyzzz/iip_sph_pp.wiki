@@ -213,7 +213,7 @@ void scal(DTYPE alpha, MAT*mat);
 ```
 [실수형 matrix][_mat]* mat의 모든 원소에 [실수][_dtype] alpha를 곱합니다. 
 
-<details><summary>파생형(있다면)</summary>
+<details><summary>파생형</summary>
 
 ## scal_inc()
 ```C
@@ -255,7 +255,7 @@ void ccscal(CTYPE alpha, CMAT*mat);
 ```C
 void ccscal_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
 ```
-[복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 곱합니다.
+[복소수배열][_cmat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 곱합니다.
 
 아래 두 줄의 코드는 기능이 같습니다
 ```
@@ -265,6 +265,65 @@ ccscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 
 </details>
 
+## add()
+```C
+void add(DTYPE alpha, MAT*mat);
+```
+[실수형 matrix][_mat]* mat의 모든 원소에 [실수][_dtype] alpha를 더합. 
+
+<details><summary>파생형(있다면)</summary>
+
+## add_inc()
+```C
+void add_inc(UINT size,DTPYE alpha, DTYPE*X, UINT incx);
+```
+[실수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [실수][_dtype] alpha를 더합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+add(alpha,mat);
+add_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+## cadd()
+```C
+void cadd(DTYPE alpha, CMAT*mat);
+```
+[복소수형 matrix][_cmat]* mat의 모든 원소에 [실수][_dtype] alpha를 더합니다. 
+
+## cadd_inc()
+```C
+void cadd_inc(UINT size,DTPYE alpha, CTYPE*X, UINT incx);
+```
+[복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [실수][_dtype] alpha를 더합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+cadd(alpha,mat);
+cadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+
+## ccadd()
+```C
+void ccadd(CTYPE alpha, CMAT*mat);
+```
+[복소수형 matrix][_cmat]* mat의 모든 원소에 [복소수][_ctype] alpha를 더합니다. 
+
+## ccadd_inc()
+```C
+void ccadd_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
+```
+[복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 더합니다.
+
+아래 두 줄의 코드는 기능이 같습니다
+```
+ccadd(alpha,mat);
+ccadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+```
+
+
+</details>
 
 
 # 2. [BLAS Level 2 Routines and Functions](#index)<a name = "blas2"></a>
@@ -280,6 +339,7 @@ Y = alpha*A*X + beta*Y
 인자로는 A에 대한 [TRANSPOSE](_trans)인 transA, [DTYPE][_dtype] alpha, 2차원 [실수형 matrix][_mat]* A, 1차원 [실수형 matrix][_mat]* X, [DTYPE][_dtype] beta, 1차원 [실수형 matrix][_mat]* Y를 받습니다.
 
 <details><summary>파생형</summary>
+
 ## cgemv() : Complex - GEneralized Matrix-Vector multiplication
 ```C
 void cgemv(TRANSPOSE transA,CTYPE alpha,CMAT* A,CMAT* X,CTYPE beta,CMAT* Y);
