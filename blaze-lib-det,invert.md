@@ -240,3 +240,9 @@ inline void invertGeneral6x6( DenseMatrix<MT,SO>& dm )
 ```
 
 </details>
+
+NXN 의 경우
+```
+// \note This function can only be used if a fitting LAPACK library is available and linked to
+// the executable. Otherwise a linker error will be created.
+```
