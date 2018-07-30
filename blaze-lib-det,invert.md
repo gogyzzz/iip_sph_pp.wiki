@@ -1,3 +1,7 @@
+2X2 에서 6X6까지는 식 연산
+
+그 이후로는 LAPACK 사용  
+
 <details><summary>6X6 inversion of blaze </summary>
 
 ```C++
