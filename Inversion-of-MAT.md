@@ -1,3 +1,5 @@
+# blaze lib det,invert
+
 2X2 에서 6X6까지는 식 연산
 
 그 이후로는 LAPACK 사용  
@@ -250,3 +252,9 @@ NXN 의 경우
 // \note This function can only be used if a fitting LAPACK library is available and linked to
 // the executable. Otherwise a linker error will be created.
 ```
+
+# EIGEN 
+
+4X4 까지는 트릭을 사용한 bruteforce
+
+그 이후는 LU 사용
