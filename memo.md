@@ -36,3 +36,17 @@ sed -n '0,100p' <filename>
 		Y.re += A.re*B.re - A.im*B.im;\
                 Y.im += A.re*B.im + A.im*B.re;
 ```
+
+### tmux vim system_clipboard
+
+vim --version ==> check +xterm_clipboard  
+if not sudo apt-get install vim-gnome  
+.vimrc
+```
+set clipboard=unnamedplus
+```
+install xclip
+.tmux.conf
+```
+bind -t vi-copy y copy-pipe "xclip -sel clip -i"
+```
