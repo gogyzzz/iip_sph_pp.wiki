@@ -20,7 +20,7 @@ Contents
 2. Open CMake GUI.
 3. Type your own directories as below.  
 ![CMake](https://imgur.com/XCZhXsl.png)
-4. Click [Configure] button, and select your correct Visual Studio Version.
+4. Click [Configure] button, and select your correct Visual Studio Version(64-bit recommended).
 ![CMake_Configure](https://imgur.com/YE60tsv.png)
 5. Click [Generate] button. If error occurs, check your configurations / requirements again.
 ![CMake_Generate](https://imgur.com/sXesJ9w.png)
