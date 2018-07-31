@@ -1,5 +1,6 @@
 ## BLAS LV1 Example
 
+[예시 목록으로](Examples)
 
 ```C
 #include "mother.h"
@@ -168,4 +169,4 @@ int main() {
   return 0;
 }
 ```
-<a href="#" onclick="history.go(-2)">뒤로가기</a>
+[예시 목록으로](Examples)
