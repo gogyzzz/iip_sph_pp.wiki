@@ -45,7 +45,7 @@ if not sudo apt-get install vim-gnome
 ```
 set clipboard=unnamedplus
 ```
-install xclip
+install xclip  
 .tmux.conf
 ```
 bind -t vi-copy y copy-pipe "xclip -sel clip -i"
