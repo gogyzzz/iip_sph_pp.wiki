@@ -168,4 +168,4 @@ int main() {
   return 0;
 }
 ```
-<a href="#" onclick="history.back()">뒤로가기</a>
+<a href="#" onclick="history.go(-2)">뒤로가기</a>
