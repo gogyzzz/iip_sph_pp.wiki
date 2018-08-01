@@ -1,33 +1,14 @@
 ---
 
-# 던져둔것7
+# 던져둔것
+invert.h 복소수 구현
+
 submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 변환 아니면 병용?
 OMP schadule 적용하나?
-
-CMAT DTYPE  : c
-CMAT CTYPE  : cc -> u
-
-CMAKE findBLAS 의 MKL 지원여부 테스트 - 잘 되는지-  
-리눅스 환경에선 별도의 설치가- 환경변수 등록- 없는데, 설치가 있는지 ? 아니면 셋팅하는게 있는지?
--> 리눅스에서도 자동으로 MKL을 잡았다, 내가 환경변수에 몇가지 등록을 해놔서 그런듯한데. 제너럴하게
-적용되는지 확인해야함
 
 + 가이드 만들기
 MKL - 윈도우 함
 OpenBLAS  - linux함 
-
-역행렬 구하는 cpp 코드 https://www.quora.com/How-do-I-make-a-C++-program-to-get-the-inverse-of-a-matrix-100-X-100
-
-알기쉬운 역행렬 구하기 https://www.mathsisfun.com/algebra/matrix-inverse-row-operations-gauss-jordan.html
-
-크래머룰 위키 https://en.wikipedia.org/wiki/Cramer%27s_rule
-
-정석적인 역행렬 구하는 코드 https://www.codeproject.com/Questions/754429/C-Program-to-calculate-inverse-of-matrix-n-n
-
-긱4긱 역행렬 페이지 https://www.geeksforgeeks.org/adjoint-inverse-matrix/
-
-정규 분포 난수 생성
-https://stackoverflow.com/questions/2325472/generate-random-numbers-following-a-normal-distribution-in-c-c
 
 Date | WHAT I DID 
 ---|---
@@ -44,3 +25,22 @@ Date | WHAT I DID
 7.27|shiftdim, permutate 구현, Matlab bin 파일 IO 구현 , min_mat,max_mat 구현, getbydim,setbydim구현, CMAKE visual studio 호환 fix, gemm & axpy 에 batch 추가
 7.30|diagonal, trace, 2X2 ~ 6X6까지 inverse, determinant 구현
 7.31| LU decompostion.. wiki에서 가져욘 invert는 작동이 되는걸 확인했으나, LU 자체가 문제, 대부분의 오픈 코드는 divide by zero를 예외처리하지 않은코드고, 있더라도 이차원배열에 메이저가 달라서 다 고쳐야한다. 새로 짜는게 나을지 고치는게 나을지.. 짠 코드에 pivoting만 추가하면 될련지?
+8.1| 모든 case에 대해 작동하는 LU decomposition을 만들지도, 찾지도 못함.대부분 작동하는 수준에서 그쳤다. 대부분이란 것은 쓸모가 없다. 문제는 완전함을 위해 가져온 LAPACK 도 특정케이스에 대해 잘못된 결과를 뱉는다는것, 사용의 문제로 보긴 힘들것같다. 넣는것도 몇개없으니까. WORK라는 dgetri의 인자가 걸리긴하는데 좀 알아봐야겠다.
+
+
+<details><summary>links</summary>
+
+역행렬 구하는 cpp 코드 https://www.quora.com/How-do-I-make-a-C++-program-to-get-the-inverse-of-a-matrix-100-X-100
+
+알기쉬운 역행렬 구하기 https://www.mathsisfun.com/algebra/matrix-inverse-row-operations-gauss-jordan.html
+
+크래머룰 위키 https://en.wikipedia.org/wiki/Cramer%27s_rule
+
+정석적인 역행렬 구하는 코드 https://www.codeproject.com/Questions/754429/C-Program-to-calculate-inverse-of-matrix-n-n
+
+긱4긱 역행렬 페이지 https://www.geeksforgeeks.org/adjoint-inverse-matrix/
+
+정규 분포 난수 생성
+https://stackoverflow.com/questions/2325472/generate-random-numbers-following-a-normal-distribution-in-c-c
+
+</details>
