@@ -22,6 +22,10 @@ double cblas_dzasum (const MKL_INT n, const void *x, const MKL_INT incx);
 
 해당 BLAS 함수들은 OpenBLAS에 없습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
 
+## cblas_crotg(), cblas_zrotg()
+
+해당 BLAS 함수들은 OpenBLAS에 없습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
+
 ## cblas_idamin(), cblas_isamin()
 
 해당 BLAS 함수들은 OpenBLAS에 선언만 되어있고 구현되지 않았습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
