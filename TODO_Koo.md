@@ -3,6 +3,8 @@
 # 던져둔것
 역행렬 구하는거 batch 해야하나?
 
+OpenBLAS LAPACK symbol error 발생, 복소수 역행렬부분 자기자신을 포함한 연산시 임시변수 다 추가해야함
+
 submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 변환 아니면 병용?
 OMP schadule 적용하나?
 
@@ -26,7 +28,7 @@ Date | WHAT I DID
 7.30|diagonal, trace, 2X2 ~ 6X6까지 inverse, determinant 구현
 7.31| LU decompostion.. wiki에서 가져욘 invert는 작동이 되는걸 확인했으나, LU 자체가 문제, 대부분의 오픈 코드는 divide by zero를 예외처리하지 않은코드고, 있더라도 이차원배열에 메이저가 달라서 다 고쳐야한다. 새로 짜는게 나을지 고치는게 나을지.. 짠 코드에 pivoting만 추가하면 될련지?
 8.1| 모든 case에 대해 작동하는 LU decomposition을 만들지도, 찾지도 못함.대부분 작동하는 수준에서 그쳤다. 대부분이란 것은 쓸모가 없다. 문제는 완전함을 위해 가져온 LAPACK 도 특정케이스에 대해 잘못된 결과를 뱉는다는것, 사용의 문제로 보긴 힘들것같다. 넣는것도 몇개없으니까. WORK라는 dgetri의 인자가 걸리긴하는데 좀 알아봐야겠다.
-8.2| 복소수 타입의 행렬의 역행렬 함수 추가. 행렬식의 경우 ASSERT 사용 방식에 관한 논의가 필요한거 같아. 예외처리는 하지 않았다.  LAPACK은 오류는 테스트 행렬의 인자 하나가 초기화가 안되서 그랬던것 OPENBLAS와 MKL에 LAPACK이 포함되어있었다. LAPACKE_를 붙여주면 된다. 해당 사항에 대한 필요 코드를 추가함. 
+8.2| 복소수 타입의 행렬의 역행렬 함수 추가. 행렬식의 경우 ASSERT 사용 방식에 관한 논의가 필요한거 같아. 예외처리는 하지 않았다.  LAPACK은 오류는 테스트 행렬의 인자 하나가 초기화가 안되서 그랬던것 OPENBLAS와 MKL에 LAPACK이 포함되어있었다. LAPACKE_를 붙여주면 된다. 해당 사항에 대한 필요 코드를 추가함. OpenBLAS LAPACK symbol error 발생, 복소수 역행렬부분 자기자신을 포함한 연산시 임시변수 다 추가해야함
 
 
 <details><summary>links</summary>
