@@ -1,7 +1,7 @@
 ---
 
 # 던져둔것
-invert.h 복소수 구현
+역행렬 구하는거 batch 해야하나?
 
 submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 변환 아니면 병용?
 OMP schadule 적용하나?
