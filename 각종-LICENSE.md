@@ -1,3 +1,5 @@
+https://www.olis.or.kr/license/Detailselect.do?lId=1088&mapCode=010092
+
 + Mozilla Public License 2.0
 
 항목|값
