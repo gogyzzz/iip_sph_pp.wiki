@@ -35,13 +35,22 @@ Contents
 
 # 2. Linux
 ## Requirements  
-* CUDA Toolkit 8.0 or higher
-* Visual Studio (2013 recommended)
 * CMake
+* (Optional)Optional Libraries
 ## Step
 1. Download / Clone this project.
-2. Run CMake.
-3. Make.
+```bash
+mkdir build
+cd build
+cmake .. (with option)
+make
+```
+### option
+option | description
+---|---
+-DUSE_OPEN|Use OpenBLAS, openblas must be installed within PATH
+-DUSE_MKL|Use Intel MKL, Not supported in LINUX for now
+-DUSE_OPENMP|Enable OpenMP
 
 # 3. Note
 ## Git
