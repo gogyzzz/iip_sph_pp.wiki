@@ -274,10 +274,9 @@ ctrace
 create_hermit
 hermit
 
-id_MAT
+id_MAT       -> ident_mat
 
-Inverse
-invers
+invers      -> 삭제
 
 free
 free_MAT
@@ -423,8 +422,8 @@ amin_cmat
 
 stopwatch
 
-getFILETIMEoffset
-clock_gettime
+getFILETIMEoffset -> get_filetime_offset
+clock_gettime     -> get_clock_time
 stopwatch
 
 
@@ -434,21 +433,21 @@ compare_cmat
 
 perform_test
 do_test
-post_append
+post_append   -> append_post
 
 
-iip_malloc
-iip_free
+iip_malloc     -> mpalloc
+iip_free       -> mpfree
 init
 finit
 
-read_WAV
+read_WAV      ->read_wav
 
-write_WAV
+write_WAV     ->write_wav
 
-WAV2MAT
+WAV2MAT       ->wav2mat
 
-WAV_BUF2MAT
+WAV_BUF2MAT   ->wav_buf2mat
 MAT2WAV
 
 free_WAV
