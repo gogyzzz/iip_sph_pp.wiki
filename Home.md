@@ -1,13 +1,18 @@
-## 목적
+# IIP speech preprocessing
 
-음성 전처리 알고리즘을 각종 환경에 대응 가능하도록 하나의 코드로 작성할 수 있는 라이브러리 개발
+C library for speech preprocessing.
 
-## 타겟 환경
+## Target Platform
+* Ubuntu 16.04 x64 (or higher)
+* Windows 10 x64
+* Mac high sierra 10.13.5
+* 임베디드 보드(라즈베리 파이나 zynx 보드 등)
 
-- ubuntu linux 16.04(x64, CUDA 8.0)
-- windows 10 (x64, CUDA 9.0)
-- mac high sierra 10.13.5(no CUDA supported)
-- 임베디드 보드(라즈베리 파이나 zynx 보드 등)
+## Requirement
+* cmake 3.6 or higher  
+* (OPTION) OpenBLAS  
+* (OPTION) IntelMKL  
+* (OPTION) OpenMP  
 
 ## 개발순서
 
@@ -18,11 +23,17 @@
 1. Basic signal processing 
 1. Speech preprocessing
 
-## 시작하기
-- [설치가이드](Install_Guide)
-- [Windows MKL 설치](Intel_MKL_설치_및_사용_[WINDOWS])
-- [OpenBLAS](OpenBLAS_[linux])
+## Installation
+[설치 가이드](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide) 참조.
 
-## Reference
-- [미지원 함수 목록](미지원_blas_함수)
-- [잠재적인 오차](오차)
+## Example
+[Code Example](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples) 참조.
+
+## 참고
+* [Intel MKL Reference](https://software.intel.com/en-us/mkl-developer-reference-c-overview)
+* [Netlib.org](http://www.netlib.org/)
+* [Discussion with SY](https://docs.google.com/document/d/1rCuWjxcCX7lz-VraY0BthAHz8QdSYxDVFVWy7HIMcDo/edit)
+* [Open audio library study document](https://github.com/kooBH/OpenAudioLibraryStudy)
+
+## LICENSE
+> AWESOME TEXT
