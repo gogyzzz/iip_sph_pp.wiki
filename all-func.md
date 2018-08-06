@@ -151,7 +151,7 @@ cgemm
 fill
 cfill
 
-allocMAT
+alloc_MAT     -> alloc_mat
 alloc_MAT_1d
 alloc_MAT_2d
 alloc_MAT_3d
@@ -161,7 +161,7 @@ alloc_CMAT_1d
 alloc_CMAT_2d
 alloc_CMAT_3d
 
-mem_MAT
+mem_MAT     -> mpalloc_mat (memory pool : mp, openmp : mp ??)
 mem_MAT_1d
 mem_MAT_2d
 mem_MAT_3d
@@ -209,7 +209,7 @@ csubmat_1d
 csubmat_2d
 csubmat_3d
 
-mem_submat
+mem_submat -> mpsubmat?
 mem_submat
 mem_submat_1d
 mem_submat_2d
@@ -219,10 +219,10 @@ mem_csubmat_1d
 mem_csubmat_2d
 mem_csubmat_3d
 
-new_dim
-
-getbydim
-cgetbydim
+new_dim : DIM 을 쓰는가? 쓸건가? 
+ 
+getbydim -> get_by_dim
+cgetbydim -> cget_by_dim
 
 setbydim
 csetbydim
