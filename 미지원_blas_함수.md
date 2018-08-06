@@ -20,6 +20,7 @@ double cblas_dsdot (const MKL_INT n, const float *sx, const MKL_INT incx, const 
 
 해당 BLAS 함수들은 OpenBLAS에 선언만 되어있고 구현되지 않았습니다. IntelMKL에는 있습니다만 현재 native C로 동작하게 했습니다.
 
+<!--
 # Else
 ## func_name
 ```
@@ -27,3 +28,4 @@ function prototype
 ```
 [Reference](미지원_blas_함수)  
   reason(if possible)
+-->
