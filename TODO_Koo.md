@@ -30,7 +30,7 @@ Date | WHAT I DID
 8.1| 모든 case에 대해 작동하는 LU decomposition을 만들지도, 찾지도 못함.대부분 작동하는 수준에서 그쳤다. 대부분이란 것은 쓸모가 없다. 문제는 완전함을 위해 가져온 LAPACK 도 특정케이스에 대해 잘못된 결과를 뱉는다는것, 사용의 문제로 보긴 힘들것같다. 넣는것도 몇개없으니까. WORK라는 dgetri의 인자가 걸리긴하는데 좀 알아봐야겠다.
 8.2| 복소수 타입의 행렬의 역행렬 함수 추가. 행렬식의 경우 ASSERT 사용 방식에 관한 논의가 필요한거 같아. 예외처리는 하지 않았다.  LAPACK은 오류는 테스트 행렬의 인자 하나가 초기화가 안되서 그랬던것 OPENBLAS와 MKL에 LAPACK이 포함되어있었다. LAPACKE_를 붙여주면 된다. 해당 사항에 대한 필요 코드를 추가함. OpenBLAS LAPACK symbol error 발생, 복소수 역행렬부분 자기자신을 포함한 연산시 임시변수 다 추가해야함
 8.3| 복소수 역행렬 오류 해결, OpenBLAS는 git 으로 make,install 하면 해결, 기능 테스트 자동화 코드 구현 중
-
+8.6| 함수이름, 매크로 이름 정리
 
 <details><summary>links</summary>
 
