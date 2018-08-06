@@ -10,6 +10,7 @@
   * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/알려진-문제)
   * [_**API Document**_](https://github.com/gogyzzz/iip_sph_pp/wiki/API_Document)
   * [Code Examples](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples)
+  * [Code Style](https://github.com/gogyzzz/iip_sph_pp/wiki/Code-Style)
 
   <details><summary> 용어사전 </summary>
 
@@ -23,8 +24,6 @@
   * [WAV_BUF](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav_buf)
 
   </details>
-
-  * [Code Style](https://github.com/gogyzzz/iip_sph_pp/wiki/Code-Style)
 
 ## ETC..
 * [memo](https://github.com/gogyzzz/iip_sph_pp/wiki/memo)
