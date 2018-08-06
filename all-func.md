@@ -423,7 +423,7 @@ amin_cmat
 stopwatch
 
 getFILETIMEoffset -> get_filetime_offset
-clock_gettime     -> get_clock_time
+clock_gettime     : linux의 경우 time.h에 있는함수
 stopwatch
 
 
