@@ -1,5 +1,9 @@
 https://www.olis.or.kr/license/Detailselect.do?lId=1088&mapCode=010092
 
+1. BLAZE : New BSD
+2. OpenBLAS : BSD
+3. Intel MKL : [Intel Simplified Software License ](https://software.intel.com/en-us/license/intel-simplified-software-license)
+
 ## MIT License
 
 항목 | 값
