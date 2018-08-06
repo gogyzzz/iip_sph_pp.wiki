@@ -517,15 +517,15 @@ C = A * B
 
 # 5. [wav File Operation](#index)<a name = "wav"></a>
 
-## read_WAV()
+## read_wav()
 ```C
-WAV * read_WAV(char* file_path);
+WAV * read_wav(char* file_path);
 ```
 file_path에서 .wav파일을 읽어와 [구조체 WAV][_wav]* 를 반환합니다. 
 
-## write_WAV()
+## write_wav()
 ```C
-void write_WAV(WAV* wav,char* file_path);
+void write_wav(WAV* wav,char* file_path);
 ```
 [구조체 WAV][_wav]* wav 에 담긴 정보로 file_path에 .wav 파일을 저장합니다.
   
@@ -551,15 +551,15 @@ WAV * MAT2WAV(MAT* mat,UINT sample_rate);
 2차원 [실수형 matrix][_mat]* mat을 [구조체 WAV][_wav]* 로 반환합니다.  
 채널수는 d1의 값이며, 버퍼크기는 d0의 값입니다. 샘플레이트를 인자로 받습니다.  
 
-## free_WAV()
+## free_wav()
 ```C
-void free_WAV(WAV* wav);
+void free_wav(WAV* wav);
 ```
 [구조체 WAV][_wav]*를 해제합니다.
 
-## print_WAV()
+## print_wav()
 ```C
-void print_WAV(WAV* wav);
+void print_wav(WAV* wav);
 ```
 [구조체 WAV][_wav]*의 헤더정보를 출력합니다.
 
