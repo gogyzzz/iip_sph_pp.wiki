@@ -1,5 +1,9 @@
 _Code Examples_
 ===
+
+### TODO
+난수사용, permute, inverse, matlab binary file io
+
 ## 1. blas_lv1
 **[예제 코드](EX_BLAS_LV1)** 참조.
 
