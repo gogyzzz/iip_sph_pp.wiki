@@ -8,3 +8,6 @@
 
 ## 18.08.06
 > readme.md 정리 및 wiki page 정리, license 조사
+
+## 18.08.07
+> MPL 2.0 License template 적용
