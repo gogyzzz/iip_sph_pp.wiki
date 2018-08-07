@@ -10,37 +10,40 @@
 1. [time](#time)
 1. [type](#type)
 
+## GENERAL RULE 
+ shape | operation
+---|--- 
+ {func} |  DTYPE matrix MAT operation   
+ c{func}|{func} with CTYPE matrix CMAT    
+ {func}_inc | {func} with DTYPE array with increment and size  
+ c{func}_inc | c{func} with CTYPE array   
+
+ + If there is {func} about two diffrent type matrix  
+ c{func} : {func} with CMAT and MAT   
+ u{func} : {func} with CMAT and CMAT  
+ 
+ + {func}_inc  
+ size : how many elements?  
+ increment(inc) : interval of array  
+   
+ ex)   
+ MAT A(4,3)  
+ {func}_inc(UINT size,DTYPE*X,ITER incx)  
+
+ usage  | operation
+  ---|---
+ {func}_inc(12,A->data,1) | for all elements, equal to {func}(A)  
+ {func}_inc(4,A->data,1) |for first column  
+ {func}_inc(4,&(A->data[4]),1)| for second column  
+ {func}_inc(3,A,4) | for first row  
+ {func}_inc(3,&(A->data[1]),4) | for second row  
+
+ By adjusting argument, row or column operation is available.  
+
+
 ## [matrix](#index)<a name = "matrix"></a>
 ```C
-/* GENERAL RULE
- *
- * {func} :  DTYPE matrix MAT operation
- * c{func} : {func} with CTYPE matrix CMAT 
- * {func}_inc : {func} with DTYPE array with increment and size
- * c{func}_inc : c{func} with CTYPE array 
- * 
- * + {func}(UINT d0, ...);
- *   this function has overloading by number of arguments
- *   {func}(d0);
- *   {func}(d0,d1);
- *   {func}(d0,d1,d2);
- *   all work
- *
- * + in {func}_inc
- * size : how many elements?
- * increment(inc) : interval of array
- * ex)
- * MAT A(4,3)
- * {func}_inc(UINT size,DTYPE*X,ITER incx)
- * 
- * {func}_inc(12,A->data,1) : for all elements, equal to {func}(A)
- * {func}_inc(4,A->data,1) : for first column
- * {func}_inc(4,&(A->data[4]),1) : for second column
- * {func}_inc(3,A,4) : for first row
- * {func}_inc(3,&(A->data[1]),4) : for second row
- *
- * By adjusting argument, row or column operation is available.
- * */
+
 
 /*fill every elements of matrix as v*/
 void fill(MAT* mat, DTYPE v);
@@ -236,31 +239,7 @@ void mpfree_cmat(CMAT* mat_in_memory_pool);
 ## blas_lv1<a name="blas1"></a>
 
 ```C
-/* GENERAL RULE
- * {func} :  DTYPE matrix MAT operation
- * c{func} : {func} with CTYPE matrix CMAT 
- * {func}_inc : {func} with DTYPE array with increment and size
- * c{func}_inc : c{func} with CTYPE array 
- *
- * + If there is {func} about two mat
- * c{func} : {func} with CMAT and MAT
- * u{func} : {func} with CMAT and CMAT
- *
- * + in {func}_inc
- * size : how many elements?
- * increment(inc) : interval of array
- * ex)
- * MAT A(4,3)
- * {func}_inc(UINT size,DTYPE*X,ITER incx)
- * 
- * {func}_inc(12,A->data,1) : for all elements, equal to {func}(A)
- * {func}_inc(4,A->data,1) : for first column
- * {func}_inc(4,&(A->data[4]),1) : for second column
- * {func}_inc(3,A,4) : for first row
- * {func}_inc(3,&(A->data[1]),4) : for second row
- *
- * By adjusting argument, row or column operation is available.
- * */
+
 
 /* Y = AX + Y */
 void axpy(DTYPE alpha, MAT *x, MAT *y);
@@ -540,27 +519,6 @@ CTYPE cdet_nbyn(CMAT* mat);
 
 ## [math](#index)<a name = "math"></a>
 ```C
-/* GENERAL RULE
- * {func} :  DTYPE matrix MAT operation
- * c{func} : {func} with CTYPE matrix CMAT 
- * {func}_inc : {func} with DTYPE array with increment and size
- * c{func}_inc : c{func} with CTYPE array 
- *
- * + in {func}_inc
- * size : how many elements?
- * increment(inc) : interval of array
- * ex)
- * MAT A(4,3)
- * {func}_inc(UINT size,DTYPE*X,ITER incx)
- * 
- * {func}_inc(12,A->data,1) : for all elements, equal to {func}(A)
- * {func}_inc(4,A->data,1) : for first column
- * {func}_inc(4,&(A->data[4]),1) : for second column
- * {func}_inc(3,A,4) : for first row
- * {func}_inc(3,&(A->data[1]),4) : for second row
- *
- * By adjusting argument, row or column operation is available.
- * */
 
 /**** SQUARE ROOT ****/
 void sqrt_mat(MAT* mat);
@@ -765,36 +723,11 @@ long long get_micro_sec();
 
 ## [type](#index)<a name = "type"></a>
 ```C
-/*
- * ===========================================================
- *           Copyright (c) 2018, __IIPLAB__
- *                All rights reserved.
- * 
- * This Source Code Form is subject to the terms of
- * the Mozilla Public License, v. 2.0. 
- * If a copy of the MPL was not distributed with this file,
- *  You can obtain one at http://mozilla.org/MPL/2.0/.
- * ===========================================================
- */
-#ifndef IIP_TYPE_H
-#define IIP_TYPE_H
-
-#include <complex.h>
-#include <math.h>
-#include <memory.h>
-#include <stdint.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-// random
-#include <time.h>
-// DBL_MAX, FLT_MAX
-#include <float.h>
-
+/*If set by 1, every function call with print its name*/
 #define DEBUG 0
 
 /***********************************
-* 이 부분은 직접 해주세요
+* Set This Section Manually
 *********************************** */
 #define DTYPE double
 /*
@@ -803,7 +736,6 @@ long long get_micro_sec();
 * */
 #define NTYPE 1
 /************************************
-*여기까지 설정해주세요
 *********************************** */
 
 #define MAX_CHAR 256
@@ -818,55 +750,6 @@ long long get_micro_sec();
 #define UINT uint32_t
 #define SINT int32_t
 #define ITER long
-
-#if USE_CUDA
-#define NoTran CUBLAS_OP_N
-#define Tran CUBLAS_OP_T
-#define CTran CUBLAS_OP_C
-#else
-#define NoTran 111
-#define Tran 112
-#define CTran 113
-#endif
-
-/**** LIBRARY SETTING ****/
-
-#if USE_CUDA
-#include "cuda_runtime.h"
-#include "device_launch_parameters.h"
-#endif
-
-#if OS_WIN
-#include <windows.h>
-#endif
-
-#if USE_OPEN
-#include "cblas.h"
-#endif
-
-#if USE_MKL
-#include "mkl.h"
-#endif
-
-#if USE_CBLAS
-#include "lapacke.h"
-#endif
-
-#if USE_CUDA
-#include "cublas_v2.h"
-extern cublasHandle_t handle;
-extern UINT max_thread;
-extern UINT max_block;
-
-#endif
-
-/*
-* #define AA BB
-* str(AA) -> 'AA'
-* xstr(AA) -> 'BB'
-* */
-#define str(x) #x
-#define xstr(x) str(x)
 
 /**** STRUCT ****/
 typedef struct MAT {
@@ -902,35 +785,6 @@ typedef struct DIM {
   UINT d2;
 } DIM;
 
-/**** MACRO FOR MACRO ****/
-#if OS_WIN
-#define __func__ __FUNCTION__
-#endif
-/*
-오버로딩
-#define 오버로딩매크로(_x(함수중 가장 인자가 적은수의 인자수만큼), 함수 수만큼,
-...)맨 오른쪽 것
-#define 오버로딩할함수(...) 오버로딩매크로(__VA_ARGS__, 함수들)(__VA_ARGS__)
-__VA_ARGS__는 함수의 인자의 매크로
-EX)
-void f1(arg1,arg2)
-void f2(arg1,arg2,arg3)
-인자가 가장적은 함수의 인자가 2개이기 때문에
-_x,_xx
-함수가 2개니까
-_2,_1
-#define o_f(_x,_xx, _2, _1) _1
-#define f(...) o_f(__VA_ARGS__, f2, f1)(__VA_ARGS__)
-*/
-
-// CAST CTYPE POINTER TO CUDA_COMPLEX TYPE POINTER
-#if NTYPE == 0
-#define CU_CX(x) (cuComplex*)(void*)(x)
-
-#elif NTYPE == 1
-#define CU_CX(x) (cuDoubleComplex*)(void*)(x)
-
-#endif
 
 /*******************************
 **** MACRO FOR TPYE CASITNG*****
@@ -994,64 +848,4 @@ _2,_1
     x = t;            \
   }
 
-/****************
-**** ASSERT *****
-*****************/
-
-/**** ASSERT MACRO ****/
-#define DIM_INVAL 1
-#define ARG_INVAL 2
-#define NO_FILE 3
-#define NOT_SQUARE 4
-#define DET_FAIL 5
-
-/**** ASSERT FUNCTION ****/
-#define ASSERT(x)                                                             \
-  {                                                                           \
-    if (x == 1) {                                                             \
-      printf("WARNING(%s) : invalid dimension\n", __func__);                  \
-      return;                                                                 \
-    } else if (x == 2) {                                                      \
-      printf("WARNING(%s) : invalid argument\n", __func__);                   \
-      return;                                                                 \
-    } else if (x == 3) {                                                      \
-      printf("ERROR(%s)   : no such file exits \n", __func__);                \
-      exit(-1);                                                               \
-    } else if (x == 4) {                                                      \
-      printf("WARNING(%s) : This function requires SQAURE MATRIX \n",         \
-             __func__);                                                       \
-      return;                                                                 \
-    } else if (x == 5) {                                                      \
-      printf("WARNING(%s) : Matrix is singular, |det| < FEZRO \n", __func__); \
-      return;                                                                 \
-    }                                                                         \
-  }
-
-/*****************************
- **** MEMORY MANAGER *********
- *****************************/
-#define MAX_MEM_PAGE 20
-#define MEM_PAGE_BASIC_SIZE 256
-#define LOG_ALLOC_UNIT 8  // 4 for float, 8 for double
-
-typedef struct USED_MEM {
-  unsigned long long int frag_idx;
-  unsigned long long int size;
-} USED_MEM;
-
-//메모리풀
-static void* memory_pool[MAX_MEM_PAGE];
-//
-static USED_MEM* memory_log[MAX_MEM_PAGE];
-
-//해당 페이지에 몇 덩어리가 할당 되어있나
-static unsigned long long int log_cnt[MAX_MEM_PAGE];
-static unsigned int pool_cnt;
-signed long long int page_alloc_isable(int page_idx,
-                                       unsigned long long int require_size);
-void* mpalloc(unsigned long long int size);
-void mpfree(void* ptr);
-void init(UINT mem_pool_size);
-void finit();
-#endif
 ```
