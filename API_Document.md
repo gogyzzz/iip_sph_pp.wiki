@@ -271,7 +271,7 @@ void add(DTYPE alpha, MAT*mat);
 ```
 [실수형 matrix][_mat]* mat의 모든 원소에 [실수][_dtype] alpha를 더합. 
 
-<details><summary>파생형(있다면)</summary>
+<details><summary>파생형</summary>
 
 ## add_inc()
 ```C
