@@ -105,3 +105,18 @@ https://www.olis.or.kr/images/egovframework/olisImage/common/OpensourceSW_Licens
     소스코드를 제공하거나 입수할 수 있는 방법에 대한 고지
     라이선스 고지사항에 포함된 내용의 수정 금지
     법령이나 규제로 인해 규정의 준수가 불가능할 경우 관련 제한사항과 영향을 받는 코드에 관한 설명문을 포함할 것
+
+
+```C
+
+/*
+ * ============================================================================================================
+ *                                      Copyright (c) 2018, __IIPLAB__
+ *                                         All rights reserved.
+ * 
+ * This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. 
+ * If a copy of the MPL was not distributed with this file, You can obtain one at http://mozilla.org/MPL/2.0/.
+ * ============================================================================================================
+ */
+
+```
