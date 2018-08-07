@@ -1,5 +1,5 @@
 + What This Code does
-1. allocate 3 matrix with dimension(10,10,10)
+1. allocate 3 matrixes with dimension(10,10,10)
 2. read d_10_10_10.bin file into A
 3. get random numbers with mean= 0, std = 100 to B
 4. multiply A,B into C
