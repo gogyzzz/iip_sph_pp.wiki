@@ -1,8 +1,8 @@
 # **[HOME](https://github.com/gogyzzz/iip_sph_pp/wiki)**
 
 ## Getting Started
-  - [설치가이드](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
-  - [Windows MKL 설치](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel_MKL_설치_및_사용_[WINDOWS])
+  - [installation guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
+  - [Windows MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel_MKL_Install_and_Usage_%5BWINDOWS%5D)
   - [OpenBLAS](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
 
 ## Reference
