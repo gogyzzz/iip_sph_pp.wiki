@@ -1,22 +1,33 @@
 ## INDEX<a name="index"></a>
+1. [type](#type)
+1. [math](#math)
 1. [matrix](#matrix)
 1. [blas_lv1](#blas1)
 1. [blas_lv2](#blas2)
 1. [blas_lv3](#blas3)
 1. [invert](#invert)
-1. [math](#math)
 1. [wav](#wav)
 1. [io](#io)
 1. [time](#time)
-1. [type](#type)
 
-## GENERAL RULE 
- shape | operation | feature
----|---|---
- {func} |  DTYPE matrix MAT operation   | easy interface for real matrix
- c{func}|{func} with CTYPE matrix CMAT    | easy interface for complex matrix
- {func}_inc | {func} with DTYPE array with increment and size  | advanced interface for real matrix
- c{func}_inc | c{func} with CTYPE array     | advanced interface for complex matrix
+## Data type
+type | meaning
+---|---
+DTYPE | real value (float or double. you can set precision on option)
+CTYPE | complex (float or double)
+
+## Naming rule
+
+Most functions are named {verb(,verb)}_{(noun(,noun)}
+
+prefix | meaning
+---|---
+c | output type is complex. 
+u | input/output types are complex.
+
+postfix | meaning
+---|---
+_inc | submatrix operation with increment (see openblas function's usage)
 
  + If there is {func} about two diffrent type matrix  
  c{func} : {func} with CMAT and MAT   
@@ -24,7 +35,7 @@
  
  + {func}_inc  
  size : how many elements?  
- increment(inc) : interval of array  
+ increment(inc) : stride of array  
    
  ex)   
  MAT A(4,3)  
@@ -40,6 +51,135 @@
 
  By adjusting argument, row or column operation is available.  
 
+
+## [type](#index)<a name = "type"></a>
+```C
+/*If set by 1, every function call with print its name*/
+#define DEBUG 0
+
+/***********************************
+* Set This Section Manually
+*********************************** */
+#define DTYPE double
+/*
+* If DTYPE = float  ->  set NTYPE = 0
+* If DTYPE = double ->  set NTYPE = 1
+* */
+#define NTYPE 1
+/************************************
+*********************************** */
+
+#define MAX_CHAR 256
+#define FZERO 1e-10
+
+#if NTYPE == 0
+#define INF FLT_MAX
+#elif NTYPE == 1
+#define INF DBL_MAX
+#endif
+
+#define UINT uint32_t
+#define SINT int32_t
+#define ITER long
+
+/**** STRUCT ****/
+typedef struct MAT {
+  DTYPE* data;
+  UINT ndim;
+  UINT d0;
+  UINT d1;
+  UINT d2;
+} MAT;
+
+typedef struct CTYPE {
+  DTYPE re;
+  DTYPE im;
+} CTYPE;
+
+typedef struct CMAT {
+  CTYPE* data;
+  UINT ndim;
+  UINT d0;
+  UINT d1;
+  UINT d2;
+} CMAT;
+
+typedef struct RANGE {
+  UINT s0, e0;  // d0 range
+  UINT s1, e1;  // d1 range
+  UINT s2, e2;  // d2 range
+} RANGE;
+
+typedef struct DIM {
+  UINT d0;
+  UINT d1;
+  UINT d2;
+} DIM;
+
+
+/*******************************
+**** MACRO FOR TPYE CASITNG*****
+********************************/
+#if OS_UNIX
+#define CXF(X) (*(complex float*)(&X))
+#define CXD(X) (*(complex double*)(&X))
+#elif OS_WIN
+#define CXF(X) (*(_Fcomplex*)(&X))
+#define CXD(X) (*(_Dcomplex*)(&X))
+#endif
+
+/*************************************
+ **** MACRO FUNCTIONS ****
+ *************************************/
+// Y*=X
+#define CXMUL(Y, X, T)                \
+  {                                   \
+    T = Y.re;                         \
+    Y.re = Y.re * X.re - Y.im * X.im; \
+    Y.im = T * X.im + Y.im * X.re;    \
+  }
+// Y+=X
+#define CXADD(Y, X)     \
+  {                     \
+    Y.re = Y.re + X.re; \
+    Y.im = Y.im + X.im; \
+  }
+// Y+=A*B
+#define CXADD_mul(Y, A, B)                               \
+  {                                                      \
+    (Y.re) = (Y.re) + (A.re) * (B.re) - (A.im) * (B.im); \
+    (Y.im) = (Y.im) + (A.re) * (B.im) + (A.im) * (B.re); \
+  }
+// Y = A*B
+#define CXEMUL(Y, A, B)                       \
+  {                                           \
+    Y.re = (A.re) * (B.re) - (A.im) * (B.im); \
+    Y.im = (A.re) * (B.im) + (A.im) + (B.re); \
+  }
+
+// Y = A/B
+#define CXEDIV(Y, A, B)                             \
+  {                                                 \
+    Y.re = ((A.re) * (B.re) + (A.im) * (B.im)) /    \
+           (((B.re) * (B.re)) + ((B.im) * (B.im))); \
+    Y.im = ((A.im) * (B.re) - (A.re) * (B.im)) /    \
+           (((B.re) * (B.re)) + ((B.im) * (B.im))); \
+  }
+
+#define CXEADD(Y, A, B) \
+  {                     \
+    Y.re = A.re + B.re; \
+    Y.im = A.im + B.im; \
+  }
+
+#define SWAP(x, y, t) \
+  {                   \
+    t = y;            \
+    y = x;            \
+    x = t;            \
+  }
+
+```
 
 ## [matrix](#index)<a name = "matrix"></a>
 ```C
@@ -721,131 +861,3 @@ long long get_micro_sec();
 ```
 
 
-## [type](#index)<a name = "type"></a>
-```C
-/*If set by 1, every function call with print its name*/
-#define DEBUG 0
-
-/***********************************
-* Set This Section Manually
-*********************************** */
-#define DTYPE double
-/*
-* If DTYPE = float  ->  set NTYPE = 0
-* If DTYPE = double ->  set NTYPE = 1
-* */
-#define NTYPE 1
-/************************************
-*********************************** */
-
-#define MAX_CHAR 256
-#define FZERO 1e-10
-
-#if NTYPE == 0
-#define INF FLT_MAX
-#elif NTYPE == 1
-#define INF DBL_MAX
-#endif
-
-#define UINT uint32_t
-#define SINT int32_t
-#define ITER long
-
-/**** STRUCT ****/
-typedef struct MAT {
-  DTYPE* data;
-  UINT ndim;
-  UINT d0;
-  UINT d1;
-  UINT d2;
-} MAT;
-
-typedef struct CTYPE {
-  DTYPE re;
-  DTYPE im;
-} CTYPE;
-
-typedef struct CMAT {
-  CTYPE* data;
-  UINT ndim;
-  UINT d0;
-  UINT d1;
-  UINT d2;
-} CMAT;
-
-typedef struct RANGE {
-  UINT s0, e0;  // d0 range
-  UINT s1, e1;  // d1 range
-  UINT s2, e2;  // d2 range
-} RANGE;
-
-typedef struct DIM {
-  UINT d0;
-  UINT d1;
-  UINT d2;
-} DIM;
-
-
-/*******************************
-**** MACRO FOR TPYE CASITNG*****
-********************************/
-#if OS_UNIX
-#define CXF(X) (*(complex float*)(&X))
-#define CXD(X) (*(complex double*)(&X))
-#elif OS_WIN
-#define CXF(X) (*(_Fcomplex*)(&X))
-#define CXD(X) (*(_Dcomplex*)(&X))
-#endif
-
-/*************************************
- **** MACRO FUNCTIONS ****
- *************************************/
-// Y*=X
-#define CXMUL(Y, X, T)                \
-  {                                   \
-    T = Y.re;                         \
-    Y.re = Y.re * X.re - Y.im * X.im; \
-    Y.im = T * X.im + Y.im * X.re;    \
-  }
-// Y+=X
-#define CXADD(Y, X)     \
-  {                     \
-    Y.re = Y.re + X.re; \
-    Y.im = Y.im + X.im; \
-  }
-// Y+=A*B
-#define CXADD_mul(Y, A, B)                               \
-  {                                                      \
-    (Y.re) = (Y.re) + (A.re) * (B.re) - (A.im) * (B.im); \
-    (Y.im) = (Y.im) + (A.re) * (B.im) + (A.im) * (B.re); \
-  }
-// Y = A*B
-#define CXEMUL(Y, A, B)                       \
-  {                                           \
-    Y.re = (A.re) * (B.re) - (A.im) * (B.im); \
-    Y.im = (A.re) * (B.im) + (A.im) + (B.re); \
-  }
-
-// Y = A/B
-#define CXEDIV(Y, A, B)                             \
-  {                                                 \
-    Y.re = ((A.re) * (B.re) + (A.im) * (B.im)) /    \
-           (((B.re) * (B.re)) + ((B.im) * (B.im))); \
-    Y.im = ((A.im) * (B.re) - (A.re) * (B.im)) /    \
-           (((B.re) * (B.re)) + ((B.im) * (B.im))); \
-  }
-
-#define CXEADD(Y, A, B) \
-  {                     \
-    Y.re = A.re + B.re; \
-    Y.im = A.im + B.im; \
-  }
-
-#define SWAP(x, y, t) \
-  {                   \
-    t = y;            \
-    y = x;            \
-    x = t;            \
-  }
-
-```
