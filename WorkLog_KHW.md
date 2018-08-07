@@ -15,4 +15,3 @@
 > Wiki HOME Update  
 > Wiki API Document Update : BLAS LV1  
 > Wiki API Document Update : Link [Header Information](HEADER-INFORMATION) page
-(https://github.com/gogyzzz/iip_sph_pp/wiki/HEADER-INFORMATION)
