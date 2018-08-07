@@ -1,7 +1,7 @@
 # **[HOME](https://github.com/gogyzzz/iip_sph_pp/wiki)**
 
 ## Getting Started
-  - [installation guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
+  - [Installation guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
   - [Windows MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel_MKL_Install_and_Usage_%5BWINDOWS%5D)
   - [Linux OpenBLAS Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
 
@@ -13,16 +13,16 @@
   * [Code Examples](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples)
   * [Code Style](https://github.com/gogyzzz/iip_sph_pp/wiki/Code-Style)
 
-  <details><summary> 용어사전 </summary>
+  <details><summary> Glossary </summary>
 
   * [Increment](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_inc)  
   * [MAT](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_mat)  
   * [CMAT](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_cmat)  
   * [DTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_dtype)  
   * [CTYPE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_ctype)  
-  * [TRANSPOSE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_TRANSPOSE)
-  * [WAV](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav)
-  * [WAV_BUF](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav_buf)
+  * [TRANSPOSE](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_TRANSPOSE)  
+  * [WAV](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav)  
+  * [WAV_BUF](https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_wav_buf)  
 
   </details>
 
