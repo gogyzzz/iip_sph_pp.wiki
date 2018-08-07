@@ -2,7 +2,7 @@
 
 ***
 ## 1. Error of Real Number Calculation
-See **[Errors](오차)** page.
+See **[Round off Errors](Round-off-Errors)** page.
 ## 2. Embedded System Support
 See **[Embedded Support](임베디드-지원)** page.
 ## 3. Build-related Errors
