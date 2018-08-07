@@ -28,6 +28,7 @@ Date | WHAT I DID
 8.2| 복소수 타입의 행렬의 역행렬 함수 추가. 행렬식의 경우 ASSERT 사용 방식에 관한 논의가 필요한거 같아. 예외처리는 하지 않았다.  LAPACK은 오류는 테스트 행렬의 인자 하나가 초기화가 안되서 그랬던것 OPENBLAS와 MKL에 LAPACK이 포함되어있었다. LAPACKE_를 붙여주면 된다. 해당 사항에 대한 필요 코드를 추가함. OpenBLAS LAPACK symbol error 발생, 복소수 역행렬부분 자기자신을 포함한 연산시 임시변수 다 추가해야함
 8.3| 복소수 역행렬 오류 해결, OpenBLAS는 git 으로 make,install 하면 해결, 기능 테스트 자동화 코드 구현 중
 8.6| 함수이름, 매크로 이름 정리, 위키정리
+8.7| 헤더에 설명추가, 위키 영문화, 코드 영문화, 인코딩 문제가 발생하였으므로 소스에 한글은 안쓰는 걸로
 
 <details><summary>links</summary>
 
