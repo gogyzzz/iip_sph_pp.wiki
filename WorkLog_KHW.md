@@ -14,5 +14,5 @@
 > README.md Update  
 > Wiki HOME Update  
 > Wiki API Document Update : BLAS LV1  
-> Wiki API Document Update : Link [Header Information](HEADER-INFORMATION) page
-> \[iip_blas_lv1.h\] function annotation add
+> Wiki API Document Update : Link [Header Information](HEADER-INFORMATION) page  
+> \[iip_blas_lv1.h\] function annotation add  
