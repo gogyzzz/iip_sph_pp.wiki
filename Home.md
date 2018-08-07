@@ -12,7 +12,6 @@ C library for speech preprocessing.
 * cmake 3.6 or higher  
 * (OPTION) OpenBLAS  
 * (OPTION) IntelMKL  
-* (OPTION) OpenMP  
 
 ## Notaion
 * Set Options of CMAKE properly for you Envrionment
