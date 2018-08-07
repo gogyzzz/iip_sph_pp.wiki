@@ -245,22 +245,22 @@ cscal(alpha,mat);
 cscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 ```
 
-## ccscal()
+## uscal()
 ```C
-void ccscal(CTYPE alpha, CMAT*mat);
+void uscal(CTYPE alpha, CMAT*mat);
 ```
 [복소수형 matrix][_cmat]* mat의 모든 원소에 [복소수][_ctype] alpha를 곱합니다. 
 
-## ccscal_inc()
+## uscal_inc()
 ```C
-void ccscal_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
+void uscal_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
 ```
 [복소수배열][_cmat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 곱합니다.
 
 아래 두 줄의 코드는 기능이 같습니다
 ```
-ccscal(alpha,mat);
-ccscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+uscal(alpha,mat);
+uscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 ```
 
 </details>
@@ -304,22 +304,22 @@ cadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 ```
 
 
-## ccadd()
+## uadd()
 ```C
-void ccadd(CTYPE alpha, CMAT*mat);
+void uadd(CTYPE alpha, CMAT*mat);
 ```
 [복소수형 matrix][_cmat]* mat의 모든 원소에 [복소수][_ctype] alpha를 더합니다. 
 
-## ccadd_inc()
+## uadd_inc()
 ```C
-void ccadd_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
+void uadd_inc(UINT size,CTPYE alpha, CTYPE*X, UINT incx);
 ```
 [복소수배열][_mat]* X의 [increment][_inc] incx 간격의 원소 size개 만큼 [복소수][_ctype] alpha를 더합니다.
 
 아래 두 줄의 코드는 기능이 같습니다
 ```
-ccadd(alpha,mat);
-ccadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
+uadd(alpha,mat);
+uadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 ```
 
 
