@@ -10,12 +10,6 @@
 1. [io](#io)
 1. [time](#time)
 
-## Data type
-type | meaning
----|---
-DTYPE | real value (float or double. you can set precision on option)
-CTYPE | complex (float or double)
-
 ## Naming rule
 
 Most functions are named with {verb(,verb)}_{(noun(,noun)}
@@ -30,8 +24,8 @@ postfix | meaning
 _inc | submatrix operation with increment (see openblas function's usage)
 
  + If there is {func} about two diffrent type matrix  
- c{func} : {func} with CMAT and MAT   
- u{func} : {func} with CMAT and CMAT  
+ c{func} : {func} with complex matrix and real matrix
+ u{func} : {func} with complex matrix and complex matrix
  
  + {func}_inc  
  size : how many elements?  
