@@ -1,6 +1,13 @@
 ## Wav Example
 
-[예시 목록으로](Examples)
+[To Example List](Examples)
+
++ What This Code Does  
+1. read filename from command line argument  
+2. get WAV struct from .wav file  
+3. write WAV struct into w2w.wav  
+4. convert WAV struct's buffer into MAT struct  
+5. write MAT struct into m2w.wav with samplerate 48000  
 
 ```C
 #include "mother.h"
