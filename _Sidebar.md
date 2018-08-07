@@ -3,7 +3,7 @@
 ## Getting Started
   - [installation guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
   - [Windows MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel_MKL_Install_and_Usage_%5BWINDOWS%5D)
-  - [OpenBLAS](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
+  - [Linux OpenBLAS](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
 
 ## Reference
   * [Not Supported](https://github.com/gogyzzz/iip_sph_pp/wiki/미지원_blas_함수)
