@@ -11,12 +11,12 @@
 1. [type](#type)
 
 ## GENERAL RULE 
- shape | operation
----|--- 
- {func} |  DTYPE matrix MAT operation   
- c{func}|{func} with CTYPE matrix CMAT    
- {func}_inc | {func} with DTYPE array with increment and size  
- c{func}_inc | c{func} with CTYPE array   
+ shape | operation | feature
+---|---|---
+ {func} |  DTYPE matrix MAT operation   | easy interface for real matrix
+ c{func}|{func} with CTYPE matrix CMAT    | easy interface for complex matrix
+ {func}_inc | {func} with DTYPE array with increment and size  | advanced interface for real matrix
+ c{func}_inc | c{func} with CTYPE array     | advanced interface for complex matrix
 
  + If there is {func} about two diffrent type matrix  
  c{func} : {func} with CMAT and MAT   
