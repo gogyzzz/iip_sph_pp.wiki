@@ -1,14 +1,14 @@
 ## INDEX<a name="index"></a>
-[matrix](#matrix)
-[blas_lv1](#blas1)
-[blas_lv2](#blas2)
-[blas_lv3](#blas3)
-[invert](#invert)
-[math](#math)
-[wav](#wav)
-[io](#io)
-[time](#time)
-[type](#type)
+1. [matrix](#matrix)
+1. [blas_lv1](#blas1)
+1. [blas_lv2](#blas2)
+1. [blas_lv3](#blas3)
+1. [invert](#invert)
+1. [math](#math)
+1. [wav](#wav)
+1. [io](#io)
+1. [time](#time)
+1. [type](#type)
 
 ## [matrix](#index)<a name = "matrix"></a>
 ```C
