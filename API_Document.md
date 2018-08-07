@@ -9,7 +9,8 @@
 
 ***
 
-# 1. [BLAS Level 1 Routines and Functions](#index)<a name = "blas1"></a>
+<a name = "blas1"></a>
+# 1. [BLAS Level 1 Routines and Functions](#index)
 ## asum ()
 ```C
 DTYPE asum(MAT *mat, UINT inc);
@@ -373,8 +374,8 @@ Row add.
 * Input : [DTYPE][_dtype] x1, [Real Matrix][_mat] x1, *unsigned int* x1
 * Output : Modify input matrix
 
-
-# 2. [BLAS Level 2 Routines and Functions](#index)<a name = "blas2"></a>
+<a name = "blas2"></a>
+# 2. [BLAS Level 2 Routines and Functions](#index)
 
 ## gemv() : GEneralized Matrix-Vector multiplication
 ```C
@@ -400,7 +401,8 @@ Y = alpha*A*X + beta*Y
 
 </details>
 
-# 3. [BLAS Level 3 Routines and Functions](#index)<a name = "blas3"></a>
+<a name = "blas3"></a>
+# 3. [BLAS Level 3 Routines and Functions](#index)
 
 ## gemm() : GEneral Matrix Multiplication
 ```C
@@ -561,9 +563,11 @@ C = A * B
 각 [복소수형 matrix][_cmat]의 차원이 곱연산이 가능하게 되어있어야합니다
 </details>
 
-# 4. [Matrix Operation](#index)<a name = "matrix"></a>
+<a name = "matrix"></a>
+# 4. [Matrix Operation](#index)
 
-# 5. [wav File Operation](#index)<a name = "wav"></a>
+<a name = "wav"></a>
+# 5. [wav File Operation](#index)
 
 ## read_wav()
 ```C
@@ -612,6 +616,7 @@ void print_wav(WAV* wav);
 [구조체 WAV][_wav]*의 헤더정보를 출력합니다.
 
 ***
+<!--
 .  
 .  
 .  
@@ -627,6 +632,7 @@ function prototype
 <details><summary>파생형(있다면)</summary>
 
 </details>
+-->
 
 [_mat]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_mat
 [_inc]: https://github.com/gogyzzz/iip_sph_pp/wiki/용어사전_inc
