@@ -23,6 +23,7 @@ C library for speech preprocessing.
 1. Basic signal processing 
 1. Speech preprocessing
 
+
 ## Installation
 [설치 가이드](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide) 참조.
 
@@ -32,8 +33,17 @@ C library for speech preprocessing.
 ## 참고
 * [Intel MKL Reference](https://software.intel.com/en-us/mkl-developer-reference-c-overview)
 * [Netlib.org](http://www.netlib.org/)
-* [Discussion with SY](https://docs.google.com/document/d/1rCuWjxcCX7lz-VraY0BthAHz8QdSYxDVFVWy7HIMcDo/edit)
 * [Open audio library study document](https://github.com/kooBH/OpenAudioLibraryStudy)
 
 ## LICENSE
-> AWESOME TEXT
+```
+===========================================================
+           Copyright (c) 2018, __IIPLAB__
+                All rights reserved.
+
+ This Source Code Form is subject to the terms of
+ the Mozilla Public License, v. 2.0. 
+ If a copy of the MPL was not distributed with this file,
+ You can obtain one at http://mozilla.org/MPL/2.0/.
+===========================================================
+```
