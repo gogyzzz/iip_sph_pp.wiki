@@ -4,8 +4,7 @@
 1. [BLAS Level 1 Routines and Functions](#blas1)
 2. [BLAS Level 2 Routines and Functions](#blas2)
 3. [BLAS Level 3 Routines and Functions](#blas3)
-4. [Matrix Operation](#matrix)
-5. [wav File Operation](#wav)
+4. [More Functions..](#more)
 
 ***
 
@@ -563,57 +562,9 @@ C = A * B
 각 [복소수형 matrix][_cmat]의 차원이 곱연산이 가능하게 되어있어야합니다
 </details>
 
-<a name = "matrix"></a>
-# 4. [Matrix Operation](#index)
-
-<a name = "wav"></a>
-# 5. [wav File Operation](#index)
-
-## read_wav()
-```C
-WAV * read_wav(char* file_path);
-```
-file_path에서 .wav파일을 읽어와 [구조체 WAV][_wav]* 를 반환합니다. 
-
-## write_wav()
-```C
-void write_wav(WAV* wav,char* file_path);
-```
-[구조체 WAV][_wav]* wav 에 담긴 정보로 file_path에 .wav 파일을 저장합니다.
-  
-
-## wav2mat()
-```C
-MAT * wav2mat(WAV* wav);
-```
-[구조체 WAV][_wav]* wav에 담긴 데이터를 [실수형 matrix][_mat]*로 반환합니다.  
-반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
-
-## wav_buf2mat()
-```C
-MAT * wav_buf2mat(WAV_BUF* buf);
-```
-[구조체 WAV_BUF][_wav_buf]* buf에 담긴 데이터를 [실수형 matrix][_mat]*로 반환합니다.  
-반환되는 행렬은 2차원 행렬이며, d0 는 버퍼수, d1 은 채널 수 입니다. 
-
-## mat2wav()
-```C
-WAV * mat2wav(MAT* mat,UINT sample_rate);
-```
-2차원 [실수형 matrix][_mat]* mat을 [구조체 WAV][_wav]* 로 반환합니다.  
-채널수는 d1의 값이며, 버퍼크기는 d0의 값입니다. 샘플레이트를 인자로 받습니다.  
-
-## free_wav()
-```C
-void free_wav(WAV* wav);
-```
-[구조체 WAV][_wav]*를 해제합니다.
-
-## print_wav()
-```C
-void print_wav(WAV* wav);
-```
-[구조체 WAV][_wav]*의 헤더정보를 출력합니다.
+<a name = "more"></a>
+# 4. [More Functions..](#index)
+**[Header Information](HEADER-INFORMATION)** 참조.
 
 ***
 <!--
