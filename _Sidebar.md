@@ -8,7 +8,7 @@
 ## Reference
   * [Header Information](https://github.com/gogyzzz/iip_sph_pp/wiki/HEADER-INFORMATION#index)
   * [Not Supported](https://github.com/gogyzzz/iip_sph_pp/wiki/미지원_blas_함수)
-  * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/알려진-문제)
+  * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/Known-Issues)
   * [_**API Document**_](https://github.com/gogyzzz/iip_sph_pp/wiki/API_Document)
   * [Code Examples](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples)
   * [Code Style](https://github.com/gogyzzz/iip_sph_pp/wiki/Code-Style)
