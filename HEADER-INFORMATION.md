@@ -18,7 +18,7 @@ CTYPE | complex (float or double)
 
 ## Naming rule
 
-Most functions are named {verb(,verb)}_{(noun(,noun)}
+Most functions are named with {verb(,verb)}_{(noun(,noun)}
 
 prefix | meaning
 ---|---
