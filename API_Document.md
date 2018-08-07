@@ -178,6 +178,23 @@ DTYPE cabs1(CTYPE val);
 [CTYPE][_ctype] 1개를 인자로 받습니다. 해당 복소수의 절대값을 구하여 반환합니다. 이 함수의 연산은 다음과 같습니다 :  
 `|A + Bi| => |A| + |B|`
 
+## rot()
+```C
+void rot(MAT *src_x, MAT *src_y, DTYPE c, DTYPE s);
+```
+Get plane rotation of real points.
+* Input : [Real Matrix][_mat] x2, [DTYPE][_dtype] x2
+* Output : Modify input matrices value.
+
+## rotg()
+```C
+void rotg(DTYPE *a, DTYPE *b, DTYPE *c, DTYPE *s);
+```
+Computes the parameters for a Givens rotation.
+* Input : [DTYPE][_dtype] x4  
+(a, b) for input value / (c, s) for output
+* Output : Modify input 4 variables.
+
 ## nrm2()
 ```C
 DTYPE nrm2(MAT* src);
@@ -265,6 +282,22 @@ uscal_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 
 </details>
 
+## col_scal
+```C
+void col_scal(DTYPE alpha, MAT *X, UINT idx);
+```
+Column scaling.
+* Input : [DTYPE][_dtype] x1, [Real Matrix][_mat] x1, *unsigned int* x1
+* Output : Modify input matrix
+
+## row_scal
+```C
+void row_scal(DTYPE alpha, MAT *X, UINT idx);
+```
+Row scaling.
+* Input : [DTYPE][_dtype] x1, [Real Matrix][_mat] x1, *unsigned int* x1
+* Output : Modify input matrix
+
 ## add()
 ```C
 void add(DTYPE alpha, MAT*mat);
@@ -322,8 +355,23 @@ uadd(alpha,mat);
 uadd_inc(mat->d0 * mat-> d1 * mat-> d2, alpha, mat->data, 1);
 ```
 
-
 </details>
+
+## col_add
+```C
+void col_add(DTYPE alpha, MAT *X, UINT idx);
+```
+Column add.
+* Input : [DTYPE][_dtype] x1, [Real Matrix][_mat] x1, *unsigned int* x1
+* Output : Modify input matrix
+
+## row_add
+```C
+void row_add(DTYPE alpha, MAT *X, UINT idx);
+```
+Row add.
+* Input : [DTYPE][_dtype] x1, [Real Matrix][_mat] x1, *unsigned int* x1
+* Output : Modify input matrix
 
 
 # 2. [BLAS Level 2 Routines and Functions](#index)<a name = "blas2"></a>
