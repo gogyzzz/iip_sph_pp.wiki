@@ -29,7 +29,7 @@ Date | WHAT I DID
 8.3| 복소수 역행렬 오류 해결, OpenBLAS는 git 으로 make,install 하면 해결, 기능 테스트 자동화 코드 구현 중
 8.6| 함수이름, 매크로 이름 정리, 위키정리
 8.7| 헤더에 설명추가, 위키 영문화, 코드 영문화, 인코딩 문제가 발생하였으므로 소스에 한글은 안쓰는 걸로
-
+8.8| ASSERT 리뉴얼, 예외처리 구문 전반적으로 추가, cmake fix
 <details><summary>links</summary>
 
 역행렬 구하는 cpp 코드 https://www.quora.com/How-do-I-make-a-C++-program-to-get-the-inverse-of-a-matrix-100-X-100
