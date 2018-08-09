@@ -30,7 +30,7 @@ Date | WHAT I DID
 8.6| 함수이름, 매크로 이름 정리, 위키정리
 8.7| 헤더에 설명추가, 위키 영문화, 코드 영문화, 인코딩 문제가 발생하였으므로 소스에 한글은 안쓰는 걸로
 8.8| ASSERT 리뉴얼, 예외처리 구문 전반적으로 추가, cmake fix
-8.10| 기능 테스트를 위한 MATLAB 스크립트 작성
+8.10| 기능 테스트를 위한 MATLAB 스크립트 작성, broadcasting 함수 빠진부분 추가
 
 <details><summary>links</summary>
 
