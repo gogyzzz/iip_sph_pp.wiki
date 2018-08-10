@@ -1,5 +1,5 @@
 1. Install [Doxygen](https://sourceforge.net/projects/doxygen/)  
-Must install with GUI
+Must install with GUI opiton
 2. Install [Graphviz](https://graphviz.gitlab.io/_pages/Download/Download_windows.html)
 3. Run Doxywizard
 4. Wizard menu
