@@ -3,21 +3,25 @@ Must install with GUI
 2. Install [Graphviz](https://graphviz.gitlab.io/_pages/Download/Download_windows.html)
 3. Run Doxywizard
 4. Wizard menu
-   1. Select independent doxygen folder at STEP 1
+   1. Select independent doxygen folder at **STEP 1**
    2. Topics : Project
-      1. Set Project Name
-      2. Set source code directory for you project root folder
+      1. Set **Project Name**
+      2. Set source **code directory** for you project root folder
       3. check **Scan recursively**
-      4. set Destination directory as you SETP 1's folder
+      4. set **Destination directory** as you SETP 1's folder
    3. Topics : Mode 
-      1. Check All Entities
+      1. Check **All Entities**
       2. Check Optimizaion option for you project
    4. Topics : Output
-      1. Uncheck HTML
-      2. Check Latex 
+      1. Uncheck **HTML**
+      2. Check **Latex** 
    5. Toptics : Diagrams
-      1. Check Use dot tool from the GraphViz Package
-      2. Check Include dependency graphs and Uncheck rest
+      1. Check **Use dot tool from the GraphViz Package**
+      2. Check **Include dependency graphs** and Uncheck rest
 5. Expert Menu 
    1. Topics Dot
-      1. Set DOT_PATH to your Graphviz's bin folder (ex)
+      1. Set **DOT_PATH** to your Graphviz's bin folder (ex) C:\Program Files (x86)\Graphviz2.38\bin
+6. Run Menu
+   1. **Run doxygen**
+
+### Your header dependency graph will be created as PDF file in STEP 1 folder's latex folder
