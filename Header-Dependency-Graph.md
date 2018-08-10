@@ -5,6 +5,6 @@ HEADER | CONDITION
 ---|---
 windows.h | OS is Windows
 lapacke.h  | USE_CBLAS is ON
-cblas.h   | : USE_CLBAS is ON and OS is Linux
+cblas.h   |  USE_CLBAS is ON and OS is Linux
 mkl.h     | USE_CBLAS is ON and OS is Windows
 
