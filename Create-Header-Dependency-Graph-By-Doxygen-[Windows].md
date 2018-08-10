@@ -2,6 +2,7 @@
 Must install with GUI
 2. Install [Graphviz](https://graphviz.gitlab.io/_pages/Download/Download_windows.html)
 3. Run Doxywizard
+4. Wizard menu
    1. Select independent doxygen folder at STEP 1
    2. Topics : Project
       1. Set Project Name
@@ -15,4 +16,8 @@ Must install with GUI
       1. Uncheck HTML
       2. Check Latex 
    5. Toptics : Diagrams
-      1. Check 
+      1. Check Use dot tool from the GraphViz Package
+      2. Check Include dependency graphs and Uncheck rest
+5. Expert Menu 
+   1. Topics Dot
+      1. Set DOT_PATH to your Graphviz's bin folder (ex)
