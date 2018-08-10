@@ -22,3 +22,4 @@
 
 ## 18.08.09 ~
 > Making Test Application
+### \>\> pow_mat, pow_cmat, cpow_cmat 3가지임
