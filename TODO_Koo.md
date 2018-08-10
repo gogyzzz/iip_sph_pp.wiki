@@ -3,7 +3,8 @@
 # 던져둔것
 
 submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 변환 아니면 병용?
-OMP schadule 적용하나?
+repmat 은 인자로 받은 mat에다가 새로 할당한걸 돌려 주는데, ㄱㅊ?
+OMP schedule 적용하나?
 
 + 가이드 만들기
 MKL - 윈도우 함
