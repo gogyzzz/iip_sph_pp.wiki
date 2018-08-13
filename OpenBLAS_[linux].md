@@ -3,13 +3,13 @@
 ```bash
 $ git clone https://github.com/xianyi/OpenBLAS.git
 $ cd OpenBLAS
-# (Basically OpenBLAS use openMP, but default core number is set 4, If you have different number of core
+# (Basically OpenBLAS uses openMP, but default core number is set by 4, If you have different number of core
 # You need to adjust it)
 # (기본적으로 OPENMP를 사용하지만, 코어수의 기본값을 4로 해두었기 때문에, 다르다면 조정해야한다)
-$ export OMP_NUM_THREADS= 8  (number of core of PC, PC의 코어수)
+$ export OMP_NUM_THREADS= 8  (number of core in CPU, CPU의 코어수)
 $ make USE_OPENMP=1          
 $ sudo make PREFIX=/usr/ install 
-# ( Install generated library file on location set by PREFIX= )
+# ( Install generated library files on location set by PREFIX= )
 #( 생성된 라이브러리 파일을 PREFIX= 로 지정된 위치의 lib 폴더에 설치)
 ```
 At OpenBLAS folder, libopenblas.a libopenblas.so + libarary files with cpu name are generated.  
