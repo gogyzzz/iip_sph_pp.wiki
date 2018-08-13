@@ -9,4 +9,4 @@ cblas.h   |  USE_CLBAS is ON and OS is Linux
 mkl.h     | USE_CBLAS is ON and OS is Windows
 
 
-+ [Create Header-Dependency-Graph By Doxygen [Windows]](https://github.com/gogyzzz/iip_sph_pp/wiki/Create-Header-Dependency-Graph-By-Doxygen-%5BWindows%5D)
++ [How to Create Header-Dependency-Graph By Doxygen [Windows]](https://github.com/gogyzzz/iip_sph_pp/wiki/How-to-Create-Header-Dependency-Graph-By-Doxygen-%5BWindows%5D)
