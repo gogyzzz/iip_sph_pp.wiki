@@ -28,3 +28,9 @@
 >  
 > **08.13**  
 > > Wrap up Performance Measuring  
+>  
+
+### **TODO**
+> 과연 일치여부 판단시 각 원소 차의 제곱을 하는것이 좋은가(round off)  
+> 현재 broadcast 함수 테스트 미구현  
+>  
