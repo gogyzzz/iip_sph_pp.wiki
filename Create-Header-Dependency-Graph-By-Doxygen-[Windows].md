@@ -20,7 +20,7 @@ Must install with GUI opiton
       2. Check **Include dependency graphs** and Uncheck rest
 5. Expert Menu 
    1. Topics : Dot
-      1. Set **DOT_PATH** to your Graphviz's bin folder (ex) C:\Program Files (x86)\Graphviz2.38\bin
+      1. Set **DOT_PATH** to your Graphviz's bin folder (ex) C:\Program\ Files\ (x86)\Graphviz2.38\bin
 6. Run Menu
    1. **Run doxygen**
 
