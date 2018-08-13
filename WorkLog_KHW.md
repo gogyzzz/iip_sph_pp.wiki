@@ -21,5 +21,10 @@
 > Exception Handling [ ASSERT() ]
 
 ## 18.08.09 ~
-> Making Test Application
-### \>\> pow_mat, pow_cmat, cpow_cmat 3가지임
+> Making Test Application  
+>  
+> **08.09-08.10**  
+> > Performance Measure (Partial)  
+>  
+> **08.13**  
+> > Wrap up Performance Measuring  
