@@ -14,7 +14,7 @@ MKL의 라이센스는 유저별로 적용되기 때문에, 등록해야한다
 
 ## Installation
 ![alt text](https://github.com/kooBH/OpenAudioLibraryStudy/blob/master/manuals/mkl_1.PNG) 
-Choose Opreation System you are using on you PC, [WINDOWS]   
+Choose Opreation System you are using on your PC, [WINDOWS]   
 Download **Intel Math Kernel Library**   
 자신의 PC에 맞는 운영체제를 선택한뒤  **Intel Math Kernel Library**   를 다운로드 한다    
 
@@ -29,7 +29,7 @@ Prject Property -> Component Property, Intel performance libary is added.
 
 Intel Math Kernel Library 
 + USE Intel MKL  
-Check Sequential to Use. See below table for further options  
+Check Sequential to Use. See below table for further options.  
 Sequential 을 체크하면 사용이 가능하다. 아래의 표에 추가적인 옵션에 대한 설명이 있다  
 
 
