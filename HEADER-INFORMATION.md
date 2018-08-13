@@ -424,6 +424,16 @@ void cswap(CMAT *src_x, CMAT *src_y);
 void cswap_inc(CMAT *src_x, UINT x_inc, CMAT *src_y, UINT y_inc);
 void omp_cswap(UINT N, CTYPE *src_x, UINT x_inc, CTYPE *src_y, UINT y_inc);
 
+/* column swap */
+void col_swap(MAT*mat, UINT a,UINT b);
+void col_cswap(CMAT*mat, UINT a,UINT b);
+
+/* row swap */
+void row_swap(MAt*mat, UINT a,UINT b)
+void row_cswap(CMAt*mat, UINT a,UINT b)
+
+
+
 /* Index of the maximum absolute value element of a real vector */
 UINT amax(MAT *src);
 UINT amax_inc(MAT *src, UINT inc);
