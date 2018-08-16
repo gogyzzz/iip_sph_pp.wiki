@@ -1,4 +1,4 @@
-Linux Intel i7-3770K 3.50GHz
+Linux with Intel i7-3770K 3.50GHz
 
 ## double
 ### padding 100
