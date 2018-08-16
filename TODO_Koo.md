@@ -39,17 +39,10 @@ Date | WHAT I DID
 
 <details><summary>links</summary>
 
-역행렬 구하는 cpp 코드 https://www.quora.com/How-do-I-make-a-C++-program-to-get-the-inverse-of-a-matrix-100-X-100
-
-알기쉬운 역행렬 구하기 https://www.mathsisfun.com/algebra/matrix-inverse-row-operations-gauss-jordan.html
-
-크래머룰 위키 https://en.wikipedia.org/wiki/Cramer%27s_rule
-
-정석적인 역행렬 구하는 코드 https://www.codeproject.com/Questions/754429/C-Program-to-calculate-inverse-of-matrix-n-n
-
-긱4긱 역행렬 페이지 https://www.geeksforgeeks.org/adjoint-inverse-matrix/
-
 정규 분포 난수 생성
 https://stackoverflow.com/questions/2325472/generate-random-numbers-following-a-normal-distribution-in-c-c
+
+현대적인 CMAKE compile option
+https://stackoverflow.com/questions/23995019/what-is-the-modern-method-for-setting-general-compile-flags-in-cmake
 
 </details>
