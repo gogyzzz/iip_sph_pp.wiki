@@ -847,15 +847,14 @@ void write_cmat(const char* filename, CMAT* mat);
  *
  *  do something you want to test
  *
- * stopwatch(1);
+ * printf("elapsed time : %lld\n",stopwatch(1));
  ****************************
- * 
+ *
  * stopwatch() function
- * print elapsed time between
- * stopwatch(0) and stopwatch(1) 
+ * return long long type of elapsed time between
+ * stopwatch(0) and stopwatch(1)
  *
  * */
-
 #if OS_UNIX
 void stopwatch(int flag);
 #elif OS_WIN
