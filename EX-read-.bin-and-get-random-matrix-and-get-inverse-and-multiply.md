@@ -26,19 +26,19 @@ int main()
   read_mat("../test/d_10_10_10.bin",A);
   stopwatch(0);
   randn(B,0,100);
-  stopwatch(1);
+  printf("elapsed time : %lld miscor second\n",stopwatch(1));
 
   stopwatch(0);
   matmul(A,B,C);
-  stopwatch(1);
+  printf("elapsed time : %lld miscor second\n",stopwatch(1));
 
   stopwatch(0);
   invert(C,A);
-  stopwatch(1);
+  printf("elapsed time : %lld miscor second\n",stopwatch(1));
 
   stopwatch(0);
   matmul(A,C,B);
-  stopwatch(1);
+  printf("elapsed time : %lld miscor second\n",stopwatch(1));
 
   print_mat(B);
   free_mat(A);
