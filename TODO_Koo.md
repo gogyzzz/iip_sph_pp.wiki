@@ -5,7 +5,6 @@
 submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 변환 아니면 병용?
 repmat 은 인자로 받은 mat에다가 새로 할당한걸 돌려 주는데, ㄱㅊ?
 OMP schedule 적용하나? ->NOPE 최적의 값을 찾는 비용에 비해 효과가 약하다 (있기는 함)
-CMAKE 엄청 뜯어 고침, 정리해야함, 윈도우에서 돌아가는지도 확인해야함
 
 + 가이드 만들기
 MKL - 윈도우 함
@@ -36,6 +35,7 @@ Date | WHAT I DID
 8.10| 각 테스트 케이스별 MATLAB 스크립트 완성, Doxygen 으로 header dependency graph 생성 
 8.13| swap,copy 에 대한 inc연산 추가, matlab script fix, row-col 함수에 대한 batch 연산 추가, 기타사항 fix
 8.14| CMake 가 openMP를 안 넣고 있었다. 추가하였으나 윈도우에서 될지는 확인해 봐야함. broadcasting fix, matlab 테스트 용이하게 수정, accumulated sum 추가 - BLAS의 asum과 별개의 기능, openmp temp변수 버그 fix
+8.15| CMAKE 정리함
 
 <details><summary>links</summary>
 
