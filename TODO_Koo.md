@@ -45,4 +45,8 @@ https://stackoverflow.com/questions/2325472/generate-random-numbers-following-a-
 현대적인 CMAKE compile option
 https://stackoverflow.com/questions/23995019/what-is-the-modern-method-for-setting-general-compile-flags-in-cmake
 
+CMAKE PRIVATE PUBLIC INTERFACE
+https://stackoverflow.com/questions/31981602/what-interface-public-private-mean-in-cmake-target-compilation-setting
+
+
 </details>
