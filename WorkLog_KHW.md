@@ -32,6 +32,15 @@
 > **08.14**  
 > > Wrap up Verification  
 > > Implementing Broadcast Function(not completed)  
+>  
+> **08.16**  
+> > Add progress bar  
+> > Implemented broadcast function tests  
+> > Change data set from 4*4*2 to 1024*1024*4
+> > Fixed broken characters on linux (Encode : UTF-8 with BOM)
+>  
+> **08.17**
+> > Clean up source code(remove dirty comment, etc..)
 
 ### **TODO**
-> 현재 broadcast 함수 테스트 미구현  
+> -
