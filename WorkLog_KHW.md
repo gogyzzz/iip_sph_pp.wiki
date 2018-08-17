@@ -36,11 +36,11 @@
 > **08.16**  
 > > Add progress bar  
 > > Implemented broadcast function tests  
-> > Change data set from 4\*4\*2 to 1024\*1024\*4
-> > Fixed broken characters on linux (Encode : UTF-8 with BOM)
+> > Change data set from 4\*4\*2 to 1024\*1024\*4  
+> > Fixed broken characters on linux (Encode : UTF-8 with BOM)  
 >  
-> **08.17**
-> > Clean up source code(remove dirty comment, etc..)
+> **08.17**  
+> > Clean up source code(remove dirty comment, etc..)  
 
 ### **TODO**
 > -
