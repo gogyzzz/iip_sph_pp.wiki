@@ -7,6 +7,8 @@
 + NATIVE means C code with no parallelism
 + 단위는 밀리초
 + Unit is milliseconds
++ linux 의 경우 gcc 컴파일 옵션으로 -O3 사용
++ In case of Linux, used gcc comfile option -O3
 
 ## Environment : LINUX, Intel i7-3770K 3.50GHz
 
