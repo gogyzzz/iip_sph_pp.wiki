@@ -41,6 +41,7 @@
 >  
 > **08.17**  
 > > Clean up source code(remove dirty comment, etc..)  
+> > Fix minor bugs..  
 
 ### **TODO**
 > -
