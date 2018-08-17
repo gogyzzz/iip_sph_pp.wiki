@@ -1,4 +1,4 @@
-+ Precision : 1e-<number>
++ Precision : 1e-\<number\>
 
 # Ubuntu 16.04 x64 with Intel i7-3770K 3.50GHz
 
