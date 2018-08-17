@@ -171,5 +171,5 @@ N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 3000x3000 | 22.15| **10.46** |11.85 | 14.12 | 22.31 | 28.09 | 42.21
 1024x1024 | 2.57 | **1.265** | 1.398 | 1.715 | 2.281 | 3.275
 
-+ Conclusion : Reason of ineffectiveness in openMP in linux is "-O3" option, which is also the reason of effectiveness in openMP in Windows(No O3 option)
++ Conclusion : Reason of ineffectiveness in openMP in linux is "-O3" option, which is also the reason of effectiveness in openMP in Windows(No O3 option), Need to check asm code for this.
  
