@@ -150,7 +150,7 @@ N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 
 ### add(1) - average of 100 operations
 #### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz
-### CHUNK_SIZE comparision
+#### CHUNK_SIZE comparision
 
 N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
@@ -161,7 +161,7 @@ N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 + 1024x1024 에선 2.4(NoOMP) -> 0.8(128)
 
 #### Windows 10 x64 with i7-3520M 2.90GHz
-### CHUNK_SIZE comparision
+#### CHUNK_SIZE comparision
 
 N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
