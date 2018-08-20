@@ -1,4 +1,12 @@
-## Notation
+## INDEX<a name ="index"></a>
+1. [Notation](#Notaion)
+2. [Overall Comparision](#Overall Comparision)
+3. [Matrix Multiplication](#Matrix Multiplication)
+4. [Matrix inversion](#Matrix inversion)
+5. [simple operation per matrix](#simple operation per matrix)
+6. [Conclusion](#Conclusion) 
+
+## [Notation](#index)<a name ="Notaion"></a>
 + BLAS의 경우는 행렬곱, 역행렬 과 간단한 벡터연산의 응용에 사용, 나머지는 OMP로 작동
 + In BLAS case, matrix multiplication, inverting and basic vector operations uses BLAS. the others are worked with OMP.
 + C 코드의 경우는 병렬연산이 되지만, MATLAB의 경우 몇몇 병렬화가 내장된 함수를 제외하고는 병렬연산이 되지 않음
@@ -12,7 +20,7 @@
 
 ## Environment : LINUX, Intel i7-3770K 3.50GHz
 
-### Overall elapsed time
+## [Overall Comparision](#index)<a name ="Overall Comparision"></a>
 <details><summary>operations</summary>
 
 ```
@@ -63,7 +71,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 512 | 750 | **640**{610} |  {451} | {2000}   
 128 |**55** {52} |  150 | {30}   |   {120}  
 
-#### multiplication -NxNx4 * NxNx4  - Average of 50 operations
+## [Matrix Multiplication](#index)<a name="Matrix Multiplication"></a>-NxNx4 * NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -73,7 +81,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 
 + CHUNK_SIZE : 128
 
-#### Inversion of matrix -NxNx4  - Average of 50 operations
+## [Matrix inversion](#index)<a name ="Matrix inversion"></a> -NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS | NATIVE
 ---|---|---|---
@@ -98,6 +106,8 @@ N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 128 | 7.71| 10.80 | 10.85 | 10.63 |6.11 |3.80 | **2.50** |2.55
 
 ## Environment : Windows 10 x64 with i7-3520M 2.90GHz
+
+## [simple operation per matrix](#index)<a name ="simple operation per matrix"></a>
 
 ### sqrt_mat - average of 100 operations
 
@@ -188,6 +198,6 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 1024x1024 | 2.57 |1.320| **1.265** | 1.398 | 1.715 | 2.281 | 3.275
 256X256   |0.191|0.128|**0.124** |0.148 | 0.156 |0.164 |0.211 |0.232 
 
-+ Conclusion
+## [Conclusion](#index)<a name ="Conclusion"></a>
   - Reason of ineffective openMP in linux is "-O3" option, which is also the reason of effective openMP in Windows(No O3 option). but overall performance is not bad   
   - Optimal number of CHUNK_SIZE depends on CPU
