@@ -154,7 +154,7 @@ CHUNK_SIZE | Time(ms)
 
 
 ### add(1) - average of 100 operations
-#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz == 4 core -> 8 threads
+#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz == 4 cores -> 8 threads
 
 N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
@@ -164,7 +164,7 @@ N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 + 3000x3000에서 -O3(최적화)를 끄고 하면 NoOMP : 21.25  |  128 : 14.59
 + 1024x1024 에선 2.4(NoOMP) -> 0.8(128)
 
-#### Windows 10 x64 with i7-3520M 2.90GHz == 4 core -> 4 threads
+#### Windows 10 x64 with i7-3520M 2.90GHz == 4 cores -> 4 threads
 
 N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
