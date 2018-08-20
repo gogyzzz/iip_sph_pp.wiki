@@ -2,7 +2,7 @@
 1. [Notation](#Notaion)
 2. [Overall Comparision](#Overall_Comparision)
 3. [Matrix Multiplication](#Matrix_Multiplication)
-4. [Matrix inversion](#Matrix_nversion)
+4. [Matrix inversion](#Matrix_inversion)
 5. [simple operation per matrix](#simple_operation_per_matrix)
 6. [Conclusion](#Conclusion) 
 
