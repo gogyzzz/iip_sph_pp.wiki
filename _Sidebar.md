@@ -7,13 +7,16 @@
 
 ## Reference
   * [Header Information](https://github.com/gogyzzz/iip_sph_pp/wiki/HEADER-INFORMATION#index)
-  * [Header Dependency Graph](https://github.com/gogyzzz/iip_sph_pp/wiki/Header-Dependency-Graph)
+  * [Header Dependency Graph](https://github.com/gogyzzz/iip_sph_pp/wiki/Header-Dependency-Graph)  
+  * [_**API Document**_](https://github.com/gogyzzz/iip_sph_pp/wiki/API_Document)
+
   * [Performance Comparison](https://github.com/gogyzzz/iip_sph_pp/wiki/Performance-Comparision)
-  * [Floating Point Error](https://github.com/gogyzzz/iip_sph_pp/wiki/Floating-Point-Error)
+  * [Floating Point Error](https://github.com/gogyzzz/iip_sph_pp/wiki/Floating-Point-Error)  
   * [Not Supported](https://github.com/gogyzzz/iip_sph_pp/wiki/미지원_blas_함수)
   * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/Known-Issues)
-  * [_**API Document**_](https://github.com/gogyzzz/iip_sph_pp/wiki/API_Document)
+  
   * [Code Examples](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples)
+  * [Function with memory pool](https://github.com/gogyzzz/iip_sph_pp/wiki/Functions-which-use-memory-pool)
 
   <details><summary> Glossary </summary>
 
