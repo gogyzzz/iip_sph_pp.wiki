@@ -73,6 +73,18 @@ N|MATLAB|BLAS|OMP|NATIVE
 
 + CHUNK_SIZE : 128
 
+#### Inversion of matrix -NxNx4 * NxNx4  - Average of 50 operations
+
+N|MATLAB|BLAS | NATIVE
+---|---|---
+1024| 198.9182| 241.6966|
+512| 29.964 | 88.797|
+256| 6.6355 | 55.485|
+128|1.8347 | 29.240|
+6| 0.0881  | 1.652| 0.002160
+5|0.0735 |1.532| 0.000000
+4|0.0695 |1.618| 0.000000
+
 #### OpenMP : CHUNK_SIZE comparision | multiplication -NxNx4 * NxNx4
 
 N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
