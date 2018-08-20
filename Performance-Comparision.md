@@ -76,7 +76,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 #### Inversion of matrix -NxNx4 * NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS | NATIVE
----|---|---
+---|---|---|---
 1024| 198.9182| 241.6966|
 512| 29.964 | 88.797|
 256| 6.6355 | 55.485|
