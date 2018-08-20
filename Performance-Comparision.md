@@ -154,7 +154,7 @@ CHUNK_SIZE | Time(ms)
 
 
 ### add(1) - average of 100 operations
-#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz == 8 core -> 8 threads
+#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz == 4 core -> 8 threads
 
 N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
@@ -173,5 +173,5 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 256X256   |0.191|0.128|**0.124** |0.148 | 0.156 |0.164 |0.211 |0.232 
 
 + Conclusion
-  - Reason of ineffectiveness in openMP in linux is "-O3" option, which is also the reason of effectiveness in openMP in Windows(No O3 option), Need to check asm code for this.   
+  - Reason of ineffective openMP in linux is "-O3" option, which is also the reason of effective openMP in Windows(No O3 option). but overall performance is not bad   
   - Optimal number of CHUNK_SIZE depends on CPU
