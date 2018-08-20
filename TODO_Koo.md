@@ -40,7 +40,7 @@ Date | WHAT I DID
 8.14| CMake 가 openMP를 안 넣고 있었다. 추가하였으나 윈도우에서 될지는 확인해 봐야함. broadcasting fix, matlab 테스트 용이하게 수정, accumulated sum 추가 - BLAS의 asum과 별개의 기능, openmp temp변수 버그 fix
 8.16| CMAKE Renewal, float type error fix, omp가 더 느림, scheduling문제 일단 전부다 dynamic으로 박았는데, gemm으로 테스트 했을때 2배빨라져서 그럼, 하지만 총 연산시간이 더 느려짐.. 깊은 관심 요망
 8.17|CHUNK_SIZE는 128로함, 각 case 별 속도 측정함. 다 필요없고 -O3 option 이 최고시다
-8.20|read_mat에 파일 크기 확인 구문추가. 발표준비 1일차
+8.20|read_mat에 파일 크기 확인 구문추가. CMakeLists.txt 유저 세팅부분 정리, 위키에 memorypool사용 함수추가, 성능 비교부분 정돈, set,get 오류 수정
 
 <details><summary>links</summary>
 
