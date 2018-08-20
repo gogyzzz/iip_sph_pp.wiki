@@ -73,7 +73,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 
 + CHUNK_SIZE : 128
 
-#### Inversion of matrix -NxNx4 * NxNx4  - Average of 50 operations
+#### Inversion of matrix -NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS | NATIVE
 ---|---|---|---
