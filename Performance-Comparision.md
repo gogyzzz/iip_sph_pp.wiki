@@ -1,3 +1,6 @@
+# TODO
+Add comparision betwenen no flags, O2, O3  with equal N
+
 ## INDEX<a name ="index"></a>
 1. [Notation](#Notaion)
 2. [Overall Comparision](#Overall_Comparision)
