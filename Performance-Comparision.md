@@ -1,5 +1,6 @@
 # TODO
 Add comparision betwenen no flags, O2, O3  with equal N
+역행렬 뺀 상태에서 전체 경우에 대해 성능 비교
 
 ## INDEX<a name ="index"></a>
 1. [Notation](#Notaion)
