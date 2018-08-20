@@ -9,16 +9,16 @@
 ## [Notation](#index)<a name ="Notaion"></a>
 + BLAS의 경우는 행렬곱, 역행렬 과 간단한 벡터연산의 응용에 사용, 나머지는 OMP로 작동
 + In BLAS case, matrix multiplication, inverting and basic vector operations uses BLAS. the others are worked with OMP.
-+ C 코드의 경우는 병렬연산이 되지만, MATLAB의 경우 몇몇 병렬화가 내장된 함수를 제외하고는 병렬연산이 되지 않음
-+ C code works in parallelism. but in MATLAB, a few function work with internal parallism and the others are seqeuntial. 
-+ NATIVE는 병렬화가 없는 C 코드
-+ NATIVE means C code with no parallelism
-+ 단위는 밀리초
-+ Unit is milliseconds
-+ linux 의 경우 gcc 컴파일 옵션으로 -O3 사용
-+ In case of Linux, used gcc comfile option -O3
-
-## Environment : LINUX, Intel i7-3770K 3.50GHz
++ C 코드의 경우는 OMP에서 병렬연산이 되지만, MATLAB의 경우 몇몇 병렬화가 내장된 함수를 제외하고는 병렬연산을 하지 않음.
++ C code with OMP works in parallelism. but in MATLAB, a few functions work with internal parallism and the others are seqeuntial. 
++ NATIVE는 병렬화가 없는 C 코드.
++ NATIVE means C code with no parallelism.
++ 단위는 밀리초.
++ Unit is milliseconds.
++ linux 의 경우 gcc 컴파일 옵션으로 -O3 사용을 기본으로함. Windows는 /O2.
++ In case of Linux, used gcc comfile option -O3 as default. /O2 in Windows.
++ OMP 에서의 CHUNK_SIZE의 기본값은 128.
++ Default CHUNK_SIZE in OMP is 128. 
 
 ## [Overall Comparision](#index)<a name ="Overall_Comparision"></a>
 <details><summary>operations</summary>
@@ -63,7 +63,10 @@ Broadcast_12_div.bin : NxNx1 / NxNx1 = NxNx1
 ```
 
 </details>
+
 {Without inversion - requires BLAS}
+
+### LINUX, Intel i7-3770K 3.50GHz
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -71,7 +74,25 @@ N|MATLAB|BLAS|OMP|NATIVE
 512 | 750 | **640**{610} |  {451} | {2000}   
 128 |**55** {52} |  150 | {30}   |   {120}  
 
+
+### Windows 10 x64 i7-6700HQ CPU @ 2.60GHz  
+1024x1024x4
+
+CHUNK_SIZE | Average Time(ms)
+---|---
+1	| 13055.7974
+16	| 4942.68
+32	| 4367.8756
+64	| 4106.1758
+128	| 3971.737
+256	| **3941.6412**
+512	| 4004.7618
+
+
+
 ## [Matrix Multiplication](#index)<a name="Matrix_Multiplication"></a>-NxNx4 * NxNx4  - Average of 50 operations
+
+### LINUX, Intel i7-3770K 3.50GHz
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -79,9 +100,10 @@ N|MATLAB|BLAS|OMP|NATIVE
 512 | 37 | **16.4** | 359.5 | 854.42
 128 | 1.5 | **0.4** | 10.6 | 7.718
 
-+ CHUNK_SIZE : 128
 
 ## [Matrix inversion](#index)<a name ="Matrix_inversion"></a> -NxNx4  - Average of 50 operations
+
+### LINUX, Intel i7-3770K 3.50GHz
 
 N|MATLAB|BLAS | NATIVE
 ---|---|---|---
@@ -97,7 +119,9 @@ N|MATLAB|BLAS | NATIVE
 
 + BLAS made strange result, but it does..
 
-#### OpenMP : CHUNK_SIZE comparision | multiplication -NxNx4 * NxNx4
+### OpenMP : CHUNK_SIZE comparision | multiplication -NxNx4 * NxNx4
+
+#### LINUX, Intel i7-3770K 3.50GHz
 
 N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---
@@ -105,82 +129,14 @@ N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 512 | 815.41 | 836.17 | 457.73 | **369.17** | 880.21 | 880.89 | 880.53 | 872.58
 128 | 7.71| 10.80 | 10.85 | 10.63 |6.11 |3.80 | **2.50** |2.55
 
-## Environment : Windows 10 x64 with i7-3520M 2.90GHz
+#### Windows 10 x64 with i7-3520M 2.90GHz
 
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
-### sqrt_mat - average of 100 operations
-
-N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
----|---|---|---|---|---|---|---|---
-1024x1024x4 | 32.42 | 15.75 | 15.80 | **15.53** | 18.00 |21.58 | 27.51 | 27.46
-512x512x4  | 7.907 | **3.401** | 5.116 | 5.182 | 5.824 | 6.861 | 9.464 | 31.075
-128x128x4 | **0.568** | 0.605 | 0.740 | 0.732 | 0.519 | 0.836 | 0.808 | 1.943
-
-
-## Environment : Windows 10
-### Specification
-OS : Windows 10 HOME x64 Ver1803 (Build 17134.228)  
-CPU : Intel(R) Core(TM) i7-6700HQ CPU @ 2.60GHz  
-RAM : 16.0GB  
-
-DATA SIZE : 1024\*1024\*4	  
-OpenMP : ON  
-	
-CHUNK_SIZE | Average Time(ms)
----|---
-1	| 13055.7974
-16	| 4942.68
-32	| 4367.8756
-64	| 4106.1758
-128	| 3971.737
-256	| 3941.6412
-512	| 4004.7618
-
-<details><summary>Measured Data</summary>
-
-CHUNK_SIZE | Time(ms)
----|---
-1	| 13251.755
-| | 12986.517
-| | 13042.305
-| | 12967.067
-| | 13031.343
-16	| 4928.685
-|| 4967.279
-|| 4978.507
-|| 4921.775
-|| 4917.154
-32	| 4350.269
-|| 4373.542
-|| 4368.379
-|| 4329.444
-|| 4417.744
-64	| 4114.704
-|| 4096.730
-|| 4102.234
-|| 4106.180
-|| 4111.031
-128	| 3959.869
-|| 3981.802
-|| 3975.041
-|| 3967.442
-|| 3974.531
-256	| 3946.344
-|| 3938.889
-|| 3941.323
-|| 3943.792
-|| 3937.858
-512	| 4014.372
-|| 3998.658
-|| 4007.248
-|| 4005.241
-|| 3998.290
-</details>
 
 
 ### add(1) - average of 100 operations
-#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz == 8 cores(4-core hyper threading) -> 8 threads
+#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz
 
 N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
@@ -190,7 +146,7 @@ N |NoOMP| 1024 |512 | 256 | 128 | 64 | 32 | 16 | 1
 + 3000x3000에서 -O3(최적화)를 끄고 하면 NoOMP : 21.25  |  128 : 14.59
 + 1024x1024 에선 2.4(NoOMP) -> 0.8(128)
 
-#### Windows 10 x64 with i7-3520M 2.90GHz == 4 cores -> 4 threads
+#### Windows 10 x64 with i7-3520M 2.90GHz
 
 N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 ---|---|---|---|---|---|---|---|---|---
