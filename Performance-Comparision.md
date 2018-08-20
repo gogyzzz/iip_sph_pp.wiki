@@ -111,6 +111,8 @@ N	|NoOMP	|512	|256	|128	|64	|32	|16	|1
 
 ## [Matrix inversion](#index)<a name ="Matrix_inversion"></a> -NxNx4  - Average of 50 operations
 
++ BLAS uses LU decomposition for Inversion
+
 ### LINUX, Intel i7-3770K 3.50GHz
 
 N|MATLAB|BLAS | NATIVE
