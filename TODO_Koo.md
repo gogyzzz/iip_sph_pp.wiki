@@ -6,8 +6,9 @@ submat 이 ITER를 많이 받게되어있는데, 전부다 range 구조체로 �
 repmat 은 인자로 받은 mat에다가 새로 할당한걸 돌려 주는데, ㄱㅊ?
 
 # 변경할것
-mem_csubmat
-blas_lv1 inc되다 만것들
+mem_csubmat  
+blas_lv1 inc되다 만것들  
+성능 비교 추가할 항목들  
 
 + 가이드 만들기
 MKL - 윈도우 함
