@@ -170,5 +170,5 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 256X256   |0.191|0.128|**0.124** |0.148 | 0.156 |0.164 |0.211 |0.232 
 
 ## [Conclusion](#index)<a name ="Conclusion"></a>
-  - Reason of ineffective openMP in linux is "-O3" option, which is also the reason of effective openMP in Windows(No O3 option). but overall performance is not bad   
+  - Reason of ineffective openMP in gcc is "-O3" option, which is also the reason of effective openMP in MSVC(No O3 option). but overall performance is not bad   
   - Optimal number of CHUNK_SIZE depends on CPU
