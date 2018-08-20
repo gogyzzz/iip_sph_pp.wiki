@@ -20,7 +20,7 @@
 ## 18.08.08
 > Exception Handling [ ASSERT() ]
 
-## 18.08.09 ~
+## 18.08.09 ~ 18.08.17 Test Application
 > Making Test Application  
 >  
 > **08.09-08.10**  
@@ -42,6 +42,9 @@
 > **08.17**  
 > > Clean up source code(remove dirty comment, etc..)  
 > > Fix minor bugs..  
+>  
+## **08.20**  
+> PPT Start
 
 ### **TODO**
 > -
