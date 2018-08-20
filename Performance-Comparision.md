@@ -1,9 +1,9 @@
 ## INDEX<a name ="index"></a>
 1. [Notation](#Notaion)
-2. [Overall Comparision](#Overall Comparision)
-3. [Matrix Multiplication](#Matrix Multiplication)
-4. [Matrix inversion](#Matrix inversion)
-5. [simple operation per matrix](#simple operation per matrix)
+2. [Overall Comparision](#Overall_Comparision)
+3. [Matrix Multiplication](#Matrix_Multiplication)
+4. [Matrix inversion](#Matrix_nversion)
+5. [simple operation per matrix](#simple_operation_per_matrix)
 6. [Conclusion](#Conclusion) 
 
 ## [Notation](#index)<a name ="Notaion"></a>
@@ -20,7 +20,7 @@
 
 ## Environment : LINUX, Intel i7-3770K 3.50GHz
 
-## [Overall Comparision](#index)<a name ="Overall Comparision"></a>
+## [Overall Comparision](#index)<a name ="Overall_Comparision"></a>
 <details><summary>operations</summary>
 
 ```
@@ -71,7 +71,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 512 | 750 | **640**{610} |  {451} | {2000}   
 128 |**55** {52} |  150 | {30}   |   {120}  
 
-## [Matrix Multiplication](#index)<a name="Matrix Multiplication"></a>-NxNx4 * NxNx4  - Average of 50 operations
+## [Matrix Multiplication](#index)<a name="Matrix_Multiplication"></a>-NxNx4 * NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -81,7 +81,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 
 + CHUNK_SIZE : 128
 
-## [Matrix inversion](#index)<a name ="Matrix inversion"></a> -NxNx4  - Average of 50 operations
+## [Matrix inversion](#index)<a name ="Matrix_inversion"></a> -NxNx4  - Average of 50 operations
 
 N|MATLAB|BLAS | NATIVE
 ---|---|---|---
@@ -107,7 +107,7 @@ N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
 
 ## Environment : Windows 10 x64 with i7-3520M 2.90GHz
 
-## [simple operation per matrix](#index)<a name ="simple operation per matrix"></a>
+## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
 ### sqrt_mat - average of 100 operations
 
