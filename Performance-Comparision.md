@@ -71,6 +71,7 @@ Broadcast_12_div.bin : NxNx1 / NxNx1 = NxNx1
 
 ### LINUX, Intel i7-3770K 3.50GHz
 + {} : Without inversion - requires BLAS
++ BLAS is OpenBLAS
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -82,6 +83,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 ### Windows 10 x64 with i7-3520M 2.90GHz
 + built in release mode
 + {} : Without inversion - requires BLAS
++ BLAS is Intel MKL
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
