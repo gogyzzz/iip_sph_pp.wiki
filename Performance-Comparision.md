@@ -43,7 +43,7 @@ Add comparision betwenen no flags, O2, O3  with equal N
     repeat
     permute : every case 
     reshape
-    gemm : (1 X N X 4) * (N X N X 4)
+    gemm : (N X N X 4) * (N X N X 4)
     diagonal
     trace
     scal - cscal -uscal
@@ -74,9 +74,10 @@ Broadcast_12_div.bin : NxNx1 / NxNx1 = NxNx1
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
-1024 | 3300 {2300} | **3050**{1833} |  {1800} | {8100} 
-512 | 750 | **640**{610} |  {451} | {2000}   
-128 |**55** {52} |  150 | {30}   |   {120}  
+1024 |  4135{2,983} | ****{3,068} |  {57,064} | {213,009} 
+512 |  861{638}|  {682} |  {3740.357} | {11,536}   
+256 |   187{136} |   {199}  |  {845}   |  {1,635}
+128 | 107{40} |  {115} | {196}   |   {261}  
 
 + N=1024, CHUNK_SIZE=128, BLAS=ON,OMP=ON
 
