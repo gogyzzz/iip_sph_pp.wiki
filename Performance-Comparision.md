@@ -19,7 +19,7 @@
 + In case of Linux, used gcc comfile option -O3 as default. /O2 in Windows.
 + OMP 에서의 CHUNK_SIZE의 기본값은 128.
 + Default CHUNK_SIZE in OMP is 128. 
-+ Linux uses OpenBLAS, Windows uses Intel MKL.
++ Linux uses OpenBLAS, Windows uses Intel MKL with Parallel option.
 
 ## [Overall Comparision](#index)<a name ="Overall_Comparision"></a>
 <details><summary>operations</summary>
