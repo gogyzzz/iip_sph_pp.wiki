@@ -25,6 +25,7 @@ void cpermute(CMAT* mat, UINT seq);
 
 void hermit(CMAT* mat);
 
+//2~6 size of invert & det don't use memory pool
 void invert_nbyn(DTYPE* X, DTYPE* Y, UINT n);
 void cinvert_nbyn(CTYPE* X, CTYPE* Y, UINT n);
 
