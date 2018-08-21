@@ -4,10 +4,12 @@
 
 + What This Code Does  
 1. read filename from command line argument  
-2. get WAV struct from .wav file  
-3. write WAV struct into w2w.wav  
-4. convert WAV struct's buffer into MAT struct  
-5. write MAT struct into m2w.wav with samplerate 48000  
+2. print header information
+3. convert wav buffer to matrix
+4. scale matrix by 10.
+5. convert matrix to wav by given samplerate
+6. print header infromation of newly created .wav file
+7. write .wav file as "m2w.wav"
 
 ```C
 #include "mother.h"
@@ -19,23 +21,21 @@ int main(int argc, char *argv[]) {
     printf("ERROR : You need to give wav file as an argument\n");
     return -1;
   }
-  wav = read_WAV(argv[1]);
-  print_WAV(wav);
-  write_WAV(wav, "w2w.wav");
-  free_WAV(wav);
-  wav = read_WAV("w2w.wav");
-  print_WAV(wav);
+  wav = read_wav(argv[1]);
+  print_wav(wav);
+  mat = wav2mat(wav);
+  
+  scal(10.,mat);
 
-  mat = WAV2MAT(wav);
+  m_wav = mat2wav(mat, wav->sample_rate);
+  print_wav(m_wav);
+  write_wav(m_wav, "m2w.wav");
 
-  m_wav = MAT2WAV(mat, 48000);
-  print_WAV(m_wav);
-  write_WAV(m_wav, "m2w.wav");
-
-  free_WAV(m_wav);
-  free_MAT(mat);
-  free_WAV(wav);
+  free_wav(m_wav);
+  free_mat(mat);
+  free_wav(wav);
   return 0;
 }
+
 ```
 [예시 목록으로](Examples)
