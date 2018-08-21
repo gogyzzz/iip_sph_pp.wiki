@@ -847,6 +847,9 @@ void read_mat(const char* filename, MAT* mat);
  * So binary file this function read 
  * must be in form of
  * < Real Imag Real Imag ...>
+ *
+ * Check 'write_cmat.m' and 'read_cmat.m' in
+ * matlab/functions
  * */
 void read_cmat(const char* filename, CMAT* mat);
 
