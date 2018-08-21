@@ -162,6 +162,10 @@ N|MATLAB|BLAS | NATIVE
 4|0.0695 |1.618|**0.000000**
 
 + BLAS made strange result, but it does..
+  
+[MATLAB inv](https://www.mathworks.com/help/matlab/ref/inv.html)  
+[MATLAB parallel](https://www.mathworks.com/company/newsletters/articles/parallel-matlab-multiple-processors-and-multiple-cores.html)  
+=> It seems matlab has quite good parallelism in LU
 
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
