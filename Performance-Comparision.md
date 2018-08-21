@@ -202,3 +202,4 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 ## [Conclusion](#index)<a name ="Conclusion"></a>
   - Reason of ineffective openMP in gcc is "-O3" option, which is also the reason of effective openMP in MSVC(No O3 option). but overall performance is not bad   
   - Optimal number of CHUNK_SIZE depends on CPU
+  - Using Intel CPU and Intel MKL together is best.
