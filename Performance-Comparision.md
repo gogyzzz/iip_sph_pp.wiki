@@ -174,10 +174,10 @@ N|MATLAB|BLAS | NATIVE
 
 N|MATLAB|BLAS | NATIVE
 ---|---|---|---
-1024|439 | 459 | 
-512| 61 |55|
-256|9|9|
-128|2|2|
+1024|**439** | 459 | 
+512| 61 |**55**|
+256|**9**|**9**|
+128|**2**|**2**|
 
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
