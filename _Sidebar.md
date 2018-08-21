@@ -14,7 +14,7 @@
   * [Not Supported](https://github.com/gogyzzz/iip_sph_pp/wiki/미지원_blas_함수)
   * [Known Errors](https://github.com/gogyzzz/iip_sph_pp/wiki/Known-Issues)  
   * [Code Examples](https://github.com/gogyzzz/iip_sph_pp/wiki/Examples)
-  * [Function with memory pool](https://github.com/gogyzzz/iip_sph_pp/wiki/Functions-which-use-memory-pool)
+  * [Functions with memory pool](https://github.com/gogyzzz/iip_sph_pp/wiki/Functions-which-use-memory-pool)
 
   <details><summary> Glossary </summary>
 
