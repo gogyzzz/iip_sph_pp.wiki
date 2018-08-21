@@ -23,7 +23,7 @@ Add comparision betwenen no flags, O2, O3  with equal N
 + In case of Linux, used gcc comfile option -O3 as default. /O2 in Windows.
 + OMP 에서의 CHUNK_SIZE의 기본값은 128.
 + Default CHUNK_SIZE in OMP is 128. 
-+ Linux uses OpenBLAS, Windows uses Intel MKL
++ Linux uses OpenBLAS, Windows uses Intel MKL.
 
 ## [Overall Comparision](#index)<a name ="Overall_Comparision"></a>
 <details><summary>operations</summary>
@@ -79,6 +79,16 @@ N|MATLAB|BLAS|OMP|NATIVE
 256 |   **187**{**136**} |  304 {147}  |  {285}   |  {801}
 128 | **107**{**40**} | 263 {108} | {67}   |   {154}  
 
+### Windows 10 x64 with i7-3520M 2.90GHz
++ built in release mode
++ {} : Without inversion - requires BLAS
+
+N|MATLAB|BLAS|OMP|NATIVE
+---|---|---|---|---
+1024|6,974 {5,370} |**5,779**{**3,711**}|{52,948}|{92,762}
+512| 1,356{1,062} | **1,096**{**864**} |{4,784}|{6,887}
+
+### LINUX, Intel i7-3770K 3.50GHz
 + Multiplication of below 3 cases is 1x1024 * 1024x1024 -> takes 4 ms(except it)
 + N=1024, CHUNK_SIZE=128, BLAS=ON,OMP=ON
 
@@ -93,6 +103,7 @@ SIZE|0.6M | 1.1M| 0.99M| 1.2M
 &nbsp;|NONE | -O1 | -O2 | -O3
 ---|---|---|---|---
 TIME|7561.600 | 5692.427| 5677.723| 5598.238
+
 
 ### Windows 10 x64 i7-6700HQ CPU @ 2.60GHz  
 1024x1024x4
