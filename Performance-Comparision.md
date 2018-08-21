@@ -167,6 +167,18 @@ N|MATLAB|BLAS | NATIVE
 [MATLAB parallel](https://www.mathworks.com/company/newsletters/articles/parallel-matlab-multiple-processors-and-multiple-cores.html)  
 => It seems matlab has quite good parallelism in LU
 
+### Windows 10 x64 with i7-3520M 2.90GHz
++ built in release mode
++ {} : Without inversion - requires BLAS
++ BLAS is Intel MKL
+
+N|MATLAB|BLAS | NATIVE
+---|---|---|---
+1024|439 | 459 | 
+512| 61 |55|
+256|9|9|
+128|2|2|
+
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
 
