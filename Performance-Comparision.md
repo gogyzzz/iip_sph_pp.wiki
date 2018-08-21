@@ -68,9 +68,8 @@ Broadcast_12_div.bin : NxNx1 / NxNx1 = NxNx1
 
 </details>
 
-{Without inversion - requires BLAS}
-
 ### LINUX, Intel i7-3770K 3.50GHz
++ {} : Without inversion - requires BLAS
 
 N|MATLAB|BLAS|OMP|NATIVE
 ---|---|---|---|---
@@ -79,6 +78,7 @@ N|MATLAB|BLAS|OMP|NATIVE
 256 |   **187**{**136**} |  304 {147}  |  {285}   |  {801}
 128 | **107**{**40**} | 263 {108} | {67}   |   {154}  
 
++ Multiplication of below 3 cases is 1x1024 * 1024x1024 -> takes 4 ms(except it)
 + N=1024, CHUNK_SIZE=128, BLAS=ON,OMP=ON
 
 &nbsp;|NONE | -O1 | -O2 | -O3
