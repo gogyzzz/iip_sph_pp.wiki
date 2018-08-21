@@ -159,18 +159,6 @@ N|MATLAB|BLAS | NATIVE
 
 + BLAS made strange result, but it does..
 
-
-#### LINUX, Intel i7-3770K 3.50GHz
-### CHUNK_SIZE comparision
-
-N |NoOMP| 512 | 256 | 128 | 64 | 32 | 16 | 1
----|---|---|---|---|---|---|---|---
-1024 |  28316 | 16197.52 | 9876.64 | 8039.60 | 7624.81 | **7539.08** | 8891.78 |
-512 | 815.41 | 836.17 | 457.73 | **369.17** | 880.21 | 880.89 | 880.53 | 872.58
-128 | 7.71| 10.80 | 10.85 | 10.63 |6.11 |3.80 | **2.50** |2.55
-
-#### Windows 10 x64 with i7-3520M 2.90GHz
-
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
 
 
