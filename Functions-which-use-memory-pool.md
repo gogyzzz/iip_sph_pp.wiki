@@ -4,7 +4,7 @@ init(<size of initial memory pool>);
 ```
 ### And to free memory pool
 ```C
-finit()
+finit();
 ```
 
 
