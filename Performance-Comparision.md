@@ -169,7 +169,6 @@ N|MATLAB|BLAS | NATIVE
 
 ### Windows 10 x64 with i7-3520M 2.90GHz
 + built in release mode
-+ {} : Without inversion - requires BLAS
 + BLAS is Intel MKL
 
 N|MATLAB|BLAS | NATIVE
@@ -179,9 +178,9 @@ N|MATLAB|BLAS | NATIVE
 256|**9**|**9**|
 128|**2**|**2**|
 
++ Intel BLAS with Intel CPU --> high optimization!! 
+
 ## [simple operation per matrix](#index)<a name ="simple_operation_per_matrix"></a>
-
-
 
 ### add(1) - average of 100 operations
 #### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz
