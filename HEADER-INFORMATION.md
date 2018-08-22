@@ -178,12 +178,6 @@ typedef struct DIM {
 ## [matrix](#index)<a name = "matrix"></a>
 ```C
 
-
-/*fill every elements of matrix as v*/
-void fill(MAT* mat, DTYPE v);
-void cfill(CMAT* mat, DTYPE vr, DTYPE vi);
-
-
 /*** allocate MAT ***/
 MAT* alloc_mat(UINT d0, ...);
 
@@ -206,6 +200,15 @@ void cset(CMAT* mat, UINT d0, ...,  DTYPE vr, DTYPE vi);
 DTYPE get(MAT* mat, UINT d0, ...);
 
 CTYPE cget(CMAT* mat, UINT d0,...);
+
+/*fill every elements of matrix as v*/
+void fill(MAT* mat, DTYPE v);
+void fill_inc(UINT N, DTYPE*X, ITER incx, DTYPE v);
+
+void cfill(CMAT* mat, CTYPE v);
+void cfill_inc(UINT N, CTYPE*X, ITER incx, CTYPE v);
+
+
 
 /* Extract sub-matrix elements from mat by given range
  * This function doesn't allocated submat
