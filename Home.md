@@ -3,7 +3,7 @@
 C library for speech preprocessing.
 
 ## Target Platform
-* Ubuntu 16.04 x64 (or higher)
+* Ubuntu 16.04 x64
 * Windows 10 x64
 * Mac high sierra 10.13.5
 * Embeded board(razberry pie, zynx board etc)
