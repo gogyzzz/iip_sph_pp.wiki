@@ -15,4 +15,5 @@ N | Numerical recipes | Ooura
 4096|380|**118**
 8192|842|**230**
 
-+ Ooura's fft is faster and even **free** !!
++ Ooura's fft is faster and even **FREE** !!
++ Numerical is slower and not free..
