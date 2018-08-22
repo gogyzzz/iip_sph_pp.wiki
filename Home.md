@@ -9,7 +9,7 @@ C library for speech preprocessing.
 * Embeded board(razberry pie, zynx board etc)
 
 ## Requirement
-* cmake 3.6 or higher  
+* cmake 3.5 or higher  
 * (OPTION) OpenBLAS[Recommended in Linux] 
 * (OPTION) IntelMKL[Recommended in Windows] 
 
