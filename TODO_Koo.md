@@ -42,6 +42,8 @@ Date | WHAT I DID
 8.16| CMAKE Renewal, float type error fix, omp가 더 느림, scheduling문제 일단 전부다 dynamic으로 박았는데, gemm으로 테스트 했을때 2배빨라져서 그럼, 하지만 총 연산시간이 더 느려짐.. 깊은 관심 요망
 8.17|CHUNK_SIZE는 128로함, 각 case 별 속도 측정함. 다 필요없고 -O3 option 이 최고시다
 8.20|read_mat에 파일 크기 확인 구문추가. CMakeLists.txt 유저 세팅부분 정리, 위키에 memorypool사용 함수추가, 성능 비교부분 정돈, set,get 오류 수정
+8.21| broadcasting 오류 수정, blas_lv1 inc 추가, mem_scsubmat 이름 변경, matlab 스크립트 N 값으로 으로 되게 수정 등등
+8.22| fill_inc 추가, 최소 cmake 버전은 3.5로
 
 <details><summary>links</summary>
 
