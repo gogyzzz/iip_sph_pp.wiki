@@ -20,8 +20,9 @@ N | Numerical recipes | Ooura
 
 + HFFT
 + Average of 500 operation
++ FFTW requires planning 
 
-N | Ooura | Plan | EXEC | FFTW3
+N | Ooura | Plan | EXEC | SUM
 ---|---|---|---|---
 65536|1665|764524|475|764999
 32768|771|409744|217|409961
