@@ -21,13 +21,33 @@ On a Unix system: configure --enable-float. On a non-Unix system: edit config.h 
 + FFTW uses a code generator to produce highly-optimized routines for computing small transforms.
 + FFTW uses explicit divide-and-conquer to take advantage of the memory hierarchy. 
 
-## Installation in Linux
+## Linux Installation
 
 1. download : http://www.fftw.org/download.html
 2. tar -xzvf
 3. ./configure
 4. make <optional flags>
 5. sudo make install
+
+## Windows Installation - Visaul Studio
+
+1. download : http://www.fftw.org/install/windows.html
+2. unzip
+3. run <Your Visual Studio Folder>\Common7\Tools\VsDevCmd.bat
+4. at location of unziped folder
+```
+lib /machine:x64 /def:libfftw3-3.def
+```
+-> 64bit, double-precision
+
+5. libfftw3-3.lib will be generated
+6. copy "fftw3.h","libfftw3-3.lib","libfftw3-3.dll" to your project
+7. Properties -> C/C++ -> General -> Additional include directories : fftw3.h directory
+8. Properties -> Linker -> General -> Additional library directories : libfftw3-3.dll directory
+9. Properties -> Linker -> Input -> Additional dependency : libfftw3-3.lib
++ .dll and .lib must be together
+
+10. include "fftw3.h"
 
 ## Note
 ```
