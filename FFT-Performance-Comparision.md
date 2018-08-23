@@ -37,5 +37,5 @@ N | Ooura | Plan | EXEC | SUM
 64|1.004|5410|0.0000|5410
 32|1.05|1918|0|1918
 
-
++ If you need to do FFT for same size of Array many times. FFTW3 is best
 
