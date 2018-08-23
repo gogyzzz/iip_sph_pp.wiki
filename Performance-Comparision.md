@@ -219,10 +219,6 @@ N | Matlab| THIS
 32|0.0035|**0.0000**
 16|0.0021|**0.0000**
 
-+ Lower 3 cases are might be Delay of MATLAB tic toc 
-
-
-
 ## [Conclusion](#index)<a name ="Conclusion"></a>
   - Reason of ineffective openMP in gcc is "-O3" option, which is also the reason of effective openMP in MSVC(No O3 option). but overall performance is not bad   
   - Optimal number of CHUNK_SIZE depends on CPU
