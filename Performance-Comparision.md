@@ -4,7 +4,8 @@
 3. [Matrix Multiplication](#Matrix_Multiplication)
 4. [Matrix inversion](#Matrix_inversion)
 5. [simple operation per matrix](#simple_operation_per_matrix)
-6. [Conclusion](#Conclusion) 
+6. [Fast Fourier Transform](#FFT)
+7. [Conclusion](#Conclusion) 
 
 ## [Notation](#index)<a name ="Notaion"></a>
 + BLAS의 경우는 행렬곱, 역행렬 과 간단한 벡터연산의 응용에 사용, 나머지는 OMP로 작동
@@ -198,6 +199,27 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 3000x3000 | 22.15|12.15| **10.46** |11.85 | 14.12 | 22.31 | 28.09 | 42.21
 1024x1024 | 2.57 |1.320| **1.265** | 1.398 | 1.715 | 2.281 | 3.275
 256X256   |0.191|0.128|**0.124** |0.148 | 0.156 |0.164 |0.211 |0.232 
+
+## 6. [Fast Fourier Transform]<a name ="FFT"></a>(#index)
+
+#### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz
++ FFT is Native C code
++ Average of 50 operations 
+
+N | Matlab| THIS
+---|---|---
+8192|0.0921|0.10074
+4096|0.0710|0.0459
+2048|0.0872|0.02038
+1024|0.0174|0.010
+512|0.03| 0.004
+256|0.0251|0.005
+128|0.02222|0.001
+64|0.0219|0.000000
+32|0.0162|0.000000
+16|0.0125|0.000000
+
+
 
 ## [Conclusion](#index)<a name ="Conclusion"></a>
   - Reason of ineffective openMP in gcc is "-O3" option, which is also the reason of effective openMP in MSVC(No O3 option). but overall performance is not bad   
