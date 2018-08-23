@@ -200,7 +200,7 @@ N |NoOMP|1024| 512 | 256 | 128 | 64 | 32 | 16 | 1
 1024x1024 | 2.57 |1.320| **1.265** | 1.398 | 1.715 | 2.281 | 3.275
 256X256   |0.191|0.128|**0.124** |0.148 | 0.156 |0.164 |0.211 |0.232 
 
-## 6. [Fast Fourier Transform]<a name ="FFT"></a>(#index)
+## 6. [Fast Fourier Transform](#index)<a name ="FFT"></a>
 
 #### ubuntu 16.04 x64, Intel i7-3770K 3.50GHz
 + FFT is Native C code
