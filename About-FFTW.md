@@ -29,8 +29,9 @@ On a Unix system: configure --enable-float. On a non-Unix system: edit config.h 
 3. ./configure
 4. make <optional flags>
 5. sudo make install
+6. Link option must be  -lm -lfftw3 (-lm must be front of -lfftw3)
 
-## Windows Installation - Visaul Studio
+## Windows Installation - Visual Studio
 
 1. download : http://www.fftw.org/install/windows.html
 2. unzip
