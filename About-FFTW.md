@@ -1,3 +1,5 @@
+http://www.fftw.org/   
+
 + GNU General Public License
 + Optional :  cycle counters, SIMD instructions
 + FFTW is likely to push compilers to their limits -> might be an error in old compiler version
