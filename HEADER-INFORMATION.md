@@ -9,6 +9,7 @@
 1. [wav](#wav)
 1. [io](#io)
 1. [time](#time)
+1. [fft](#fft)
 
 ## Naming rule
 
@@ -887,5 +888,46 @@ void stopwatch(int flag);
 /* return micro sec of currnet time, used for srand()*/
 long long get_micro_sec();
 ```
+## [fft](#index)<a name ="fft"></a>
 
+```C
+/* Fast Fourier Transform
+ * perform fft on first dimension(d0).
+ * d0 must be power of 2
+ * Every fft function uses memory pool.
+ * Be sure initialize memory pool by init(<size>);
+ * */
+void fft(MAT*in,CMAT*out);
+/*
+ * increment in column for further application.
+ * */
+void fft_col(UINT N,DTYPE*in,CTYPE*out);
+
+/* Inverse FFT */
+void ifft(CMAT*in, MAT*out);
+void ifft_col(UINT N,CTYPE*in,DTYPE*out);
+
+/* Complex FFT */
+void cfft(CMAT*in,MAT*out);
+void cfft_col(UINT N,CTYPE*in,DTYPE*out);
+
+/* Inverse Complex FFT */
+void cifft(MAT*in,CMAT*out);
+void cifft_col(UINT N,DTYPE*in,CTYPE*out);
+
+/* Half FFT 
+ *    | in    out
+ * d0 | N     N/ 2 + 1
+ *
+ * */
+void hfft(MAT*in, CMAT*out);
+void hfft_col(UINT N,DTYPE*in, CTYPE*out);
+
+/* Inverse Half FFT 
+ *    | in    out
+ * d0 | N     2*(N-1)
+ * */
+void hifft(CMAT*in, MAT*out);
+void hifft_col(UINT N,CTYPE*in,DTYPE*out);
+```
 
