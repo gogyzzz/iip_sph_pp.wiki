@@ -219,7 +219,7 @@ N | Matlab| THIS
 32|0.0035|**0.0000**
 16|0.0021|**0.0000**
 
-+ Result of lower 3 cases are might be Delay of MATLAB tic toc 
++ Lower 3 cases are might be Delay of MATLAB tic toc 
 
 
 
