@@ -35,7 +35,7 @@ On a Unix system: configure --enable-float. On a non-Unix system: edit config.h 
 
 1. download : http://www.fftw.org/install/windows.html
 2. unzip
-3. run <Your Visual Studio Folder>\Common7\Tools\VsDevCmd.bat
+3. run \<Your Visual Studio Folder\>\Common7\Tools\VsDevCmd.bat
 4. at location of unziped folder
 ```
 lib /machine:x64 /def:libfftw3-3.def
