@@ -50,6 +50,7 @@ lib /machine:x64 /def:libfftw3-3.def
 + .dll and .lib must be together
 
 10. include "fftw3.h"
+11. ERROR : **C2143**
 
 ## Note
 ```
