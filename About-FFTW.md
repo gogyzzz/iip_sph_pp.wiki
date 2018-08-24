@@ -8,8 +8,11 @@ www.fftw.org/fftw3_doc/index.html#Top
 + FFTW is likely to push compilers to their limits -> might be an error in old compiler version
 + single precision build
 <details>
+
 ```
-On a Unix system: configure --enable-float. On a non-Unix system: edit config.h to #define the symbol FFTW_SINGLE (for FFTW 3.x). In both cases, you must then recompile FFTW. In FFTW 3, all FFTW identifiers will then begin with fftwf_ instead of fftw_.
+On a Unix system: configure --enable-float. On a non-Unix system: edit config.h to #define the symbol FFTW_SINGLE
+ (for FFTW 3.x). In both cases, you must then recompile FFTW. In FFTW 3, all FFTW identifiers will then begin with
+ fftwf_ instead of fftw_.
 ```
 </details>
 
