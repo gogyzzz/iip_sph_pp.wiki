@@ -56,8 +56,8 @@ FFTW_DEFINE_API(FFTW_MANGLE_DOUBLE, double, fftw_complex)
 FFTW_DEFINE_API(FFTW_MANGLE_FLOAT, float, fftwf_complex)
 FFTW_DEFINE_API(FFTW_MANGLE_LONG_DOUBLE, long double, fftwl_complex)
 ```
-
-12. SEE https://github.com/gogyzzz/iip_sph_pp/issues/143  -modified working fftw3.h for this libarary DTPYE,CTYPE
+12. It seems like there is incompatible pre-processor syntax for MSVC
+13. Modified working fftw3.h for this libarary DTPYE,CTYPEh -  ttps://github.com/gogyzzz/iip_sph_pp/issues/143 
 
 
 ## Note
