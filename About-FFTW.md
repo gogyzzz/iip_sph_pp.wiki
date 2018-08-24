@@ -50,7 +50,13 @@ lib /machine:x64 /def:libfftw3-3.def
 + .dll and .lib must be together
 
 10. include "fftw3.h"
-11. ERROR : **C2143**
+11. ERROR : These 3 lines keep making error (Vs2013, VS2017)
+```C
+FFTW_DEFINE_API(FFTW_MANGLE_DOUBLE, double, fftw_complex)
+FFTW_DEFINE_API(FFTW_MANGLE_FLOAT, float, fftwf_complex)
+FFTW_DEFINE_API(FFTW_MANGLE_LONG_DOUBLE, long double, fftwl_complex)
+```
+
 
 ## Note
 ```
