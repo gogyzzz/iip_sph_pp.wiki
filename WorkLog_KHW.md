@@ -23,7 +23,7 @@
 ## 18.08.09 ~ 18.08.17 Test Application
 > Making Test Application  
 >  
-> **08.09-08.10**  
+> **08.09 - 08.10**  
 > > Performance Measure (Partial)  
 >  
 > **08.13**  
@@ -43,8 +43,16 @@
 > > Clean up source code(remove dirty comment, etc..)  
 > > Fix minor bugs..  
 >  
-## **08.20**  
-> PPT Start
+
+## **18.08.20 ~ 18.08.22**  
+> PPT  
+
+## **18.08.23 ~ 18.08.24**
+> \-\-\-
+
+## **18.08.27**
+> PPT 수정  
+> ProtoBuf 조사
 
 ### **TODO**
 > -
