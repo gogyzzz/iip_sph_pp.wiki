@@ -3,10 +3,7 @@
 ## Note
 
 * DATA 복사시의 omp 효과 확인해 봐야지
-
-+ Linux 에서 MKL 쓸 수 있게 하기
-+ Intel MKL FFT 써보기
-+ OpenBLAS 에선 FFT가 Ooura로 돌아가게 하기
++ MKL FFT 래핑 함수들 만들고 퍼포먼스 비교해야함
 + PPT에 백엔드의 라이센스 추가하기
 
 
@@ -42,7 +39,7 @@ Date | WHAT I DID
 8.22| fill_inc 추가, 최소 cmake 버전은 3.5로, FFT 추가 Ooura's fft가 Numerical 보다 2배 빠름. 라이브러리에 맞는 형식으로 포팅해야함
 8.23| Ooura's FFT로 fft,ifft,cfft,cifft,hfft,hifft 구현, FFTW3 살펴봄, PLAN 시간을 제외하면 N=512 에서 10배 빠르다. GNU 라이선스라는거 고려하면서 2가지 버전으로 FFTW3를 라이브러리에 얹기로함
 8.24| FFTW3 Windows 빌드성공, 한번 Plan을 선언해두면 같은 크기로는 같은 퍼포먼스 유지
-8.27| MKL과 함수명 충돌이 일어나서, BLAS 함수들 다 refactoring ,Linux 에서 MKL 쓸 수 있게 cmake 설정.  
+8.27| MKL과 함수명 충돌이 일어나서, BLAS 함수들 다 refactoring ,Linux 에서 MKL 쓸 수 있게 cmake 설정.  MKL FFT 구동 성공했고, 래핑 함수들 만들고 퍼포먼스 비교해야함
 
 <details><summary>links</summary>
 
