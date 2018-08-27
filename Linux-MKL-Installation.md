@@ -45,7 +45,7 @@ CMAKE of this library is set MKL flags for
 ```
 
 If you want to use different setting. modify  
-section 7. Defines and Libraries of CMakeLists.txt.  
+**7. Library Setting** of CMakeLists.txt.  
 See.  
 [Build Advisor](https://software.intel.com/en-us/articles/intel-mkl-link-line-advisor/)    
 For your option.  
