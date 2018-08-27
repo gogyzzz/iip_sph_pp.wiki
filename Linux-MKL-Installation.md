@@ -8,7 +8,7 @@ Sudo tar -xzvf <file>
 ```
 ## 2. Environment Variables  
 Use a script which sets environment variables.    
-$ source <mklvars.sh path>/mklvars.sh <your architecture>
+$ source <mklvars.sh path>/mklvars.sh \<your architecture\>
 
 + ex)
 ```bash	
