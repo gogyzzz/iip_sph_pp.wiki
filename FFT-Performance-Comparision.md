@@ -44,7 +44,7 @@ N | Ooura | Plan | EXEC
 
 ### LINUX, Intel i7-3770K 3.50GHz
 + Average of 500 operation 
-+ FFTW3 is not right, its just mere wrapping of MKL.
++ FFTW3 is not right, it's just mere wrapping of MKL.
 
 N | MKL_HANDLE | MKL_FFT | FFTW3 PLAN | FFTW3_FFT | OOURA | MATLAB
 --- | --- | ---|--- | --- | --- | ---
