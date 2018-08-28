@@ -49,7 +49,7 @@ make
 option | description
 ---|---
 -DUSE_OPEN|Use OpenBLAS, openblas must be installed within PATH
--DUSE_MKL|Use Intel MKL, Not supported in LINUX for now
+-DUSE_MKL|Use Intel MKL, default linking option is set for x64
 -DUSE_OPENMP|Enable OpenMP
 
 # 3. Note
