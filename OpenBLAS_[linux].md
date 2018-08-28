@@ -3,10 +3,10 @@
 ```bash
 $ git clone https://github.com/xianyi/OpenBLAS.git
 $ cd OpenBLAS
-# (Basically OpenBLAS uses openMP, but default core number is set by 4, If you have different number of core
+# (Basically OpenBLAS uses openMP, but default thread number is set by 4, If you have different number of core
 # You need to adjust it)
-# (기본적으로 OPENMP를 사용하지만, 코어수의 기본값을 4로 해두었기 때문에, 다르다면 조정해야한다)
-$ export OMP_NUM_THREADS= 8  (number of core in CPU, CPU의 코어수)
+# (기본적으로 OPENMP를 사용하지만, 쓰레드수의 기본값을 4로 해두었기 때문에, 다르다면 조정해야한다)
+$ export OMP_NUM_THREADS= 8
 $ make USE_OPENMP=1          
 $ sudo make PREFIX=/usr/ install 
 # ( Install generated library files on location set by PREFIX= )
