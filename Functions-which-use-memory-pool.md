@@ -31,4 +31,12 @@ void cinvert_nbyn(CTYPE* X, CTYPE* Y, UINT n);
 
 DTYPE det_nbyn(MAT* mat);
 CTYPE cdet_nbyn(CMAT* mat);
+
+void fft(MAT*in,CMAT*out);
+void ifft(CMAT*in, MAT*out);
+void cfft(CMAT*in,MAT*out);
+void cifft(MAT*in,CMAT*out);
+void hfft(MAT*in, CMAT*out);
+void hifft(CMAT*in, MAT*out);
+
 ```
