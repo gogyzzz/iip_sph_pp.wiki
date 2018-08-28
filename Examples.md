@@ -18,3 +18,6 @@ _Code Examples_
 
 ## 6. read .bin and get random matrix and get inverse and multiply
 **[test_combine](https://github.com/gogyzzz/iip_sph_pp/wiki/EX-read-.bin-and-get-random-matrix-and-get-inverse-and-multiply)**
+
+## 7. FFT
+**[test_fft](https://github.com/gogyzzz/iip_sph_pp/wiki/FFT-example)**
