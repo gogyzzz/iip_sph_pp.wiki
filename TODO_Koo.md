@@ -2,6 +2,7 @@
 
 ## Note
 
++ OpenMP 관련한 위키 작성
 
 
 Date | WHAT I DID 
