@@ -3,6 +3,7 @@
 ## Note
 
 + OpenMP 관련한 위키 작성
++ 명시적 특허 라이선스의 허용
 
 
 Date | WHAT I DID 
