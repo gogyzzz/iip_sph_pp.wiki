@@ -6,6 +6,24 @@ https://www.olis.or.kr/images/egovframework/olisImage/common/OpensourceSW_Licens
 2. OpenBLAS : BSD
 3. Intel MKL : [Intel Simplified Software License ](https://software.intel.com/en-us/license/intel-simplified-software-license)
 
+O : 가능
+X : 명시되어 있지 않음
+C : 조건부 가능
+
+항목 | MIT | BSD 2 | BSD 3 | Apache 2.0 | EPL 2.0 | GPLv2 | LGPLv3 | MPL
+---|---|---|---|---|---|---|---|---
+복제, 배포, 수정의 권한 허용 	|O|O  | O | O | O | O | O |O
+배포시 라이선스 사본 첨부 	|O| X |X  | O | O | O | O |X
+저작권 고지사항 또는 Attribution 고지사항 유지 	|O| O | O | O | O |  O|O  |O
+배포시 소스코드 제공의무(Reciprocity)와 범위 	|X| X | X | X | MODULE | WORK BASED ON THE CODE |DERIVATIVE WORK  | FILE
+조합저작물(Lager Work) 작성 및 타 라이선스 배포 허용 	|C|  C|  C| O | O |C  | O |O
+수정 시 수정내용 고지 	|X|X  | X | X |  O| X | O |X
+명시적 특허 라이선스의 허용 	|X| X |  X| O |  O|  X| O |O
+라이선시가 특허소송 제기 시 라이선스 종료 	|X| X |  X|  X| O | X | O |O
+이름, 상표, 상호에 대한 사용제한 	|X|  O| O |  O| X | X | X |O
+보증의 부인 	|O|  O|  O|  O|O  |  O|O  |O
+책임의 제한 	|O | O | O |O  |O |  O| O |O
+
 ## MIT License
 
 항목 | 값
