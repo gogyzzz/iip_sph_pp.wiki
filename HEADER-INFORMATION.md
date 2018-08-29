@@ -378,83 +378,92 @@ void mpfree_cmat(CMAT* mat_in_memory_pool);
 
 ```C
 
-
 /* Y = AX + Y */
-void axpy(DTYPE alpha, MAT *x, MAT *y);
+void axpy_mat(DTYPE alpha, MAT *x, MAT *y);
 void axpy_inc(UINT size, DTYPE alpha, DTYPE *X, ITER incx, DTYPE *Y, ITER incy);
 void omp_axpy(UINT N, DTYPE alpha, DTYPE *X, UINT INCX, DTYPE *Y, UINT INCY);
 
 /* axpy about complex number. */
-void caxpy(CTYPE alpha, CMAT *x, CMAT *y);
-void caxpy_inc(UINT size, CTYPE alpha, CTYPE *X, ITER incx, CTYPE *Y, ITER incy);
+void axpy_cmat(CTYPE alpha, CMAT *x, CMAT *y);
+void caxpy_inc(UINT size, CTYPE alpha, CTYPE *X, ITER incx, CTYPE *Y,
+               ITER incy);
 void omp_caxpy(UINT, CTYPE, CTYPE *, UINT, CTYPE *, UINT);
 
+
 /* Copy MAT from src to des */
-void copy(MAT *src, MAT *des);
-void omp_copy(UINT N, DTYPE *src, SINT src_inc, DTYPE *des, SINT des_inc);
+
+void copy_mat(MAT *src, MAT *des);
+void copy_mat_inc(UINT size,DTYPE*X,ITER incx, DTYPE *Y, ITER incy);
+void omp_copy_mat(UINT N, DTYPE *src, SINT src_inc, DTYPE *des, SINT des_inc);
 
 /* Copy CMAT from src to des */
-void ccopy(CMAT *src, CMAT *des);
-void omp_ccopy(UINT N, CTYPE *src, SINT src_inc, CTYPE *des, SINT des_inc);
+void ccopy_mat(CMAT *src, CMAT *des);
+void ccopy_mat_inc(UINT size, CTYPE  *X, ITER incx, CTYPE *Y,ITER incxy);
+void omp_ccopy_mat(UINT N, CTYPE *src, SINT src_inc, CTYPE *des, SINT des_inc);
+
 
 /* Sum magnitude of the MAT elements */
-DTYPE asum(MAT *mat, UINT inc);
+DTYPE asum_mat(MAT *mat, UINT inc);
 DTYPE omp_asum(UINT N, DTYPE *data, UINT inc);
 
 /* Sum magnitude of the MAT elements *
  * (a + bi)'s magnitude = |a| + |b|  */
-DTYPE casum(CMAT *mat, UINT inc);
+DTYPE asum_cmat(CMAT *mat, UINT inc);
 DTYPE omp_casum(UINT N, CTYPE *data, UINT inc);
 
+
 /* (real vector)-(real vector) dot product. */
-DTYPE dot(MAT *src_x, UINT x_increment, MAT *src_y, UINT y_increment);
-DTYPE omp_dot(UINT N, DTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc);
+DTYPE dot_mat(MAT *src_x, MAT *src_y);
+DTYPE dot_inc(UINT N, DTYPE *X,ITER incx,DTYPE *Y,ITER incy);
+DTYPE omp_dot(UINT N, DTYPE *src_x, ITER x_inc, DTYPE *src_y, ITER y_inc);
 
 /* (complex vector)-(real vector) dot product. */
-CTYPE cdot(CMAT *src_x, UINT x_increment, MAT *src_y, UINT y_increment);
-CTYPE omp_cdot(UINT N, CTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc);
+
+CTYPE dot_cmat(CMAT *src_x, MAT *src_y);
+CTYPE cdot_inc(UINT N, CTYPE *X,ITER incx,DTYPE *Y,ITER incy);
+CTYPE omp_cdot(UINT N, CTYPE *src_x, ITER x_inc, DTYPE *src_y, ITER y_inc);
 
 /* (complex vector)-(complex vector) dot product. */
-CTYPE udot(CMAT *src_x, UINT x_increment, CMAT *src_y, UINT y_increment);
-CTYPE omp_udot(UINT N, CTYPE *src_x, UINT x_inc, CTYPE *src_y, UINT y_inc);
+
+CTYPE cdot_cmat(CMAT *src_x, CMAT *src_y);
+CTYPE udot_inc(UINT N, CTYPE *X,ITER incx,CTYPE *Y,ITER incy);
+CTYPE omp_udot(UINT N, CTYPE *src_x, ITER x_inc, CTYPE *src_y, ITER y_inc);
+
 
 /* Swaps a real vector with another real vector. */
-void swap(MAT *src_x, MAT *src_y);
-void swap_inc(MAT *src_x, UINT x_inc, MAT *src_y, UINT y_inc);
+void swap_mat(MAT *src_x, MAT *src_y);
+void swap_inc(UINT N, DTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc);
 void omp_swap(UINT N, DTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc);
 
 /* Swaps a complex vector with another complex vector. */
-void cswap(CMAT *src_x, CMAT *src_y);
-void cswap_inc(CMAT *src_x, UINT x_inc, CMAT *src_y, UINT y_inc);
+void swap_cmat(CMAT *src_x, CMAT *src_y);
+void cswap_inc(UINT N, CTYPE *src_x, UINT x_inc, CTYPE *src_y, UINT y_inc);
 void omp_cswap(UINT N, CTYPE *src_x, UINT x_inc, CTYPE *src_y, UINT y_inc);
 
-/* column swap */
-void col_swap(MAT*mat, UINT a,UINT b);
-void col_cswap(CMAT*mat, UINT a,UINT b);
+/* column swap*/
+void col_swap(MAT *mat, UINT a, UINT b);
+void col_cswap(CMAT *mat, UINT a, UINT b);
 
-/* row swap */
-void row_swap(MAt*mat, UINT a,UINT b)
-void row_cswap(CMAt*mat, UINT a,UINT b)
-
-
-
+/* row swap*/
+void row_swap(MAT *mat, UINT a, UINT b);
+void row_cswap(CMAT *mat, UINT a, UINT b);
 /* Index of the maximum absolute value element of a real vector */
-UINT amax(MAT *src);
+UINT temp_amax_mat(MAT *src);
 UINT amax_inc(MAT *src, UINT inc);
 UINT omp_amax(UINT N, DTYPE *src, UINT inc);
 
 /* Index of the maximum absolute value element of a complex vector */
-UINT camax(CMAT *src);
+UINT temp_amax_cmat(CMAT *src);
 UINT camax_inc(CMAT *src, UINT inc);
 UINT omp_camax(UINT N, CTYPE *src, UINT inc);
 
 /* Index of the minimum absolute value element of a real vector */
-UINT amin(MAT *src);
+UINT temp_amin_mat(MAT *src);
 UINT amin_inc(MAT *src, UINT inc);
 UINT omp_amin(UINT N, DTYPE *src, UINT inc);
 
 /* Index of the minimum absolute value element of a complex vector */
-UINT camin(CMAT *src);
+UINT temp_amin_cmat(CMAT *src);
 UINT camin_inc(CMAT *src, UINT inc);
 UINT omp_camin(UINT N, CTYPE *src, UINT inc);
 
@@ -462,48 +471,48 @@ UINT omp_camin(UINT N, CTYPE *src, UINT inc);
 DTYPE cabs1(CTYPE val);
 
 /* Generate Givens rotation of real points */
-void rotg(DTYPE *a, DTYPE *b, DTYPE *c, DTYPE *s);
+void rotg_mat(DTYPE *a, DTYPE *b, DTYPE *c, DTYPE *s);
 void omp_rotg(DTYPE *a, DTYPE *b, DTYPE *c, DTYPE *s);
 
 /* Generate Givens rotation of complex points */
-void crotg(CTYPE *a, CTYPE *b, DTYPE *c, CTYPE *s);
+void rotg_cmat(CTYPE *a, CTYPE *b, DTYPE *c, CTYPE *s);
 void omp_crotg(CTYPE *a, CTYPE *b, DTYPE *c, CTYPE *s);
 
 /* Vector 2-norm (Euclidean norm)(Real Vector) */
-DTYPE nrm2(MAT *src);
+DTYPE nrm2_mat(MAT *src);
 DTYPE nrm2_inc(MAT *src, UINT inc);
 DTYPE omp_nrm2(UINT N, DTYPE *data, UINT inc);
 
 /* Vector 2-norm (Euclidean norm)(Complex Vector) */
-DTYPE cnrm2(CMAT *src);
+DTYPE nrm2_cmat(CMAT *src);
 DTYPE cnrm2_inc(CMAT *src, UINT inc);
 DTYPE omp_cnrm2(UINT N, CTYPE *data, UINT inc);
 
 /* Plane rotation of real points */
-void rot(MAT *src_x, MAT *src_y, DTYPE c, DTYPE s);
+void rot_mat(MAT *src_x, MAT *src_y, DTYPE c, DTYPE s);
 void rot_inc(MAT *src_x, UINT x_inc, MAT *src_y, UINT y_inc, DTYPE c, DTYPE s);
-void omp_rot(UINT N, DTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc, DTYPE c,
-            DTYPE s);
+void omp_rot(UINT N, DTYPE *src_x, UINT x_inc, DTYPE *src_y, UINT y_inc,
+             DTYPE c, DTYPE s);
 
 /* Plane rotation of complex points */
-void crot(CMAT *src_x, CMAT *src_y, DTYPE c, DTYPE s);
+void rot_cmat(CMAT *src_x, CMAT *src_y, DTYPE c, DTYPE s);
 void crot_inc(CMAT *src_x, UINT x_inc, CMAT *src_y, UINT y_inc, DTYPE c,
               DTYPE s);
 void omp_crot(UINT N, CTYPE *src_x, UINT x_inc, CTYPE *src_y, UINT y_inc,
-             DTYPE c, DTYPE s);
+              DTYPE c, DTYPE s);
 
 /* (real MAT) * (real number) */
-void scal(DTYPE alpha, MAT *mat);
+void scal_mat(DTYPE alpha, MAT *mat);
 void scal_inc(UINT size, DTYPE alpha, DTYPE *X, UINT incx);
 void omp_scal(UINT size, DTYPE alpha, DTYPE *X, UINT incx);
 
 /* (complex MAT) * (real number) */
-void cscal(DTYPE alpha, CMAT *mat);
+void scal_cmat(DTYPE alpha, CMAT *mat);
 void cscal_inc(UINT size, DTYPE alpha, CTYPE *X, UINT incx);
 void omp_cscal(UINT size, DTYPE alpha, CTYPE *X, UINT incx);
 
 /* (complex MAT) * (complex number) */
-void uscal(CTYPE alpha, CMAT *mat);
+void cscal_cmat(CTYPE alpha, CMAT *mat);
 void uscal_inc(UINT size, CTYPE alpha, CTYPE *X, UINT incx);
 void omp_uscal(UINT size, CTYPE alpha, CTYPE *X, UINT incx);
 
@@ -518,15 +527,15 @@ void row_cscal(DTYPE alpha, CMAT *X, UINT idx);
 void row_uscal(CTYPE alpha, CMAT *X, UINT idx);
 
 /* (real MAT) + (real number) */
-void add(DTYPE alpha, MAT *mat);
+void add_mat(DTYPE alpha, MAT *mat);
 void add_inc(UINT size, DTYPE alpha, DTYPE *X, UINT incx);
 
 /* (complex MAT) + (real number) */
-void cadd(DTYPE alpha, CMAT *mat);
+void add_cmat(DTYPE alpha, CMAT *mat);
 void cadd_inc(UINT size, DTYPE alpha, CTYPE *X, UINT incx);
 
 /* (complex MAT) + (complex number) */
-void uadd(CTYPE alpha, CMAT *mat);
+void cadd_cmat(CTYPE alpha, CMAT *mat);
 void uadd_inc(UINT size, CTYPE alpha, CTYPE *X, UINT incx);
 
 /* column add */
@@ -538,6 +547,8 @@ void col_uadd(CTYPE alpha, CMAT *X, UINT idx);
 void row_add(DTYPE alpha, MAT *X, UINT idx);
 void row_cadd(DTYPE alpha, CMAT *X, UINT idx);
 void row_uadd(CTYPE alpha, CMAT *X, UINT idx);
+
+
 ```
 
 ## [blas_lv2](#index)<a name = "blas2"></a>
@@ -548,13 +559,15 @@ void row_uadd(CTYPE alpha, CMAT *X, UINT idx);
  *
  *
  *  */
-void gemv(char transA, DTYPE alpha, MAT* A, MAT* X, DTYPE beta, MAT* Y);
+void gemv_mat(char transA, DTYPE alpha, MAT* A, MAT* X, DTYPE beta, MAT* Y);
 void omp_gemv(char transA, UINT m, UINT n, DTYPE alpha, DTYPE* A, UINT lda,
-             DTYPE* X, SINT incx, DTYPE beta, DTYPE* Y, SINT incy);
+              DTYPE* X, SINT incx, DTYPE beta, DTYPE* Y, SINT incy);
 
-void cgemv(char transA, CTYPE alpha, CMAT* A, CMAT* X, CTYPE beta, CMAT* Y);
+void gemv_cmat(char transA, CTYPE alpha, CMAT* A, CMAT* X, CTYPE beta, CMAT* Y);
 void omp_cgemv(char transA, UINT m, UINT n, CTYPE alpha, CTYPE* A, UINT lda,
-CTYPE* X, SINT incx, CTYPE beta, CTYPE* Y, SINT incy);
+               CTYPE* X, SINT incx, CTYPE beta, CTYPE* Y, SINT incy);
+
+
 ```
 
 ## [blas_lv3](#index)<a name = "blas3"></a>
@@ -604,17 +617,17 @@ void cmatmul(CMAT* A, CMAT* B, CMAT* C);
  *
  *
  * */
-void gemm(char transA, char transB, DTYPE alpha, MAT* A, MAT* B, DTYPE beta,
+void gemm_mat(char transA, char transB, DTYPE alpha, MAT* A, MAT* B, DTYPE beta,
           MAT* C);
 void omp_gemm(char transA, char transB, UINT m, UINT n, UINT k, DTYPE alpha,
-             DTYPE* A, UINT lda, DTYPE* B, UINT ldb, DTYPE beta, DTYPE* C,
-             UINT ldc);
+              DTYPE* A, UINT lda, DTYPE* B, UINT ldb, DTYPE beta, DTYPE* C,
+              UINT ldc);
 
-void cgemm(char transA, char transB, CTYPE alpha, CMAT* A, CMAT* B, CTYPE beta,
+void gemm_cmat(char transA, char transB, CTYPE alpha, CMAT* A, CMAT* B, CTYPE beta,
            CMAT* C);
 void omp_cgemm(char transA, char transB, UINT m, UINT n, UINT k, CTYPE alpha,
-              CTYPE* A, UINT lda, CTYPE* B, UINT ldb, CTYPE beta, CTYPE* C,
-UINT ldc);
+               CTYPE* A, UINT lda, CTYPE* B, UINT ldb, CTYPE beta, CTYPE* C,
+               UINT ldc);
 ```
 
 ## [invert](#index)<a name = "invert"></a>
