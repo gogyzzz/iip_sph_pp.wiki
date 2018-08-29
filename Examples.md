@@ -1,6 +1,8 @@
 _Code Examples_
 ===
 
++ note : fucntions of BLAS are appened with \_mat or \_cmat, now  
+
 ## 1. blas_lv1
 **[test blas1](EX_BLAS_LV1)**
 
