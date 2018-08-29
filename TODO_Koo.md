@@ -38,7 +38,7 @@ Date | WHAT I DID
 8.24| FFTW3 Windows 빌드성공, 한번 Plan을 선언해두면 같은 크기로는 같은 퍼포먼스 유지
 8.27| MKL과 함수명 충돌이 일어나서, BLAS 함수들 다 refactoring ,Linux 에서 MKL 쓸 수 있게 cmake 설정.  MKL FFT 구동 성공했고, 래핑 함수들 만들고 퍼포먼스 비교해야함
 8.28|MKL FFT 래핑 함수 추가
-8.29|CMAKE 없이 빌드할 때 사용할 헤더 추가
+8.29|CMAKE 없이 빌드할 때 사용할 헤더 추가, wiki에 refactoring 반영
 
 <details><summary>links</summary>
 
