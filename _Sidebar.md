@@ -3,8 +3,8 @@
 ## Getting Started
   - [Installation guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
   - [Windows MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel-MKL-Install-and-Usage-%5BWINDOWS%5D)
-  - [Linux OpenBLAS Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
   - [Linux MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Linux-MKL-Installation)
+  - [Linux OpenBLAS Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
 
 ## Reference
   * [Header Information](https://github.com/gogyzzz/iip_sph_pp/wiki/HEADER-INFORMATION#index)
