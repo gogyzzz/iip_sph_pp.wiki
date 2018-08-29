@@ -3,8 +3,6 @@
 ## Note
 
 * DATA 복사시의 omp 효과 확인해 봐야지
-+ PPT에 백엔드의 라이센스 추가하기
-+ CMAKE 없이 컴파일 할 때 쓸 헤더 만들기
 
 
 Date | WHAT I DID 
