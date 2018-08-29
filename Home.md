@@ -9,14 +9,16 @@ C library for speech preprocessing.
 * Embeded board(razberry pie, zynx board etc)
 
 ## Requirement
-* cmake 3.5 or higher  
-* (OPTION) OpenBLAS[Recommended in Linux] 
-* (OPTION) IntelMKL[Recommended in Windows] 
+* cmake 3.5 or higher  | [if not](https://github.com/gogyzzz/iip_sph_pp/blob/master/header/without_cmake.h) 
+* (OPTION) IntelMKL[Recommended]   
+   or 
+* (OPTION) OpenBLAS 
+
 
 ## Notaion
 * Set Options of CMAKE properly for you Envrionment
 * We don't provide Backend library, we assume your Environment contains Backend library
-* If you want to use memory pool, you need to call  |  [Functions with memory pool](https://github.com/gogyzzz/iip_sph_pp/wiki/Functions-which-use-memory-pool) 
+* If you have to use memory pool, you must call  |  [Functions with memory pool](https://github.com/gogyzzz/iip_sph_pp/wiki/Functions-which-use-memory-pool) 
 ```C
 init(); //begining of your main()
 finit(); //at the end of your main()
@@ -30,7 +32,6 @@ finit(); //at the end of your main()
 1. Optimization
 1. Basic signal processing 
 1. Speech preprocessing
-
 
 ## Installation
 [Installation Guide](https://github.com/gogyzzz/iip_sph_pp/wiki/Install_Guide)
