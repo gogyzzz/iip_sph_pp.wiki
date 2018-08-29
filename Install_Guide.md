@@ -48,9 +48,10 @@ make
 ### option
 option | description
 ---|---
--DUSE_OPEN|Use OpenBLAS, openblas must be installed within PATH
--DUSE_MKL|Use Intel MKL, default linking option is set for x64
--DUSE_OPENMP|Enable OpenMP
+-DUSE_OPENBLAS=ON|Use OpenBLAS, openblas must be installed within PATH
+-DUSE_MKL=ON|Use Intel MKL, default linking option is set for x64
+-DUSE_OPENMP=ON|Enable OpenMP
++ or Edit CMakeLists.txt directly.
 
 # 3. Note
 ## Git
