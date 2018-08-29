@@ -891,29 +891,83 @@ long long get_micro_sec();
 ## [fft](#index)<a name ="fft"></a>
 
 ```C
+
+/**** MKL HFFT ****/
+/* N = in->d0
+ * out->d0 = N/2 + 1
+ */
+/* example)
+ * mkl_handle* my_handle;
+ * MAT*A;
+ * CMAT*C;
+ * A = alloc_mat(1024);
+ * C = alloc_cmat(1024/2 + 1);
+ * read_mat("some_file",A);
+ * my_handle = fft_handle(1024);
+ * mkl_hfft(A,C); 
+ * free_handle(my_handle);
+ * */
+/* Note)
+ * If you want to parallelize mkl_fft.
+ * you need to create multiple handles.
+ * use each handle for each mkl_fft.
+ * */
+mkl_handle* fft_handle(UINT N);
+void mkl_hfft(mkl_handle*handle,MAT*in,CMAT*out);
+void mkl_hfft_col(mkl_handle*handle,DTYPE*in,CTYPE*out);
+
+/**** MKL HIFFT ****/
+/* N : out->d0
+ * in ->d0 = N/2 + 1
+ * */
+mkl_handle* ifft_handle(UINT N);
+void mkl_hifft(mkl_handle*handle,CMAT*in,MAT*out);
+void mkl_hifft_col(mkl_handle*handle,CTYPE*in,DTYPE*out);
+
+/**** MKL FFT & IFFT   ****/
+/* use same handle with hfft.
+ * */
+/* example)
+ * mkl_handle* my_handle;
+ * MAT*A;
+ * CMAT*C;
+ * A = alloc_mat(1024);
+ * C = alloc_cmat(1024);
+ * read_mat("some_file",A);
+ * my_handle = fft_handle(1024);
+ * mkl_fft(A,C); 
+ * free_handle(my_handle);
+ * */
+
+void mkl_fft(mkl_handle*handle,MAT*in,CMAT*out);
+void mkl_ifft(mkl_handle*handle,CMAT*in,MAT*out);
+
+void free_handle(mkl_handle*handle);
+
+
 /* Fast Fourier Transform
  * perform fft on first dimension(d0).
  * d0 must be power of 2
  * Every fft function uses memory pool.
- * Be sure initialize memory pool by init(<size>);
+ * Be sure to initialize memory pool by init(<size>);
  * */
 void fft(MAT*in,CMAT*out);
 /*
  * increment in column for further application.
  * */
-void fft_col(UINT N,DTYPE*in,CTYPE*out);
+void ooura_fft_col(UINT N,DTYPE*in,CTYPE*out);
 
 /* Inverse FFT */
 void ifft(CMAT*in, MAT*out);
-void ifft_col(UINT N,CTYPE*in,DTYPE*out);
+void ooura_ifft_col(UINT N,CTYPE*in,DTYPE*out);
 
 /* Complex FFT */
 void cfft(CMAT*in,MAT*out);
-void cfft_col(UINT N,CTYPE*in,DTYPE*out);
+void ooura_cfft_col(UINT N,CTYPE*in,DTYPE*out);
 
 /* Inverse Complex FFT */
 void cifft(MAT*in,CMAT*out);
-void cifft_col(UINT N,DTYPE*in,CTYPE*out);
+void ooura_cifft_col(UINT N,DTYPE*in,CTYPE*out);
 
 /* Half FFT 
  *    | in    out
@@ -921,13 +975,15 @@ void cifft_col(UINT N,DTYPE*in,CTYPE*out);
  *
  * */
 void hfft(MAT*in, CMAT*out);
-void hfft_col(UINT N,DTYPE*in, CTYPE*out);
+void ooura_hfft_col(UINT N,DTYPE*in, CTYPE*out);
 
 /* Inverse Half FFT 
  *    | in    out
  * d0 | N     2*(N-1)
  * */
 void hifft(CMAT*in, MAT*out);
-void hifft_col(UINT N,CTYPE*in,DTYPE*out);
+void ooura_hifft_col(UINT N,CTYPE*in,DTYPE*out);
+
+
 ```
 
