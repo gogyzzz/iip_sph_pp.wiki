@@ -1,5 +1,10 @@
 ## OpenMP<a name="top"></a> 
 
+#  TODO  
+예전에 했던 것 복사라서 다듬기
+schedule 하는 부분에 대해 자세하게 설명하기
+omp.h 를 이용해서 런타임 시간에 쓰레드 수 수정하는 방법 추가하기
+
 + 사용하기  
 OpenMP는 컴파일시 설정
 	* Linux    
@@ -43,7 +48,10 @@ hello
 ```
 + 구조  
 #pragma omp directive-name [clause, ...] { ... }
-	+ 예제 2
++ 예제 2  
+c[i] = a[i] + b[i]  를 OpenMP로 병렬화를 한 상태로 수행한 것과 아닌 것 비교  
+
+
 ```c++
 #include <omp.h>
 #include <stdio.h>
