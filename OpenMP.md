@@ -128,8 +128,6 @@ for(...){...}
 + dynamic : 각 쓰레드가 준비된 순서대로 for문을 수행한다. 기본 chunk크기는 1
 + guided  : dynamic 처럼하되, chunk 크기를 점차 늘려간다.
 
-[참고](#http://egloos.zum.com/himskim/v/3271423)  
-
 ## 5. [쓰레드 수 변경하기](#top)<a name="num"></a>
 
 1. 함수를 통한 변경
