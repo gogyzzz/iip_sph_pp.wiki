@@ -31,6 +31,7 @@
   </details>
 
 ## ETC..
+  * [OpenMP](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenMP)
   * [Code Style](https://github.com/gogyzzz/iip_sph_pp/wiki/Code-Style)
   * [KBH](https://github.com/gogyzzz/iip_sph_pp/wiki/TODO_Koo)
   * [작업 로그(KHW)](https://github.com/gogyzzz/iip_sph_pp/wiki/WorkLog_KHW)
