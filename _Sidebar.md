@@ -5,7 +5,8 @@
   - [Windows MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Intel-MKL-Install-and-Usage-%5BWINDOWS%5D)
   - [Linux MKL Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/Linux-MKL-Installation)
   - [Linux OpenBLAS Installation](https://github.com/gogyzzz/iip_sph_pp/wiki/OpenBLAS_[linux])
-
+  - [CMake없이 빌드하기](https://github.com/gogyzzz/iip_sph_pp/wiki/CMake%EC%97%86%EC%9D%B4-%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0)  
+  
 ## Reference
   * [Header Information](https://github.com/gogyzzz/iip_sph_pp/wiki/HEADER-INFORMATION#index)
   * [Header Dependency Graph](https://github.com/gogyzzz/iip_sph_pp/wiki/Header-Dependency-Graph)  
