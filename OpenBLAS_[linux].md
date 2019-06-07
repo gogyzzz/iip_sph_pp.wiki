@@ -18,4 +18,8 @@ OpenBLAS 폴더에 libopenblas.a libopenblas.so + cpu이름이 붙은 라이브�
 If you want to install in perfered location, install and export the location to PATH.  
 원하는 위치에 설치하고 싶다면, 설치후 해당 경로를 PATH에 export 해야합니다 
 
+### Note
+github에서 바로 받는건 develop 버전을 받기 때문에 ```make```시 에러가 발생한다면  
+http://www.openblas.net/ 에서 받아서 사용하십시오. 
+
 
