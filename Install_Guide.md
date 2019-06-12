@@ -26,7 +26,9 @@ Contents
 ![CMake_Generate](https://imgur.com/sXesJ9w.png)
 6. Click [Open Project] button, or open the project manually.
 7. Check your project's solution platform. If target platform is not x64, set it as x64.
-8. Build!
+8. In your Solution Explorer, You will see ```ALL_BUILD```,```ZERO_CHECK```,```<your project>```.  
+Set your project as Start project, VS doesn't support ```ALL_BUILD```
+9. Build!
 ## Note
 * You must install Visual Studio first before install CUDA Toolkit.
 * If CMake cannot find CUDA_COMPILER and your build tool isn't set with VS2013, try again with VS2013.
